@@ -1,0 +1,23 @@
+{
+  "root": "m-kh-dad",
+  "status": "Installed locally in Persian and English; user handles push/deployment; no full build or browser wait.",
+  "content": [
+    "Limited historical definition to Classical Arabic evidence and Quranic19:23.",
+    "Moved attributed poem into figurative usage; preserved competing attributions and distinguished event date from composition date.",
+    "Full English mirror of revised Persian."
+  ],
+  "formatting": [
+    "Existing root template, linked derivative card, verified verse links, shared full19:23."
+  ],
+  "metadata": [
+    "Existing m-kh-dad routes retained; bilingual registry entry marked published for next build."
+  ],
+  "validation": [
+    "Bilingual block parity, anchors and reference targets passed",
+    "Both canonical19:23 files and word boxes unchanged",
+    "Shared-verse unit tests and diff check run"
+  ],
+  "separate_review": [
+    "User reports incomplete19:27 in h-m-l and46:15 in w-d-ayn; retained for separate review, not altered here."
+  ]
+}

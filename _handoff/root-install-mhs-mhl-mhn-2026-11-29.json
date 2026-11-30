@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-29",
+  "roots": [
+    "m-h-sad",
+    "m-h-l",
+    "m-h-n"
+  ],
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "status": "Three bilingual root studies installed locally; complete build and validation passed; no commit/push or live deployment performed.",
+  "content_changes": [
+    "M H SAD: clarified overlap between testing and purification, contextual objects, and limits on claims about suffering, as requested in attachment.",
+    "M H L: removed one repetitive paragraph (source block32), preserving all substantive distinctions and caveats.",
+    "M H N: clarified testing/ibtila comparison with3:154 and86:9; Rasul rendered فرستاده / Messenger in revised prose.",
+    "All English pages are full translations, with matching source-block coverage."
+  ],
+  "formatting": [
+    "Existing root template, linked derivative cards, contents, verified local verse anchors.",
+    "Standalone Quran quotations use canonical shared verses, five individual references across three studies per language.",
+    "Removed chat preambles and appended work instructions from public articles."
+  ],
+  "metadata": [
+    "Installed six new page files at existing registry URLs; three bilingual registry entries marked published in local build."
+  ],
+  "preserved": [
+    "Ten associated Quran verse units unchanged, including word-box metadata.",
+    "Concurrent edits to3:56 belong to another task and were not touched."
+  ],
+  "canonical_translation_notes": [
+    "Shared quotations intentionally use existing canonical translations rather than create parallel copies of supplied translations.",
+    "13:13 canonical conclusion remains سخت‌قدرت / mighty in power; proposed مؤاخذه rendering is retained in the article’s translation discussion.",
+    "49:3 canonical uses پرهیزگاری / mindfulness; proposed تقوا / taqwa remains in article discussion.",
+    "3:141 and3:154 canonical use پالایش کند, while article proposes بپالاید."
+  ],
+  "validation": [
+    "Source-block parity in both languages",
+    "No duplicate anchors; derivative-card targets exist",
+    "All ten associated verse source files byte-identical to HEAD",
+    "Six shared-verse unit tests pass",
+    "git diff --check passes",
+    "Jekyll/library/discovery/PDF-client build passed",
+    "Shared-verse generated check: 3278 verses across192pages passed",
+    "Six pages in library with reciprocal FA/EN links",
+    "24 browser combinations passed at390/1280 pixels and light/dark; screenshots inspected for each language and root",
+    "Search build passed"
+  ]
+}

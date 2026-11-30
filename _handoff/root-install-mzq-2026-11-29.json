@@ -1,0 +1,29 @@
+{
+  "root": "م ز ق",
+  "slug": "m-z-q",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": "Persian article prose preserved; full English mirror added. Standalone Quran quotations use canonical shared Arabic and translations.",
+  "formatting_changes": [
+    "Existing root template, TOC, three derivative cards with individual targets, two independent shared Quran quotations.",
+    "Poetry and lexical example preserved separately."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-z-q routes and updated existing registry entry."
+  ],
+  "checks": {
+    "shared_verses_per_language": 2,
+    "source_block_coverage": true,
+    "section_targets": true,
+    "internal_routes": true,
+    "bilingual_reference_parity": true
+  },
+  "separate_review": [
+    "f-r-q: reported incomplete quotations of 26:63, 2:185 and 8:29; not modified in this installation."
+  ],
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "reader_word_boxes": "Unchanged."
+}

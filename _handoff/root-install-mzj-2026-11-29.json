@@ -1,0 +1,31 @@
+{
+  "root": "م ز ج",
+  "slug": "m-z-j",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Clarified verbal-noun mazj, Quranic mizaj and mamzuj while preserving the recorded nominal use of mazj.",
+    "Reduced repeated explanation of the three Quranic uses.",
+    "Installed full English mirror."
+  ],
+  "formatting_changes": [
+    "Existing root template, TOC, derivative card, five individual shared Quran quotations.",
+    "Poetry and lexical example preserved separately."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-z-j routes and updated existing registry entry."
+  ],
+  "checks": {
+    "shared_verses_per_language": 5,
+    "source_block_coverage": true,
+    "section_targets": true,
+    "internal_routes": true,
+    "bilingual_reference_parity": true
+  },
+  "research_scope": "Installation from supplied article; its preamble reports unavailable live-site review. No new live-site research or related-article audit claimed.",
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "reader_word_boxes": "Unchanged."
+}

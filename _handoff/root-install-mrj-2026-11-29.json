@@ -1,0 +1,33 @@
+{
+  "root": "م ر ج",
+  "slug": "m-r-j",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Corrected مریح to مریج as requested.",
+    "Removed two repeated derivation caveats and shortened the conclusion; retained the substantive uncertainty discussion in the marjan section.",
+    "Full English mirror of the Persian study."
+  ],
+  "formatting_changes": [
+    "Root template, TOC, four derivative cards with individual targets, seven independent shared Quran quotations.",
+    "Preserved Arabic poetry and lexical examples separately from Quran quotations."
+  ],
+  "metadata_path_changes": [
+    "Installed existing m-r-j routes in both languages; updated registry title, summary and status."
+  ],
+  "checks": {
+    "shared_verses_per_language": 7,
+    "source_block_coverage": true,
+    "section_targets": true,
+    "internal_route_existence": true,
+    "bilingual_reference_parity": true
+  },
+  "separate_review": [
+    "b-h-r: reported merged 55:19 and 55:20, incomplete 16:14 and 31:27; not changed in this installation."
+  ],
+  "deployment": "Source installation only; no full build, commit, push or deployment.",
+  "reader_word_boxes": "Unchanged."
+}

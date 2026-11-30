@@ -1,0 +1,30 @@
+{
+  "root": "م د ن",
+  "slug": "m-d-n",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Clarified lexical core versus contextual features as requested.",
+    "Added full shared quotations for all 17 root occurrences, retaining two comparison verses.",
+    "Added contextual explanation for 7:123, explicitly identifying Pharaoh as the speaker."
+  ],
+  "formatting_changes": [
+    "Existing root-page template, derivative cards, section anchors, individual canonical shared verse quotations."
+  ],
+  "metadata_path_changes": [
+    "Installed both root pages and updated the existing bilingual registry entry."
+  ],
+  "checks": {
+    "canonical_shared_verses_per_language": 19,
+    "matching_bilingual_references": true,
+    "local_section_targets": true
+  },
+  "separate_review": [
+    "q-r-y: reported incomplete quotations of 18:77 and 18:82; not modified in this installation."
+  ],
+  "deployment": "Source only. No full build, commit, push, or live deployment; user will publish.",
+  "reader_word_boxes": "Unchanged."
+}

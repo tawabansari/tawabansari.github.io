@@ -1,0 +1,65 @@
+{
+  "root": "م س ح",
+  "slug": "m-s-h",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Corrected unsupported inference that the travel explanation necessarily derives Messiah from S Y H.",
+    "Distinguished imperative prefixes from independent derivatives.",
+    "Explained masḥan as a cognate accusative of an omitted verb with ṭafiqa.",
+    "Limited the inference drawn from the title being announced before birth.",
+    "Added all four verb/noun occurrences and eleven Messiah occurrences with individual references.",
+    "Full English mirror; canonical shared translations reused without modifying reader."
+  ],
+  "counts": {
+    "verb_and_verbal_noun": 4,
+    "messiah": 11,
+    "messiah_distinct_verses": 9
+  },
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=msH",
+      "finding": "Four occurrences: three imperatives and one verbal noun; title treated separately."
+    },
+    {
+      "url": "https://islamweb.net/ar/library/content/122/7840/مسح",
+      "finding": "Wiping, oil, sword, travel across land, naming explanations."
+    },
+    {
+      "url": "https://islamweb.net/ar/library/content/215/3167/تفسير-قوله-تعالى-ردوها-علي-فطفق-مسحا-بالسوق-والأعناق",
+      "finding": "Omitted yamsaḥu and verbal-noun analysis."
+    },
+    {
+      "url": "https://cal.huc.edu/oneentry.php?lemma=m%24yx%20N&cits=all",
+      "finding": "Aramaic anointed/Messiah; etymological relation, not proof of exact borrowing route."
+    },
+    {
+      "url": "https://www.sefaria.org/Leviticus.4.3",
+      "finding": "Hebrew anointed priest."
+    },
+    {
+      "url": "https://tafsir.app/tabari/38/33",
+      "finding": "Traditional divergent readings of Solomon passage."
+    }
+  ],
+  "limitations": [
+    "Live concept directories accessible; gh-s-l and m-s-s live pages failed to load, so repository versions consulted.",
+    "No claim of exhaustive pre-Islamic witness search.",
+    "No claim that all possible exegetical questions are conclusively settled."
+  ],
+  "formatting_changes": [
+    "Template, TOC, derivative cards, five independent shared verses and complete occurrence list."
+  ],
+  "metadata_path_changes": [
+    "Bilingual m-s-h pages and existing registry updated."
+  ],
+  "checks": [
+    "Canonical source verses checked; normalized Arabic differences confined to orthographic conventions.",
+    "Occurrence counts verified from reader text; shared verses resolved.",
+    "Source blocks and anchors checked."
+  ],
+  "deployment": "Source only; no full build, push or deployment."
+}

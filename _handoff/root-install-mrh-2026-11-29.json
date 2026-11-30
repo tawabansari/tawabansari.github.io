@@ -1,0 +1,33 @@
+{
+  "root": "م ر ح",
+  "slug": "m-r-h",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Clarified the boundary between behavioural meanings and recorded uses concerning natural phenomena.",
+    "Condensed the comparison with baṭar as requested, preserving both verse references.",
+    "Installed the full English mirror."
+  ],
+  "formatting_changes": [
+    "Existing root template, TOC, two derivative cards with separate targets, five individual shared Quran quotations.",
+    "Preserved attributed poetry and its dating limitation."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-r-h routes and updated the existing registry entry."
+  ],
+  "checks": {
+    "shared_verses_per_language": 5,
+    "source_block_coverage": true,
+    "section_targets": true,
+    "internal_routes": true,
+    "bilingual_reference_parity": true
+  },
+  "separate_review": [
+    "f-r-h: reported incomplete quotations of 30:4, 23:53, 27:36 and 40:83; not changed in this installation."
+  ],
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "reader_word_boxes": "Unchanged."
+}

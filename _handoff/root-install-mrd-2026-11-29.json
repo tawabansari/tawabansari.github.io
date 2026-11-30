@@ -1,0 +1,30 @@
+{
+  "root": "م ر د",
+  "slug": "m-r-d",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Condensed the relationship between the two semantic branches while preserving the historical caveat.",
+    "Merged four pairs of short paragraphs to reduce structural repetition.",
+    "Full English mirror installed."
+  ],
+  "formatting_changes": [
+    "Existing root template, TOC, four derivative cards with individual targets, five independent shared Quran quotations.",
+    "Preserved attributed poetry, its dating limitation and lexical examples."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-r-d routes and updated existing registry entry."
+  ],
+  "checks": {
+    "shared_verses_per_language": 5,
+    "source_block_coverage": true,
+    "section_targets": true,
+    "internal_routes": true,
+    "bilingual_reference_parity": true
+  },
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "reader_word_boxes": "Unchanged."
+}

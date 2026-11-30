@@ -1,0 +1,37 @@
+{
+  "root": "m-h-w",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "status": "Installed locally. Full build verification stopped at user request; user will push/deploy. Jekyll build and lightweight source checks passed.",
+  "content_changes": [
+    "Shortened the poetry discussion, preserving attribution and the distinction between revelation-era and pre-Quranic evidence.",
+    "Clarified removal versus copying in the naskh comparison; preserved contextual limits.",
+    "Translated the complete article into English."
+  ],
+  "formatting_changes": [
+    "Existing root template with three derivative cards linked to their own Quranic discussions.",
+    "Three full shared verses per language:13:39,17:12,42:24.",
+    "N S KH: replaced incomplete13:39 with full shared quotation; replaced subsequent truncated22:52/13:39 comparison with prose and individual verified references."
+  ],
+  "metadata_changes": [
+    "Existing m-h-w slug retained; bilingual registry entry updated to published for local build."
+  ],
+  "preserved": [
+    "Six associated Quran units byte-identical to HEAD, including all word boxes.",
+    "Earlier three root installations and concurrent3:56 work preserved."
+  ],
+  "limitations": [
+    "Live n-s-kh page was unavailable to the web tool; repository source used.",
+    "Other older quotations elsewhere in n-s-kh are outside this targeted correction; this is not a whole-article audit.",
+    "Canonical shared translations reused; supplied proposed renderings remain in the translation discussion."
+  ],
+  "validation": [
+    "Bilingual source-block parity",
+    "Unique anchors and valid derivative targets",
+    "Verse destinations checked",
+    "6 shared-verse unit tests passed",
+    "git diff --check passed"
+  ]
+}

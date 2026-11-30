@@ -1,0 +1,33 @@
+{
+  "root": "م ز ن",
+  "slug": "m-z-n",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Separated muznah as a particular derivative and rainfall use from muzn’s Quranic cloud meaning, without asserting separate etymology.",
+    "Explicitly distinguished non-Quranic lexical forms from the sole Quranic form.",
+    "Installed full English mirror; quotations use canonical translations, retaining rain-bearing clouds as a translation proposal."
+  ],
+  "formatting_changes": [
+    "Existing template, TOC, derivative card and three independent shared quotations."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-z-n routes and updated existing registry entry."
+  ],
+  "checks": {
+    "shared_verses_per_language": 3,
+    "source_block_coverage": true,
+    "section_targets": true,
+    "internal_routes": true,
+    "bilingual_reference_parity": true
+  },
+  "separate_review": [
+    "s-h-b: reported incomplete 2:164.",
+    "gh-m-m: reported incomplete 2:57, 2:210 and 10:71."
+  ],
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "reader_word_boxes": "Unchanged."
+}

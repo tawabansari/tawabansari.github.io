@@ -1,0 +1,36 @@
+{
+  "root": "م س خ",
+  "slug": "m-s-kh",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Qualified the poem’s attribution and textual dating; did not treat the late lexical witness as definitive pre-Quranic evidence.",
+    "Corrected ambiguity in verse analysis: inability to move is explicit; mechanism and resulting form remain unspecified.",
+    "Full English mirror installed."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=msx",
+    "https://islamweb.net/ar/library/content/122/7841/مسخ",
+    "https://forqan.co/quran-reflection/fa/002-al-baqarah/#ayah-065"
+  ],
+  "formatting_changes": [
+    "Existing template, derivative card, TOC and three independent shared quotations."
+  ],
+  "metadata_path_changes": [
+    "Bilingual m-s-kh pages installed; existing registry entry updated."
+  ],
+  "checks": [
+    "Bilingual source coverage and reference parity.",
+    "Three canonical quotations resolved in each language.",
+    "Internal routes and local anchors checked."
+  ],
+  "separate_review": [
+    "b-d-l: reported incomplete 2:59 and 7:162.",
+    "h-r-f: reported merged quotations of 4:46 and 5:13."
+  ],
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "reader_word_boxes": "Unchanged."
+}

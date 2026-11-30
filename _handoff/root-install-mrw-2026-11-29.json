@@ -1,0 +1,30 @@
+{
+  "root": "م ر و",
+  "slug": "m-r-w",
+  "date": "2026-11-29",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Clarified the historical definition as recorded in Classical Arabic and retained the limitation of pre-Quranic evidence.",
+    "Condensed repeated meanings and merged related paragraphs.",
+    "Full English mirror installed."
+  ],
+  "formatting_changes": [
+    "Existing root template, TOC, derivative card, one complete shared quotation of 2:158."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-r-w routes.",
+    "Corrected the old registry summary about person/man/woman to marw stone and Marwah; updated titles and status."
+  ],
+  "checks": {
+    "canonical_shared_verses_per_language": 1,
+    "source_block_coverage": true,
+    "section_targets": true,
+    "internal_routes": true,
+    "bilingual_reference_parity": true
+  },
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "reader_word_boxes": "Unchanged, including the authored reflection and boxes for 2:158."
+}

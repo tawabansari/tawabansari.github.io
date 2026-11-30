@@ -1,0 +1,24 @@
+{
+  "root": "m-kh-r",
+  "status": "Installed locally in Persian and English; user handles push/deployment. No full build or browser wait per user instruction.",
+  "content": [
+    "Adjusted poetry translation to preserve swaying and the comparison with fresh shoots; retained attribution and disputed root affiliation.",
+    "Removed استمخر and امتخر and agricultural aside as peripheral uses; removed repeated statements symmetrically.",
+    "English is a complete mirror of final Persian."
+  ],
+  "format": [
+    "Existing template; linked derivative card; full shared16:14 and35:12; verified individual references."
+  ],
+  "metadata": [
+    "Existing m-kh-r routes used; bilingual registry marked published for next build."
+  ],
+  "validation": [
+    "Bilingual block parity, anchor and reference checks passed",
+    "Four associated Quran units unchanged",
+    "Shared-verse unit tests and git diff check run"
+  ],
+  "separate_review": [
+    "User reports incomplete10:22 and45:12 quotations in j-r-y; recorded for separate review, not changed in this installation."
+  ],
+  "poetry_source": "https://www.islamweb.net/ar/library/content/122/7757/مخر"
+}
