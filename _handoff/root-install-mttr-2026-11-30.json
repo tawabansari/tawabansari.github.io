@@ -1,0 +1,47 @@
+{
+  "root": "م ط ر",
+  "slug": "m-tt-r",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Corrected poem case marking nawaha to accusative as object of akhtaa.",
+    "Qualified historical dating and attribution.",
+    "Presented the absolute-object analysis of matar al-saw as one analysis alongside the object alternative.",
+    "Distinguished the people of Ad expecting rain from an explicit statement that it would be beneficial.",
+    "Condensed the two-verb comparison to three paragraphs and connected the conclusion to 4:102 and 46:24.",
+    "Complete English mirror and canonical shared Quran quotations."
+  ],
+  "formatting_changes": [
+    "Established template, TOC, five individually targeted cards, seven shared verses."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-tt-r pages and updated registry."
+  ],
+  "checks": {
+    "root_occurrences": 15,
+    "distinct_root_verses": 9,
+    "occurrences_by_verse": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      3,
+      3,
+      1
+    ],
+    "full_shared_quotations": 7,
+    "quote_comparison": "Matched canonical Arabic after accounting for explicitly reviewed Uthmani orthography.",
+    "source_coverage_and_links": true,
+    "shared_quran_tests": 6
+  },
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mTr",
+    "https://ablibrary.net/book_content/b/16616/21?lang=ar",
+    "https://www.islamweb.net/ar/library/content/122/7775/index.php?ID=7898&bk_no=122&idfrom=7887&idto=7887&page=bookcontents_ver3",
+    "https://mc.dlib.nyu.edu/files/books/princeton_aco000112/princeton_aco000112_hi.pdf#page=25"
+  ],
+  "limitations": "Live concept directories loaded; live gh-y-th, w-d-q and m-z-n root pages could not be fetched. Asmaiyyat page body could not be fetched; poem corroborated in Amali al-Murtada with opening wording variant.",
+  "reader_word_boxes": "Unchanged.",
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

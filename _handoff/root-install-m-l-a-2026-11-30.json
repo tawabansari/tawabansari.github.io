@@ -1,0 +1,44 @@
+{
+  "root": "م ل أ",
+  "slug": "m-l-a",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Qualified early historical evidence and named verified poetry variants.",
+    "Preserved Nabi in discussion of 2:246; standardized general Messenger references.",
+    "Retained death-in-kufr qualification in explanation of 3:91.",
+    "Added individual references for 27:39,38:71,38:73 supporting the assembly discussion.",
+    "Standardized comparison headings; excluded research footer; complete English mirror."
+  ],
+  "formatting_changes": [
+    "Five linked derivative cards, contents and twelve complete canonical shared quotations per language."
+  ],
+  "metadata_path_changes": [
+    "Installed confirmed m-l-a Persian and English routes; updated registry."
+  ],
+  "checks": {
+    "root_occurrences": 40,
+    "root_verses": 40,
+    "forms": 5,
+    "source_blocks": 132,
+    "quoted_verses": 12,
+    "all_root_verse_texts_read": true,
+    "arabic_comparison": "Only conventional Uthmani spelling and attached vocative differences; canonical preserved.",
+    "source_coverage": true,
+    "links_and_anchors": true,
+    "shared_verse_resolution": true,
+    "shared_quran_tests": 6,
+    "git_diff_check": true,
+    "reader_unchanged": true
+  },
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mlA",
+    "https://books.islam-db.com/book/فتح_الكبير_المتعال_اعراب_المعلقات_العشر_الطوال/455",
+    "https://ablibrary.net/book_content/b/3489/159?lang=ar",
+    "https://ablibrary.net/book_content/b/3489/158?lang=ar",
+    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/معجم/dic-19/الملء"
+  ],
+  "limitations": [
+    "Precise date of attributed poem and independent pre-Quranic dating of social malaʾ meaning not established."
+  ],
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

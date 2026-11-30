@@ -1,0 +1,34 @@
+{
+  "root": "م ك ث",
+  "slug": "m-k-th",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Qualified historical evidence and distinguished lexical non-Quranic forms.",
+    "Checked poetry readings, clarified their different translations and uncertain dating.",
+    "Separated contextual benefits of measured recitation from the lexical meaning.",
+    "Preserved duration distinctions, grammatical alternatives and full English mirror."
+  ],
+  "formatting_changes": [
+    "Six derivative cards with individual anchors, contents, seven canonical shared Quran quotations per language."
+  ],
+  "metadata_path_changes": [
+    "Installed Persian and English pages under confirmed m-k-th slug; updated registry."
+  ],
+  "checks": {
+    "shared_verse_resolution": true,
+    "unique_ids_and_card_targets": true,
+    "shared_quran_tests": 6,
+    "git_diff_check": true
+  },
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mkv",
+    "https://tafsir.app/lisan/مكث",
+    "https://tafsir.app/lubab/27/20",
+    "https://quran.ksu.edu.sa/tafseer/tabary/sura17-aya106.html"
+  ],
+  "separate_review": [
+    "l-b-th retains partial quotations of 10:16,20:40,27:22 and merged 78:21,78:22,78:23. Not edited in this task."
+  ],
+  "reader_word_boxes": "No canonical reader or word-box changes.",
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

@@ -1,0 +1,34 @@
+{
+  "root": "م ط و",
+  "slug": "m-tt-w",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Distinguished classical lexical definitions, the attributed pre-Quranic travel witness, and the contextual Quranic meaning.",
+    "Expanded relevant poem variants; removed unsupported specificity about troops in the introduction.",
+    "Replaced misleading reflexive form-II label with form V and qualified derivational classification.",
+    "Reduced repeated core definitions and limited bodily imagery to documented explanations.",
+    "Full English mirror and four canonical shared quotations."
+  ],
+  "formatting_changes": [
+    "Established template, TOC, derivative card and four independent shared verses."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual pages and updated existing root registry."
+  ],
+  "research_sources": [
+    "https://islamweb.net/ar/library/content/122/7897/%D9%85%D8%B7%D8%A7",
+    "https://corpus.quran.com/qurandictionary.jsp?q=mTw",
+    "https://www.islamweb.net/ar/library/content/1082/170/"
+  ],
+  "checks": {
+    "source_blocks": 86,
+    "source_coverage": true,
+    "anchors_and_routes": true,
+    "canonical_arabic": "Matched after reviewed Uthmani spelling difference in الانسان.",
+    "shared_verses": 4,
+    "shared_quran_tests": 6
+  },
+  "separate_review": "Confirmed incomplete quotations in Persian m-sh-y for 25:63, 17:37, 31:18 and 6:122; recorded for separate correction, no changes to that article.",
+  "reader_word_boxes": "Unchanged.",
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

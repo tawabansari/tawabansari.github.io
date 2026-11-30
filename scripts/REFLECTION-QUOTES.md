@@ -22,3 +22,25 @@ Final checks:
 2. Compare pre/post rendered text and word-button HTML for structural-only edits; neither may change.
 3. Inspect both languages in a browser at desktop and phone widths: Arabic font, centered quotation/translation, citation layout, no horizontal overflow, and unchanged ordinary prose.
 4. Report a build or preview limitation explicitly. Never claim a successful full build from a source-only preview.
+
+## Shared presentation (approved November 30, 2026)
+
+Keep the explicit source markup above. `reflection-quotes.mjs` and
+`verse-typography.css` format the paired quotation on screen: Arabic at 7/6 of
+translation size (28/24), centered upright translation in dark warm brown (with
+an accessible lighter color in dark mode), quotation marks unless already
+present, and the linked citation after the translation. Do not add a gold divider
+between Arabic and translation. Ordinary commentary and main reader verses keep
+their existing appearance. Existing reference nodes and their links are moved,
+not rewritten. Persian and English use their respective quotation marks.
+
+The default layout applies this same presentation to generated shared article
+verses and principle evidence, not just verse reflections. A normal build and
+deployment distributes the shared assets. Source translations, canonical text,
+and authored article/principle reasoning are not changed by presentation code.
+
+Reflection comparison tables use semantic `table`, `thead`, `tbody`, and `th`
+markup. The shared formatter provides borders, cell spacing, equal comparison
+columns in a three-column table, trailing references on a separate line, and a
+keyboard-focusable horizontal scroll region on narrow screens. Avoid per-verse
+styles. Verify both languages and light/dark modes at desktop and mobile widths.

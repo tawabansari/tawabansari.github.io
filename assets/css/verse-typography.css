@@ -45,3 +45,54 @@ body .container :is(p,li) a[href]:not(.word-link):not([role="button"]):focus-vis
 body .container .reflection-quote-citation a{display:inline-block;white-space:nowrap}
 body .container .reflection-quote-citation{color:var(--lib-gold)}
 body .container .reflection-quote-citation.single-citation{display:inline-block;white-space:nowrap}
+
+/* Authored quotations: visually balanced Arabic, a distinct translation, and
+   the citation at the end of that translation. Main reader verses are excluded. */
+:root { --quote-translation-color:#765438; --quote-table-line:#ded7c9; --quote-table-head:#eee8dc; --quote-table-stripe:#f5f2eb; }
+html[data-forqan-theme="dark"], html[data-theme="dark"], body.dark-theme {
+  --quote-translation-color:#d9bc96; --quote-table-line:#655944; --quote-table-head:#302b23; --quote-table-stripe:#24231f;
+}
+body .container p.reflection-quote-arabic,
+body #main-content p.arabic-text.reflection-quote-arabic,
+body .container blockquote.reflection-quote-arabic {
+  font-size:calc(var(--zoom-factor,100%) * 1.167)!important;
+  line-height:2.3!important; text-align:center!important; margin:1.8rem 0 .8rem!important;
+}
+body .container p.reflection-quote-translation,
+body #main-content p.reflection-quote-translation {
+  color:var(--quote-translation-color)!important;
+  font-family:Vazirmatn,Tahoma,Arial,sans-serif!important;
+  font-size:calc(var(--zoom-factor,100%) * 1)!important;
+  font-style:normal!important; font-weight:400!important; line-height:2!important;
+  text-align:center!important; margin:.6rem 0 2rem!important;
+}
+body .container .reflection-quote-text { font-style:normal!important; font-weight:400!important; }
+.reflection-quote-text.with-quotation-marks::before { content:open-quote; }
+.reflection-quote-text.with-quotation-marks::after { content:close-quote; }
+.reflection-quote-text:lang(fa) { quotes:'«' '»'; }
+.reflection-quote-text:lang(en) { quotes:'“' '”'; }
+body .container .reflection-quote-translation .reflection-quote-citation,
+body .container .reflection-quote-translation .reflection-quote-citation * {
+  font-family:Vazirmatn,Tahoma,Arial,sans-serif!important;
+  font-size:.8em!important; line-height:1.7!important; font-weight:500!important;
+}
+body .container .reflection-quote-translation .reflection-quote-citation * { font-size:inherit!important; }
+.reflection-quote-citation::before { content:'('; }
+.reflection-quote-citation::after { content:')'; }
+
+/* Comparison tables inside reflections use one bilingual, scrollable layout. */
+body .container .reflection-table-scroll { max-width:100%; overflow-x:auto; margin:1.5rem 0; }
+body .container .reflection-table-scroll:focus-visible { outline:2px solid var(--lib-gold,#947133); outline-offset:3px; }
+body .container .reflection-table-scroll table { width:100%; border-collapse:collapse; line-height:1.85; }
+body .container .reflection-table-scroll :is(th,td) { text-align:start; vertical-align:top; padding:1rem 1.2rem; border:1px solid var(--quote-table-line); }
+body .container .reflection-table-scroll th { background:var(--quote-table-head); font-weight:700; }
+body .container .reflection-table-scroll tbody tr:nth-child(even) { background:var(--quote-table-stripe); }
+body .container table.reflection-comparison-table { table-layout:fixed; min-width:640px; }
+body .container .reflection-comparison-table th:first-child { width:22%; }
+body .container .reflection-comparison-table th:nth-child(n+2) { width:39%; }
+body .container .reflection-table-references { display:block; margin-top:.45rem; font-size:.85em; }
+body .container .reflection-table-scroll a { color:var(--lib-gold,#947133); text-decoration:underline; text-underline-offset:.2em; }
+@media print {
+  body .container .reflection-table-scroll { overflow:visible; }
+  body .container table.reflection-comparison-table { min-width:0; }
+}

@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-30",
+  "formatting_changes": [
+    "Established bilingual root template, contents and derivative card; canonical shared Quran quotations."
+  ],
+  "metadata_path_changes": [
+    "Installed Persian and English pages at confirmed registry routes; updated titles, summaries and publication status."
+  ],
+  "checks": {
+    "source_coverage": true,
+    "unique_anchors_and_existing_routes": true,
+    "shared_verse_resolution": true,
+    "shared_quran_tests": 6,
+    "arabic_comparison": "All quotations checked against canonical reader; differences limited to Uthmani spelling, alif/hamza forms and marks."
+  },
+  "reader_word_boxes": "No reader or word-box edits made by this task. Concurrent changes to 3:60 are outside this task.",
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "root": "م ع ز",
+  "slug": "m-ayn-z",
+  "content_changes": [
+    "Corrected lexical vocalization to مِعْزَاة and مِعْزَى.",
+    "Clarified eight individuals in four pairs; reduced repeated livestock classification.",
+    "Retained documented poem variants and removed unverified claim that a commentary glosses goats as sustenance.",
+    "Qualified the historical status of the proposed hardness/goat connection; full English mirror."
+  ],
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mEz",
+    "https://www.islamweb.net/ar/library/content/122/7904/معز",
+    "https://www.islamweb.net/ar/library/content/124/4259/?idfrom=&idto=&start=",
+    "https://ablibrary.net/book_content/b/14213/92",
+    "https://khzanah.com/books/9757/text/ar/83",
+    "https://ibnalarabi.com/books/qamus-muhit.php?id=4000",
+    "https://khzanah.com/books/1271?pageIndex=421"
+  ],
+  "separate_review": "Confirmed incomplete quotations for 6:142, 6:144 and 16:80 in dad-a-n; left for separate correction.",
+  "shared_verses_per_language": 1
+}

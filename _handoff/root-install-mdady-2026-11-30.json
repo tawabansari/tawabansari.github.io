@@ -1,0 +1,28 @@
+{
+  "root": "م ض ي",
+  "slug": "m-dad-y",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Clarified mudiyy as verbal noun versus madi as active participle and grammatical past-tense terminology, as requested.",
+    "Clarified form IV implementation and the later signature meaning, without claiming a proven historical chronology.",
+    "Replaced پیامبران with نبیان in discussion of 43:6–7 under the approved Nabi terminology rule.",
+    "Full English mirror; standalone Quran quotations use canonical shared Arabic and translations."
+  ],
+  "formatting_changes": [
+    "Established template, TOC, five derivative cards linked to individual usage headings, five complete shared verses."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-dad-y pages and updated existing registry title, summaries and status."
+  ],
+  "checks": {
+    "coverage": true,
+    "internal_routes": true,
+    "cards_and_anchors": true,
+    "shared_verses_per_language": 5,
+    "shared_quran_tests": 6,
+    "diff_whitespace": true
+  },
+  "separate_review": "Confirmed incomplete quotations for 2:14, 12:9, 3:137 and 35:24 in the Persian kh-l-w article. Recorded for separate correction, not modified.",
+  "reader_word_boxes": "Unchanged.",
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

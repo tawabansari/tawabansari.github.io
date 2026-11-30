@@ -1,0 +1,47 @@
+{
+  "root": "م ق ت",
+  "slug": "m-q-t",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Corrected maqqata from making someone abhorrent to intensified abhorrence; pluralized reciprocal form tamaqatu.",
+    "Distinguished lexical maqit (faʿil with passive meaning, non-Quranic) from Quranic muqit (Q W T, form IV participle).",
+    "Qualified historical nikah al-maqt naming evidence and possible dependence on interpretation of 4:22.",
+    "Preserved self-aversion reading of 40:10 while acknowledging attested reciprocal reading.",
+    "Clarified that divine abhorrence can concern persons or actions; removed redundant paragraphs and unsupported superlative.",
+    "Full English mirror; six complete quotations use canonical reader translations."
+  ],
+  "formatting_changes": [
+    "Established bilingual template, derivative card, contents and six independent shared Quran quotations."
+  ],
+  "metadata_path_changes": [
+    "Installed confirmed m-q-t paths in both languages and updated registry titles, summaries and publication status."
+  ],
+  "checks": {
+    "root_occurrences": 6,
+    "root_verses": 5,
+    "supporting_verse": "61:2",
+    "source_blocks": 104,
+    "source_coverage": true,
+    "anchors_and_routes": true,
+    "shared_verse_resolution": true,
+    "shared_quran_tests": 6,
+    "git_diff_check": true,
+    "arabic_comparison": "Matched except standard Uthmani spelling difference آتاهم/أتىهم in 40:35; canonical text preserved."
+  },
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mqt",
+    "https://corpus.quran.com/qurandictionary.jsp?q=qwt",
+    "https://ablibrary.net/book_content/b/3490/90",
+    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مقت",
+    "https://quran-tafsir.net/maturidy/sura40-aya10.html"
+  ],
+  "separate_review": [
+    "Confirmed partial quotations of 42:37, 4:93 and 48:6 in gh-dad-b; additionally observed partial 42:16. No changes to that article."
+  ],
+  "limitations": [
+    "Live concept directories read; live related root fetch failed, local repository used.",
+    "No independently dated pre-Quranic witness established."
+  ],
+  "reader_word_boxes": "No reader or word-box changes in this task.",
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

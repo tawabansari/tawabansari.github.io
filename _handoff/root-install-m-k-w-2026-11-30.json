@@ -1,0 +1,42 @@
+{
+  "root": "م ك و",
+  "slug": "m-k-w",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Qualified opening historical claim as evidence from classical sources and attributed pre-Islamic poetry.",
+    "Refined poetry translation: beautiful woman, wound beneath the armpit, split upper lip; acknowledged alternative emphasis on wound breadth versus sound.",
+    "Preserved distinction between mukāʾ whistling and mukkāʾ bird name.",
+    "Excluded supplied research-control and search-display footer from publication.",
+    "Full English mirror; canonical shared 8:35 quotation."
+  ],
+  "formatting_changes": [
+    "Established bilingual root template, linked derivative card, contents and shared verse."
+  ],
+  "metadata_path_changes": [
+    "Installed confirmed m-k-w paths and updated registry titles, summaries and status."
+  ],
+  "checks": {
+    "occurrences": 1,
+    "verse": "8:35",
+    "context_checked": "8:34",
+    "source_blocks": 38,
+    "coverage": true,
+    "links_and_anchors": true,
+    "shared_resolution": true,
+    "shared_quran_tests": 6,
+    "git_diff_check": true,
+    "reader_unchanged": true
+  },
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mkw",
+    "https://books.islam-db.com/book/شرح_القصائد_العشر/198",
+    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/مكو",
+    "https://tafsir.app/albaseet/8/35",
+    "https://najafdesertlibrary.com/book/جمهرة-اللغة/v/2/p/360"
+  ],
+  "limitations": [
+    "Exact dating of attributed poem not established.",
+    "Live sad-d-y fetch unavailable; existing repository article inspected for comparison."
+  ],
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

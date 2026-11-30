@@ -1,0 +1,47 @@
+{
+  "root": "م ك ن",
+  "slug": "m-k-n",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Clarified attributed Umayyad poetry and its alternative subject analysis.",
+    "Qualified makān and makānah root classification as an indexing choice rather than a settled derivation.",
+    "Corrected comparison heading vocalization to مَكُنَ and standardized Persian Rasul title.",
+    "Full English mirror; independent canonical quotations replace supplied duplicate verse texts."
+  ],
+  "formatting_changes": [
+    "Three derivative cards linked to corresponding sections, table of contents, fourteen full shared quotations in both languages."
+  ],
+  "metadata_path_changes": [
+    "Installed m-k-n Persian and English pages; updated registry titles, summaries and publication status."
+  ],
+  "checks": {
+    "root_occurrences": 18,
+    "root_verses": 16,
+    "quoted_verses": 14,
+    "verses_discussed_by_reference": [
+      "46:26",
+      "77:21"
+    ],
+    "source_blocks": 127,
+    "source_coverage": true,
+    "arabic_comparison": "Only conventional Uthmani spelling differences; canonical text preserved.",
+    "links_and_anchors": true,
+    "shared_verse_resolution": true,
+    "reader_changed_files": []
+  },
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mkn",
+    "https://corpus.quran.com/qurandictionary.jsp?q=kwn",
+    "https://www.islamweb.net/ar/library/content/122/7957/index.php?ID=7959&bk_no=122&idfrom=7948&idto=7948&page=bookcontents_ver3",
+    "https://books.islam-db.com/book/المحكم_والمحيط_الاعظم/3591",
+    "https://ablibrary.net/book_content/b/11397/278?lang=ar"
+  ],
+  "separate_review": [
+    "Supplied note flags missing makān/makānah discussion in k-w-n. Live root fetch unavailable; retained as a separate review item, no edits to that root."
+  ],
+  "limitations": [
+    "No independently datable pre-Quranic witness established; poetry identified as Umayyad-era.",
+    "Live concept directories read; live k-w-n page inaccessible."
+  ],
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-30",
+  "formatting_changes": [
+    "Established bilingual root template, contents and derivative card; canonical shared Quran quotations."
+  ],
+  "metadata_path_changes": [
+    "Installed Persian and English pages at confirmed registry routes; updated titles, summaries and publication status."
+  ],
+  "checks": {
+    "source_coverage": true,
+    "unique_anchors_and_existing_routes": true,
+    "shared_verse_resolution": true,
+    "shared_quran_tests": 6,
+    "arabic_comparison": "All quotations checked against canonical reader; differences limited to Uthmani spelling, alif/hamza forms and marks."
+  },
+  "reader_word_boxes": "No reader or word-box edits made by this task. Concurrent changes to 3:60 are outside this task.",
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "root": "م ع ن",
+  "slug": "m-ayn-n",
+  "content_changes": [
+    "Separated the Quranic form māʿūn from non-Quranic lexical forms.",
+    "Presented maʿīn separately as disputed between M ʿ N and ʿ Y N; not included in certain derivative card.",
+    "Qualified pre-Islamic dating claims and identified household-item examples as transmitted lexical/exegetical accounts.",
+    "Clarified the Euphrates comparison in the poetry translation.",
+    "Removed support for adding even to direct translation; refined min maʿīn rendering to preserve from a flowing spring.",
+    "Full English mirror with eleven independent canonical quotations."
+  ],
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mEn",
+    "https://corpus.quran.com/qurandictionary.jsp?q=Eyn",
+    "https://www.islamweb.net/ar/library/content/122/7914/?idfrom=&idto=&start=",
+    "https://ablibrary.net/book_content/b/5410/58?lang=ar",
+    "https://ablibrary.net/book_content/b/14804/125?lang=fa",
+    "https://ablibrary.net/book_content/b/3869/455?lang=ar",
+    "https://www.islam.museum/en/passage/sihah-bulaq-v2-p0175/"
+  ],
+  "separate_review": "Confirmed incomplete quotations for 2:45, 7:128 and 12:18 in ayn-w-n. Existing canonical 107:7 says small kindnesses / یاری کوچک while article recommends assistance / یاری; canonical reader preserved. Live concept directories opened successfully; related root page fetches failed, so local evidence used and no new root links invented.",
+  "shared_verses_per_language": 11
+}
