@@ -1,0 +1,47 @@
+{
+  "root": "م س و",
+  "slug": "m-s-w",
+  "date": "2026-11-30",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Qualified the historical dating of the poem attributed to Imru al-Qays.",
+    "Corrected the categorical spatial reading of mumsa and the poem translation; commentary explicitly glosses mumsa as imsa.",
+    "Standardized umsiyya and its plural vocalization.",
+    "Aligned the recommended Persian rendering with the canonical reader; standalone verses use shared sources.",
+    "Condensed the conclusion to two paragraphs; complete English mirror."
+  ],
+  "formatting_changes": [
+    "Established root template, TOC, linked Quranic derivative card, two independent shared quotations."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-s-w pages and updated the existing root registry entry and summaries."
+  ],
+  "research_sources": [
+    {
+      "url": "https://islamport.com/l/adb/5516/134.htm",
+      "finding": "Commentary glosses mumsa rahib as imsa rahib. The book page explicitly disputes its attribution to Abu Amr al-Shaybani; do not attribute this text to al-Nahhas or treat its commentary as pre-Islamic evidence."
+    },
+    {
+      "url": "https://ablibrary.net/book_content/b/3503/281?lang=ar",
+      "finding": "Lisan al-Arab records the evening range, evening greeting, and entering evening."
+    },
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=msw",
+      "finding": "One Quranic occurrence, tumsuna, 30:17."
+    }
+  ],
+  "checks": {
+    "source_block_coverage": true,
+    "internal_routes_and_anchors": true,
+    "bilingual_reference_parity": true,
+    "shared_verses_resolved_per_language": 2,
+    "shared_quran_tests_passed": 6,
+    "diff_whitespace": true
+  },
+  "separate_review_from_supplied_preface": "Incomplete quotations reported in gh-r-b at 18:17 and 20:130; outside this installation and not modified.",
+  "reader_word_boxes": "Unchanged.",
+  "deployment": "Source only. No full build, commit, push or online deployment."
+}

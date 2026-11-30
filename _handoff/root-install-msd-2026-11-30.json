@@ -1,0 +1,26 @@
+{
+  "root": "م س د",
+  "slug": "m-s-d",
+  "date": "2026-11-30",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": "Persian prose preserved; complete English mirror added. Quran quotations use the canonical shared Arabic and translations.",
+  "formatting_changes": [
+    "Existing template, TOC, derivative card, three independent shared verses.",
+    "Poetry and lexical examples kept distinct from Quran quotations."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual m-s-d pages and updated existing registry entry."
+  ],
+  "checks": {
+    "shared_verses_per_language": 3,
+    "source_block_coverage": true,
+    "section_targets": true,
+    "internal_routes": true,
+    "bilingual_reference_parity": true
+  },
+  "deployment": "Source only; no full build, commit, push or deployment.",
+  "reader_word_boxes": "Unchanged."
+}

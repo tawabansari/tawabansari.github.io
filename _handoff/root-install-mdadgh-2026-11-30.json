@@ -1,0 +1,21 @@
+{
+  "root": "م ض غ",
+  "slug": "m-dad-gh",
+  "date": "2026-11-30",
+  "content_changes": "Persian article prose preserved; complete English mirror added. Standalone Quran quotations use canonical shared Arabic and translations.",
+  "formatting_changes": [
+    "Established root template, TOC, derivative card, two independent shared verses; poetry and lexical example preserved."
+  ],
+  "metadata_path_changes": [
+    "Installed bilingual root pages and updated the existing registry entry."
+  ],
+  "checks": {
+    "source_blocks": 77,
+    "source_coverage": true,
+    "internal_links_and_anchors": true,
+    "shared_verses_per_language": 2
+  },
+  "separate_review": "Confirmed incomplete excerpts in n-tt-f (23:14) and translation recommendations in ayn-l-q (including 22:5, 40:67, 23:14, 4:129). Recorded for separate correction; these articles were not modified.",
+  "reader_word_boxes": "Unchanged.",
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

@@ -1,0 +1,23 @@
+{
+  "root": "م ش ج",
+  "slug": "m-sh-j",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Removed four repetitive definition paragraphs as requested in the attachment.",
+    "Aligned the quotation of 76:2 and translation recommendations with the installed canonical rendering: قطره‌ای آمیخته / a mingled drop.",
+    "Added a complete English mirror; both quotations use canonical shared sources."
+  ],
+  "formatting_changes": [
+    "Existing root template, TOC, derivative card, separate poetry and lexical example, two shared verses."
+  ],
+  "metadata_path_changes": [
+    "Installed Persian and English pages; updated existing root registry entry."
+  ],
+  "checks": {
+    "source_blocks": 71,
+    "coverage_and_internal_routes": true,
+    "canonical_verses_per_language": 2
+  },
+  "reader_word_boxes": "Unchanged.",
+  "deployment": "Source only; no full build, commit, push or deployment."
+}
