@@ -1,0 +1,48 @@
+{
+  "root": "م ل ح",
+  "slug": "m-l-h",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Added attested jāla/sāla variant of Ibn Muqbil verse; preserved uncertain poem dating.",
+    "Limited statement about drinking fresh water to the verse description.",
+    "Full English mirror; supplied research footer excluded."
+  ],
+  "formatting_changes": [
+    "Established bilingual template, derivative card, contents, three independent canonical Quran quotations."
+  ],
+  "metadata_path_changes": [
+    "Installed confirmed m-l-h routes and updated registry titles, summaries and published status."
+  ],
+  "checks": {
+    "root_occurrences": 2,
+    "root_verses": [
+      "25:53",
+      "35:12"
+    ],
+    "supporting_verse": "56:70",
+    "context_read": [
+      "56:68",
+      "56:69"
+    ],
+    "source_blocks": 66,
+    "source_coverage": true,
+    "shared_resolution": true,
+    "links_and_anchors": true,
+    "shared_quran_tests": 6,
+    "git_diff_check": true,
+    "reader_unchanged": true
+  },
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mlH",
+    "https://github.com/OpenArabic/0100AH/blob/master/data/0037IbnMuqbil/0037IbnMuqbil.Diwan/0037IbnMuqbil.Diwan.JK007530-ara1",
+    "https://www.nu.edu.ye/wp-content/uploads/2013/12/ديوان-ابن-مقبل.pdf",
+    "https://tafsir.app/lisan/ملح",
+    "https://ablibrary.net/book_content/b/14656/347?lang=ar",
+    "https://www.arabicacademy.gov.eg/ar/محرك-البحث/المَمْلَحةُ?exact_search=true"
+  ],
+  "limitations": [
+    "Precise poem date not established.",
+    "Live concept directories read; live related root URLs unavailable, repository versions inspected."
+  ],
+  "deployment": "Source only; no full build, commit, push or deployment."
+}

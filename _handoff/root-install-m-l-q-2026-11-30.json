@@ -1,0 +1,39 @@
+{
+  "root": "م ل ق",
+  "slug": "m-l-q",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Qualified pre-Islamic dating of the attributed Aws ibn Hajar verse; attribution and wording checked in Tahdhib al-lugha reproduction.",
+    "Distinguished مَلْق from مَلَق in forms.",
+    "Qualified present/future poverty inference and pronoun-order explanation.",
+    "Replaced repeated partial quotations with Persian/English explanatory prose.",
+    "Complete English mirror; research footer excluded."
+  ],
+  "formatting_changes": [
+    "Established bilingual root template, contents, derivative card, independent canonical shared quotations 6:151 and 17:31."
+  ],
+  "metadata_path_changes": [
+    "Confirmed m-l-q registry routes, titles, summaries and status updated."
+  ],
+  "checks": {
+    "quran_occurrences": 2,
+    "source_blocks": 60,
+    "bilingual_coverage": true,
+    "shared_resolution": true,
+    "links_anchors": true,
+    "reader_unchanged": true,
+    "shared_tests": 6,
+    "git_diff_check": true
+  },
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mlq",
+    "https://www.almougem.com/search.php?mdatabase=lmougem&query=مَلَقَ",
+    "https://forqan.co/fa/quran-terminology/",
+    "https://forqan.co/en/quran-terminology/"
+  ],
+  "limitations": [
+    "Exact poem date not established; no claim of direct diwan inspection.",
+    "Canonical provisional translations reused, not rewritten.",
+    "No full build, commit, push or deployment; user handles publication."
+  ]
+}
