@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-30",
+  "roots": [
+    "l-j-a",
+    "f-s-d"
+  ],
+  "scope": "Persian and English local root pages; no push, commit, deployment or full build.",
+  "content_changes": {
+    "l-j-a": [
+      "Full article installed with English mirror; historical limitation scoped to examined evidence; conclusion preserves opportunity limit in42:47; research footer omitted."
+    ],
+    "f-s-d": [
+      "Full shared quotations2:205,21:22,2:11,2:12.",
+      "Historical assertions qualified; later technical meanings distinguished; actual Quranic forms clarified.",
+      "Warfare distinguished from corruption; accusations by opponents distinguished from Quranic endorsement.",
+      "Environmental application qualified; English bitter water gloss removed; The God and ṣalāḥ standardized."
+    ]
+  },
+  "formatting": [
+    "Existing f-s-d section ids and URLs preserved; cards linked.",
+    "l-j-a established root template, TOC and form card."
+  ],
+  "metadata": [
+    "l-j-a registered published locally in both languages with summaries.",
+    "f-s-d metadata unchanged."
+  ],
+  "checks": [
+    "6 shared Quran tests passed.",
+    "Bilingual quote resolution and local anchors passed.",
+    "l-j-a source block coverage passed.",
+    "12694 canonical reader files unchanged."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=ljA",
+    "https://corpus.quran.com/qurandictionary.jsp?q=fsd",
+    "https://almougem.com/search.php?mdatabase=lmougem&query=لجأ",
+    "https://almougem.com/search.php?mdatabase=lmougem&query=فسد",
+    "https://ablibrary.net/book_content/b/1855/267",
+    "https://forqan.co/quran-terminology/fa/roots/f-s-d/"
+  ],
+  "limitations": [
+    "Anonymous poem lacks established pre-Quranic date.",
+    "Live a-w-y access failed; no unverified new root destination added.",
+    "Full generated site checks left to normal deployment build."
+  ]
+}

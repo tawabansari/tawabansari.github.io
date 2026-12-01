@@ -1,0 +1,29 @@
+{
+  "root": "l-b-n",
+  "status": "installed locally",
+  "changes": [
+    "Qualified pre-Islamic opening and poem attribution",
+    "Dithar identification attributed to commentaries",
+    "Tanufa/Tanuf variant acknowledged",
+    "Removed universal all-milk drinking formulation"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lbn",
+    "https://ablibrary.net/book_content/b/17201/173?lang=ar",
+    "https://www.islamweb.net/ar/library/content/122/917/تنف",
+    "https://www.islamweb.net/ar/library/content/122/7410/لبت",
+    "https://www.cdc.gov/food-safety/foods/raw-milk.html",
+    "https://conservancy.umn.edu/bitstreams/efc3c3a6-65a3-4712-a573-25a9849c1176/download"
+  ],
+  "checks": [
+    "63 source blocks mirrored",
+    "2 canonical quotes each language",
+    "Unique IDs/cards verified",
+    "Reader files unchanged"
+  ],
+  "limitations": [
+    "Exact poem date not established",
+    "Live concept directories checked; live f-r-th inaccessible",
+    "No full build or push"
+  ]
+}

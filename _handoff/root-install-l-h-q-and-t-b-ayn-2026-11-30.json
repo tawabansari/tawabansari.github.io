@@ -1,0 +1,31 @@
+{
+  "root": "l-h-q",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Qualified pre-Islamic evidence; corrected attributed Aws poem translation using Ibn Qutaybah explanation",
+    "Corrected overexclusive physical-motion statement and istalhaqa gloss; preserved Yusuf/Ibrahim titles",
+    "Installed complete English mirror",
+    "Converted all 87 detached Quran quote blocks in t-b-ayn into 88 individually resolved verses per language, including separate 36:20 and 36:21"
+  ],
+  "formatting_changes": [
+    "Existing root page template, derivative anchors, TOC, canonical shared Quran quotations"
+  ],
+  "metadata_changes": [
+    "Published l-h-q in both registry languages; preserved established routes"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lHq",
+    "https://islamweb.net/ar/library/content/122/7456/لحق",
+    "https://mizanalarab.com/bab/20900146",
+    "https://forqan.co/quran-terminology/fa/roots/t-b-ayn/"
+  ],
+  "checks": [
+    "Six shared Quran tests pass",
+    "Both languages resolve canonical quotes",
+    "Complete source block coverage",
+    "Unique IDs and derivative anchors",
+    "Reader files unchanged",
+    "git diff --check"
+  ],
+  "deployment": "Local source only; user will build/push. No full build or online deployment check."
+}

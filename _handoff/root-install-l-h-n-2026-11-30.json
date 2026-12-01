@@ -1,0 +1,35 @@
+{
+  "root": "l-h-n",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Preserved complete article with bilingual mirror",
+    "Qualified attribution of al-Qattal poem and noted tafhamu/tafqahu variant",
+    "Distinguished conditional recognition by signs from emphatic recognition through speech",
+    "Separated assessment of conduct from lexical meaning; corrected description of 47:31",
+    "Removed unsupported musical comparative gloss and unproved chronology implied by section heading"
+  ],
+  "formatting_changes": [
+    "Established root template, form card, TOC, full canonical shared quote 47:30"
+  ],
+  "metadata_changes": [
+    "Established l-h-n paths preserved, bilingual registry published"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lHn",
+    "https://islamweb.net/ar/library/content/122/7459/لحن",
+    "https://ablibrary.net/book_content/b/6789/227?lang=ar",
+    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لحن"
+  ],
+  "limitations": [
+    "Live concept directories checked; q-w-l and ayn-r-d live requests failed. q-w-l repository evidence read; no unverified link added.",
+    "No full build, push or online deployment check; user publishes."
+  ],
+  "checks": [
+    "Complete source-block coverage",
+    "Shared canonical verse resolved in both languages",
+    "Unique IDs, form card and verse links checked",
+    "No reader HTML changed",
+    "Six shared Quran tests",
+    "git diff --check"
+  ]
+}

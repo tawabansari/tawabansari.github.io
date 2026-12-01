@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-30",
+  "installed": [
+    "l-j-j",
+    "l-h-d"
+  ],
+  "updated": [
+    "b-h-r"
+  ],
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": {
+    "l-j-j": [
+      "Historical claims limited to classical and near-revelation evidence; poetry attributed, exact pre-Quranic date unproved.",
+      "23:75 conditional meaning preserved in explanatory prose.",
+      "27:44 perceived water distinguished from actual water, and glass construction acknowledged.",
+      "Removed unsupported attribution of wave/persistence analogy to unspecified lexicographers.",
+      "24:40 uses canonical translation scarcely sees, replacing faulty supplied near-not-see gloss."
+    ],
+    "l-h-d": [
+      "Historical evidence limitation scoped to examined materials; Hassan poem attributed.",
+      "Poem conditional construction translated with bracketed implied satirical consequence and Messenger title.",
+      "All six occurrences included; variant reading claims cross-checked."
+    ],
+    "b-h-r": [
+      "15 quote groups replaced by shared mechanism yielding16 individual verses per language, including separate55:19 and55:20.",
+      "Additional standalone excerpts replaced by explanatory verse references; grammatical phrase seven seas retained as syntax example.",
+      "Repaired pre-existing al-bihar card anchor to bihar."
+    ]
+  },
+  "formatting": [
+    "Established root template, RTL/LTR, TOCs and derivative-specific card links.",
+    "Existing b-h-r anchors preserved."
+  ],
+  "metadata": [
+    "Both new roots marked published in local catalog with updated summaries.",
+    "No path changes to b-h-r."
+  ],
+  "checks": [
+    "6 shared Quran tests passed.",
+    "Resolved4,6,16 full verses per language for l-j-j,l-h-d,b-h-r respectively.",
+    "Unique IDs, local Quran reference anchors and card destinations validated.",
+    "Complete source block coverage validated:92 l-j-j blocks and113 l-h-d blocks, excluding replaced quote translations/references."
+  ],
+  "reader_changes": "This task wrote no Quran reader files. Hash comparison detected independent concurrent changes to fa/en003-al-imran/units/063.html; these were left untouched. All other reader HTML hashes matched.",
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=ljj",
+    "https://corpus.quran.com/qurandictionary.jsp?q=lHd",
+    "https://almougem.com/search.php?mdatabase=lmougem&query=لجج",
+    "https://poetry.dct.gov.ae/poems/29406-صبا-صبوة-بل-لج-وهو-لجوج",
+    "https://ar.wikisource.org/wiki/لو_كنت_من_هاشم_أو_من_بني_أسد",
+    "https://ablibrary.net/book_content/b/11383/413",
+    "https://quranpedia.app/books/b8650/s57.html"
+  ],
+  "limitations": [
+    "Live concept directories available; live related root URLs b-h-r,m-w-j,z-y-gh unavailable through web tool, so repository versions used.",
+    "Some primary-source digital pages available only as indexed excerpts, not full-page fetches; no claim of inspecting a printed Diwan edition.",
+    "Poetry attribution and exact dating remain qualified.",
+    "No commit, push, full build, generated _site check, or deployment wait."
+  ]
+}

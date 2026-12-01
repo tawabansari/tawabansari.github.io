@@ -1,0 +1,28 @@
+{
+  "root": "l-b-d",
+  "status": "installed locally",
+  "changes": [
+    "Qualified pre-Islamic generalization and poem attribution",
+    "Poem libad vocalization follows al-Wahidi transmission; sabu/kanu variant identified",
+    "Historical poem date limitation retained",
+    "Generic Persian payambar replaced with Muhammad in interpretive reading"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lbd",
+    "https://quranpedia.net/surah/1/72/book/475",
+    "https://ablibrary.net/book_content/b/8342/306?lang=ar",
+    "https://qurangallery.com/maktabah/book/31/1000",
+    "https://www.islamweb.net/ar/library/content/122/7415/?idfrom=7402&idto=7402"
+  ],
+  "checks": [
+    "64 source blocks mirrored",
+    "3 canonical shared quotations each language",
+    "Unique anchors and card destinations",
+    "Reader hashes unchanged"
+  ],
+  "limitations": [
+    "Poem checked through scholarly transmission with Diwan reference; original Diwan edition not independently inspected",
+    "Live concept directories checked; live r-k-m failed, local source consulted",
+    "No full build or deployment; user pushes"
+  ]
+}
