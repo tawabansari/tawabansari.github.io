@@ -1,0 +1,23 @@
+{
+  "root": "sh-r-k",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Completed Quran quotations throughout thematic sections in Persian and English",
+    "Replaced fragment introductions with connected prose; 9:31 summary now includes the Messiah mentioned in the previously omitted middle",
+    "Separated Quran source blocks from commentary; lexical examples in grammatical analysis preserved"
+  ],
+  "formatting_changes": [
+    "19 shared quote blocks resolving 22 complete individual ayat per language",
+    "Preserved all existing section IDs and card anchors"
+  ],
+  "metadata_changes": "None; URLs, titles and front matter unchanged",
+  "checks": [
+    "Both language quote blocks resolved successfully against canonical Quran reader",
+    "22 full Arabic verses present in resolved output per language",
+    "Existing IDs preserved and all local anchors valid",
+    "Reader files unchanged",
+    "Six shared Quran tests passed",
+    "git diff --check passed"
+  ],
+  "deployment": "Local edits only; user handles build and publication."
+}

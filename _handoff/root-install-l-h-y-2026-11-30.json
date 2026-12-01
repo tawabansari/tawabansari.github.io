@@ -1,0 +1,33 @@
+{
+  "root": "l-h-y",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Installed full Persian and English mirror",
+    "Qualified poetic attribution and recorded jaw plural variant",
+    "Removed unestablished restriction to male camels",
+    "Simplified contextual meaning of ba and separated Aaron’s explanation from quoted command",
+    "Used Nabi/Prophet terminology",
+    "Limited legal conclusion to what the sole occurrence establishes, rather than unsupported corpus-wide assertion"
+  ],
+  "formatting_changes": [
+    "Established template, TOC, form card and full shared Quran quote 20:94"
+  ],
+  "metadata_changes": [
+    "Existing bilingual paths preserved; registry status published"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lHy",
+    "https://islamweb.net/ar/library/content/122/7460/لحا",
+    "https://github.com/OpenArabic/0100AH/blob/master/data/0037IbnMuqbil/0037IbnMuqbil.Diwan/0037IbnMuqbil.Diwan.JK007530-ara1",
+    "https://najafdesertlibrary.com/book/المحكم-والمحيط-الأعظم/v/3/p/444"
+  ],
+  "checks": [
+    "Full source block coverage",
+    "Canonical verse resolution in Persian and English",
+    "Anchors and reader links valid",
+    "Reader files unchanged",
+    "Six shared Quran tests pass",
+    "git diff --check pass"
+  ],
+  "deployment": "Local installation only; no build, commit, push or deployment polling."
+}

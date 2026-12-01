@@ -1,0 +1,30 @@
+{
+  "root": "ل ذ ذ",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "changes": [
+    "Qualified pre-Islamic scope; preserved uncertainty of poem dating",
+    "Corrected sharp-edged teeth in poem translation",
+    "Limited classical examples to attested speech and sleep",
+    "Clarified non-foul water wording"
+  ],
+  "quotes": [
+    "37:46",
+    "47:15",
+    "43:71"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=l%2A%2A",
+    "https://www.islamweb.net/ar/library/content/122/7485/",
+    "https://books.islam-db.com/book/شرح_القصائد_السبع_الطوال_الجاهليات/307"
+  ],
+  "checks": [
+    "Full bilingual coverage",
+    "Shared quotes resolve",
+    "Cards resolve",
+    "Reader files unchanged"
+  ],
+  "deployment": "Not built, committed or pushed; user publishes"
+}

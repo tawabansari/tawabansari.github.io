@@ -1,0 +1,32 @@
+{
+  "root": "ل ز ب",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "changes": [
+    "Qualified historical definition and poetic attribution",
+    "Replaced unverified poem-variant assertion with attested parallel idioms",
+    "Removed unsupported historical building-use claim while retaining material description"
+  ],
+  "quotes": [
+    "37:11",
+    "55:14"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lzb",
+    "https://babelmadina.com/livre/q_lisan/70",
+    "https://www.islamweb.net/ar/library/content/124/4017/"
+  ],
+  "limitations": [
+    "Live related root pages unavailable via web; used repository counterparts",
+    "No independent dating or manuscript collation of poem; no such claim retained"
+  ],
+  "checks": [
+    "64-block bilingual coverage",
+    "Two shared full quotations resolved per language",
+    "IDs and card destinations checked",
+    "Reader files unchanged"
+  ],
+  "deployment": "Local files only; no build, commit or push"
+}

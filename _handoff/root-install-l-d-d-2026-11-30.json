@@ -1,0 +1,35 @@
+{
+  "root": "l-d-d",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Full Persian and English mirror installed",
+    "Qualified historical opening and poetic attribution",
+    "Explained descriptive and elative analyses of aladd; added corresponding translation alternative",
+    "Clarified that khisam alone does not determine which disputant is right",
+    "Replaced generic Persian payambar with Muhammad in reference to 58:1"
+  ],
+  "formatting_changes": [
+    "Existing template, TOC, separate aladd/ludd card anchors",
+    "Full canonical shared quotes 2:204 and 19:97"
+  ],
+  "metadata_changes": [
+    "Existing l-d-d paths retained, bilingual registry status published"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=ldd",
+    "https://islamweb.net/ar/library/content/122/2207/خصم",
+    "https://www.islamweb.net/ar/library/content/61/255/"
+  ],
+  "checks": [
+    "66 source blocks covered",
+    "Both canonical verses resolve in both languages",
+    "Unique IDs and verified reader links",
+    "Reader HTML unchanged",
+    "Six shared Quran tests pass",
+    "git diff --check pass"
+  ],
+  "limitations": [
+    "Live concept directories checked; j-d-l live page unavailable, repository article inspected instead",
+    "Local installation only; no full build, push or deployment polling"
+  ]
+}

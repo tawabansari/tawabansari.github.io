@@ -1,0 +1,38 @@
+{
+  "root": "l-d-n",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Full Persian and English mirror installed",
+    "Identified ladun as non-derived grammatical noun; index grouping does not prove derivation from softness",
+    "Dated transmitted poetic occasion to Uhud and matched opening wa-ma to Ibn Hisham text; restored near-distance image in translation",
+    "Removed conflation of authority and proof in 17:80 paraphrase",
+    "Preserved distinction between source and absence of mediation"
+  ],
+  "formatting_changes": [
+    "Established root template and five form cards with contextual targets",
+    "13 shared full verse quotations per language; other occurrences individually referenced"
+  ],
+  "metadata_changes": [
+    "Published existing bilingual paths in registry",
+    "Fixed escaped Unicode in Persian summary"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=ldn",
+    "https://islam.ad/sd/ibnhisham/161",
+    "https://www.islamweb.net/ar/library/content/215/282/",
+    "https://www.islamweb.org/ar/library/index.php?ID=7480&bk_no=122&flag=1&page=bookcontents"
+  ],
+  "checks": [
+    "18 occurrences in 17 ayat checked against corpus",
+    "143 source blocks covered",
+    "Shared verse resolution in both languages",
+    "Cards, IDs and canonical verse anchors checked",
+    "Reader files unchanged",
+    "Six shared Quran tests pass",
+    "git diff --check pass"
+  ],
+  "limitations": [
+    "Live concept directories accessible; requested live ayn-n-d root unavailable",
+    "No build, commit, push or deployment polling; user publishes"
+  ]
+}

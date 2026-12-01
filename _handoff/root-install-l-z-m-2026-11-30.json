@@ -1,0 +1,36 @@
+{
+  "root": "ل ز م",
+  "changes": [
+    "Qualified historical dating and attribution of poem",
+    "Removed unverified variant claim; retained directly attested حتف reading",
+    "Distinguished tool-name attestation from pre-Quranic dating",
+    "Acknowledged both mercy and evidence antecedents in 11:28",
+    "Clarified rejection of imposing guidance in summary",
+    "Acknowledged alternate دعاؤكم construction in 25:77"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lzm",
+    "https://islamweb.net/ar/library/content/122/7496/لزم",
+    "https://quran-tafsir.net/makky/sura11-aya28.html",
+    "https://www.arabdict.com/ar/عربي-عربي/ملزم"
+  ],
+  "quotes": [
+    "11:28",
+    "17:13",
+    "17:14",
+    "48:26",
+    "20:129",
+    "25:77"
+  ],
+  "validation": [
+    "Bilingual source coverage",
+    "Full shared quotations resolve",
+    "Cards and unique IDs checked",
+    "Quran reader hashes unchanged"
+  ],
+  "limitations": [
+    "Live related root pages unavailable; repository used",
+    "Poem composition date not independently established"
+  ],
+  "publication": "Local installation; no build, push or commit"
+}
