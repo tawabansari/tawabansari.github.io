@@ -1,0 +1,55 @@
+{
+  "root": "ل ه م",
+  "slug": "l-h2-m",
+  "date": "2026-12-01",
+  "status": "Bilingual article installed locally; both follow-up interpretations reviewed and completed; no push or deployment",
+  "content_changes": [
+    "Separated lexical definition from interpretation about human capacities.",
+    "Qualified historical connection between swallowing and inspiration.",
+    "Condensed comparison with wahy as requested.",
+    "Acknowledged alternative subject interpretation of 91:9 and 91:10 while retaining the preferred responsibility reading.",
+    "Removed research preamble and trailing editorial instructions from publication.",
+    "Clarified that connection to formation of the self does not establish timing, mechanism, or complete innate moral knowledge.",
+    "Added separate verified 81:28 and 81:29 references, preserving both human willing and its dependence on divine willing without reducing dependence to general laws or inferring compulsion.",
+    "Synchronized conclusion with these qualifications."
+  ],
+  "formatting_changes": [
+    "Root template, linked derivative card, contents, RTL/LTR.",
+    "Five complete independent shared verses: 91:7, 91:8, 90:10, 91:9, 91:10.",
+    "Verified bilingual taqwa concept links."
+  ],
+  "metadata_changes": [
+    "Existing l-h2-m slug used; bilingual registry set to published with updated summaries."
+  ],
+  "validation": [
+    "119 source blocks mirrored; all retained prose blocks accounted for.",
+    "Internal anchors and canonical verse destinations passed.",
+    "Shared verse resolution passed in both languages.",
+    "Six shared Quran tests passed.",
+    "git diff --check passed.",
+    "Canonical shared translations reviewed; article translation proposal preserved separately.",
+    "No verse units or word boxes modified.",
+    "Follow-up: existing five full quotations still resolve in both languages; Takwir anchors verified separately.",
+    "Follow-up: hashes confirm all Quran reader HTML remained unchanged."
+  ],
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lhm",
+    "https://almougem.com/search.php?mdatabase=lmougem&query=لهم",
+    "https://quran.ksu.edu.sa/tafseer/qortobi/sura91-aya8.html",
+    "https://quran.ksu.edu.sa/tafseer/tabary/sura91-aya9.html",
+    "https://quran-tafsir.net/qotb/sura91-aya8.html",
+    "https://forqan.co/fa/quran-terminology/",
+    "https://forqan.co/en/quran-terminology/",
+    "https://forqan.co/fa/quran-terminology/taqwa/",
+    "https://forqan.co/en/quran-terminology/taqwa/",
+    "https://quran.com/81/28",
+    "https://quran.com/81/29",
+    "https://quran.com/91/8"
+  ],
+  "limitations": [
+    "Independent dated pre-Quranic evidence not established.",
+    "Live root-page access failed for f-j-r and w-h-y; repository counterparts and related roots consulted.",
+    "No full-site build or deployment; local resolver and tests only."
+  ],
+  "pending": []
+}

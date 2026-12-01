@@ -1,0 +1,46 @@
+{
+  "root": "ل م س",
+  "slug": "l-m-s",
+  "date": "2026-12-01",
+  "source": "/Users/tawab/.codex/attachments/845fb7ef-2fed-4847-951b-9e2f6a263ed8/Pasted text.txt",
+  "scope": "Local Persian and complete English installation; no push or deployment",
+  "content_changes": [
+    "Balanced both purification readings; distinguished lexical possibilities from legal conclusions; retained contact as the base proposal and intercourse as an explained contextual reading.",
+    "Qualified independence of classical sexual-meaning evidence where it derives from exegesis of these same verses.",
+    "Preserved poetic final المصلّ; regularized يلمس vocalization to lexical يَلْمِسُ and explained shortened final form.",
+    "Specified Hafs forms and the variant reading; did not copy corpus misclassification of لامستم as Form I.",
+    "Added full independent supporting verses 57:12,2:236,2:237,2:187.",
+    "Removed research preamble and installation instructions from published prose."
+  ],
+  "formatting_changes": [
+    "Established bilingual root template, table of contents and four form cards with individual targets",
+    "12 shared Quran quotations per language, each resolved independently from canonical reader"
+  ],
+  "metadata_changes": [
+    "Both l-m-s pages installed; titles, summaries and publication status updated in registry"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lms",
+    "https://ablibrary.net/book_content/b/18481/92?lang=ar",
+    "https://www.islamweb.net/ar/library/content/122/7613/لمس",
+    "https://khzanah.com/books/923/text/ar/33",
+    "https://ablibrary.net/book_content/b/12702/242?lang=fa",
+    "https://forqan.co/fa/articles/salat-in-the-quran/",
+    "https://forqan.co/fa/quran-terminology/",
+    "https://forqan.co/en/quran-terminology/"
+  ],
+  "evidence_limits": [
+    "Labid verse located in diwan page92 with surrounding journey and awakening context; exact pre-Islamic date not established.",
+    "Direct live access to m-s-s failed; no new link to unverified live destination added.",
+    "Canonical reader translations retained; no protected word boxes edited.",
+    "Both recitations attested; morphology alone cannot settle semantic/legal dispute."
+  ],
+  "checks": [
+    "All 144 source blocks accounted for, with quote translation and reference blocks replaced by shared mechanism",
+    "12 distinct complete verses resolved per language",
+    "All four cards and local section anchors validated",
+    "6 shared Quran unit tests passed",
+    "git diff --check passed"
+  ],
+  "publication": "Full site build and online publication left to user as requested."
+}

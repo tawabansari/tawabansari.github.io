@@ -1,0 +1,46 @@
+{
+  "root": "ل ه ث",
+  "slug": "l-h2-th",
+  "date": "2026-12-01",
+  "status": "Installed locally in Persian and English; not pushed or deployed",
+  "content_changes": [
+    "Separated physical panting from figurative pursuit and contextual moral judgment.",
+    "Qualified pre-Quranic evidence; Classical lexicography does not establish a dated pre-Quranic usage.",
+    "Identified modern figurative example as contemporary.",
+    "Corrected explanation of aw as coordination, not a conditional particle.",
+    "Qualified inference concerning ritual purity: comparison alone establishes neither ruling.",
+    "Used approved Persian Messenger equivalent."
+  ],
+  "formatting_changes": [
+    "Established root template, linked form card and contents.",
+    "Three independent shared full Quran quotations: 7:175, 7:176, 7:177.",
+    "Removed repeated partial standalone Arabic quotations; kept contextual explanation.",
+    "Formatted lexical examples as Arabic paragraphs."
+  ],
+  "metadata_changes": [
+    "Published bilingual registry entry and updated summaries.",
+    "Used existing slug l-h2-th; bilingual page paths."
+  ],
+  "validation": [
+    "Bilingual internal links and verse anchors verified from repository.",
+    "Unique IDs and card/TOC anchors passed.",
+    "Shared verse resolution passed for both languages.",
+    "Six shared Quran tests passed.",
+    "git diff --check passed.",
+    "No Quran reader or protected word boxes edited."
+  ],
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lhv",
+    "https://islamweb.net/ar/library/content/122/7631/لهث",
+    "https://www.islamicbook.ws/adab/la/lsan-alarb-011.html",
+    "https://www.islamarchive.cc/maagem?search=لهث",
+    "https://www.arabdict.com/ar/عربي-عربي/لاهث",
+    "https://sina.birzeit.edu/qabas/lemma/2021486700",
+    "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/summer-heat-safety-tips-dogs"
+  ],
+  "limitations": [
+    "Live concept directories checked in both languages; live access to related h2-w-y, zha-m-a and l-gh-b pages failed, repository text used.",
+    "No independently dated pre-Quranic witness established.",
+    "No full site build or deployment performed; user handles publishing."
+  ]
+}

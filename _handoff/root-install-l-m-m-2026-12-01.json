@@ -1,0 +1,47 @@
+{
+  "root": "ل م م",
+  "slug": "l-m-m",
+  "date": "2026-12-01",
+  "source": "/Users/tawab/.codex/attachments/ab67239d-708d-4936-8cb0-880f7774b825/Pasted text.txt",
+  "scope": "Review and local Persian/English installation; no deployment",
+  "content_changes": [
+    "Separated gathering from approaching/visiting without asserting a proven shared historical origin.",
+    "Distinguished minor faults from nonpersistent lapses and clarified where explanations derive from exegesis rather than independent lexical evidence.",
+    "Preserved canonical minor-lapses translation and explained passing-lapses alternative; no canonical reader changes.",
+    "Attributed halumma analyses to Khalil and Farra, explaining that analyses do not prove historical etymology; halumma kept outside definite-root form cards.",
+    "Qualified inheritance appropriation as contextual interpretation, not part of lamm in isolation.",
+    "Condensed 11 repetitive ending blocks; English mirrors revised Persian."
+  ],
+  "formatting_changes": [
+    "Existing root template, contents, two derivative cards and separate halumma section",
+    "9 complete independent shared Quran quotations per language"
+  ],
+  "metadata_changes": [
+    "Created both l-m-m pages",
+    "Updated registry titles, summaries and publication status"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lmm",
+    "https://www.islamweb.net/ar/library/content/122/7624/لمم",
+    "https://quran.ksu.edu.sa/tafseer/tabary/sura53-aya32.html",
+    "https://lib.rafed.net/view.php?b_id=2071&page=262&type=c_fbook",
+    "https://uqu.edu.sa/en/App/Poetry/Poems/255",
+    "https://ar.wikisource.org/wiki/ألم_خيال_موهنا_من_تماضرا",
+    "https://forqan.co/fa/quran-terminology/",
+    "https://forqan.co/en/quran-terminology/"
+  ],
+  "limits": [
+    "University poetry archive appeared in search but direct opening failed; transmitted poem also checked in Wikisource; no claim of personally inspecting printed diwan.",
+    "Exact pre-Quranic date of the poem not independently established.",
+    "Live related roots j-m-ayn, j-m-m and a-th-m unavailable through browser tool; repository counterparts consulted instead.",
+    "No protected verse word boxes or reader translations changed.",
+    "No full build or online deployment; user handles publication."
+  ],
+  "validation": [
+    "130 revised source blocks accounted for in each language, excluding replaced quote translations/references",
+    "9 complete quotations resolved against canonical reader in each language",
+    "Card/section anchors verified",
+    "6 shared Quran tests passed",
+    "git diff --check passed"
+  ]
+}

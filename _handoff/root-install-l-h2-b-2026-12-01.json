@@ -1,0 +1,45 @@
+{
+  "root": "ل ه ب",
+  "slug": "l-h2-b",
+  "date": "2026-12-01",
+  "source": "/Users/tawab/.codex/attachments/c09a2f44-2bc1-4a11-a156-354745b6440a/Pasted text.txt",
+  "content_changes": [
+    "Clarified that classical and Quranic flame meaning is secure, but the horse poem does not independently establish its pre-Quranic chronology.",
+    "Separated attested non-Quranic forms from the sole Quranic noun; distinguished two flame occurrences from one occurrence in a byname.",
+    "Clarified that a flame distinguished from smoke does not imply that the entire fire produces no smoke.",
+    "Disclosed both word-order and final-phrase poetic variants; avoided combining variant translations.",
+    "Attributed mountain-passage analysis to Ibn Faris without endorsing it as proven historical derivation.",
+    "Shortened medical terminology to distinguish later usage without unnecessary clinical assertions."
+  ],
+  "formatting_changes": [
+    "Established bilingual root layout and derivative card",
+    "Six independent complete shared Quran quotations in each language"
+  ],
+  "metadata_changes": [
+    "Used existing registry slug l-h2-b rather than guessed l-h-b",
+    "Both pages created; registry titles, summaries and publication status updated"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lhb",
+    "https://ablibrary.net/book_content/b/14213/54?lang=ar",
+    "https://ablibrary.net/book_content/b/5405/245?lang=en",
+    "https://www.islamweb.net/ar/library/content/122/7642/?idfrom=7629&idto=7629",
+    "https://www.masaha.org/book/view/3707/page/261",
+    "https://forqan.co/quran-terminology/fa/roots/n-w-r/",
+    "https://forqan.co/fa/quran-terminology/",
+    "https://forqan.co/en/quran-terminology/"
+  ],
+  "limitations": [
+    "Exact poem date and chronological priority of senses unproven.",
+    "Live t-b-b access failed; local counterpart consulted.",
+    "No canonical Quran translations or protected word boxes edited.",
+    "Full build, push and online deployment left to user."
+  ],
+  "validation": [
+    "All 100 source blocks represented or replaced by shared Quran source",
+    "Six complete quotes resolved in each language",
+    "Section/card anchors checked",
+    "Six shared Quran tests passed",
+    "git diff --check passed"
+  ]
+}
