@@ -1,0 +1,23 @@
+{
+  "scope": "Requested section 13.1 only, both languages",
+  "changes": "Replaced incomplete Arabic quotations and citation-only blocks with full canonical shared Arabic, translations and independent references",
+  "verses": [
+    "2:112",
+    "4:125",
+    "31:22"
+  ],
+  "reason_extra": "31:22 was also incomplete in the same subsection",
+  "prose": "Unchanged",
+  "remaining_scope": "Other sections not audited or rewritten",
+  "live_access": "Root page unavailable through web; repository inspected",
+  "final_validation": {
+    "jekyll": "passed",
+    "library_preparation": "passed; 3958 published pages",
+    "shared_quran_check": "passed; 4412 quotations across 366 pages",
+    "targeted_text_check": "passed; 110 quotations across 12 pages",
+    "browser": "28 desktop/mobile views passed",
+    "word_boxes": "24:63 FA/EN unchanged; 38 lexical boxes pass completeness check",
+    "git_diff_check": "passed",
+    "deployment": "not pushed or deployed"
+  }
+}

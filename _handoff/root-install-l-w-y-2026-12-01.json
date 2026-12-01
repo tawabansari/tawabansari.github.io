@@ -1,0 +1,55 @@
+{
+  "root": "l-w-y",
+  "date": "2026-12-01",
+  "operation": "Bilingual local installation with authorized editorial corrections; no commit/push/deploy.",
+  "paths": [
+    "quran-terminology/fa/roots/l-w-y/index.html",
+    "quran-terminology/en/roots/l-w-y/index.html"
+  ],
+  "content_changes": [
+    "Removed normative correct-direction restriction from subtitle; compacted early evidence without removing either poem; clarified metaphorical debt evidence and uncertain historical etymology of flag; consistent Messenger/فرستاده; contextual testimony rendering of 4:135 in both canonical translations; Messenger capitalization in English 3:153 and 63:5."
+  ],
+  "formatting_changes": [
+    "Five complete shared Quran verses in each language, independent references, linked derivative cards, TOC, RTL/LTR, existing visual template.",
+    "Removed source preamble, research counters, favicons, and trailing editorial instructions."
+  ],
+  "metadata_changes": [
+    "Existing registry slug retained; FA/EN status set to published (local catalog status only)."
+  ],
+  "validation": [
+    "Jekyll build passed with local Darwin gem-platform compatibility invocation.",
+    "Shared-verse resolution stage and check-shared-quran: 2656 quotations across 100 generated pages including the four new pages. Full prepare-library/search/export pipeline was not rerun.",
+    "test_shared_quran: six tests passed.",
+    "71 lexical boxes passed check-root-boxes; non-translation bytes of all six checked reader units identical to pre-edit snapshot.",
+    "check-reflection-quotes: no issues in edited units.",
+    "Eight browser views: both roots, both languages, 390px and 1280px; no horizontal overflow or unresolved placeholders.",
+    "All new-page internal links and verse anchors checked against generated files."
+  ],
+  "research_limits": [
+    "Live concept directories checked in both languages. Some live root URLs and English arrogance article fetch failed; repository content and installed destinations used for those checks.",
+    "Poetic attribution and exact dates are qualified rather than presented as independently dated inscriptions.",
+    "Canonical provisional-translation notices preserved."
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=lwy",
+      "purpose": "Five Hafs occurrences and morphology"
+    },
+    {
+      "url": "https://www.islamweb.net/ar/library/content/122/7673/?idfrom=&idto=&start=",
+      "purpose": "Lisan al-Arab, لوى; lexical senses and poetic witness"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura4-aya135.html",
+      "purpose": "Two readings and rival derivational analyses"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/baghawy/sura63-aya5.html",
+      "purpose": "Form I / Form II readings"
+    },
+    {
+      "url": "https://mc.dlib.nyu.edu/files/books/cornell_aco000008/cornell_aco000008_lo.pdf",
+      "purpose": "Imru al-Qays lexical witness, printed p29 / PDF33"
+    }
+  ]
+}

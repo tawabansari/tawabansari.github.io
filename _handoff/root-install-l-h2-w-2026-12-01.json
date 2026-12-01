@@ -1,0 +1,55 @@
+{
+  "root": "ل ه و",
+  "slug": "l-h2-w",
+  "date": "2026-12-01",
+  "status": "Bilingual local installation complete; not pushed or deployed",
+  "content_changes": [
+    "Added complete 62:9 as requested.",
+    "Reduced repeated definitions, conclusions, and duplicate lexical examples.",
+    "Identified passive tulahha as a reported noncanonical reading attributed to Abu Jafar al-Baqir, not the canonical reader Abu Jafar al-Madani.",
+    "Clarified jussive of yulhihim, participial syntax of lahiyah, Luqman readings, and feminine trade pronoun in 62:11.",
+    "Qualified historical derivations and interpretive wife/child senses.",
+    "Preserved ordinary speech in Yusuf as reported speech rather than endorsement.",
+    "Translation examples use references and paraphrases, not repeated incomplete Arabic quotations."
+  ],
+  "formatting_changes": [
+    "19 independent full shared quotations per language; poem preserved separately.",
+    "Four derivative cards target relevant sections.",
+    "Bilingual contents and RTL/LTR."
+  ],
+  "metadata_changes": [
+    "Existing l-h2-w slug used; bilingual registry published with summaries."
+  ],
+  "validation": [
+    "All 16 occurrences in 15 verses checked against concordance and canonical reader.",
+    "All 15 relevant verse references present in article.",
+    "19 shared verses resolve in both languages.",
+    "Internal links, IDs and cards passed.",
+    "Six shared Quran tests passed; git diff --check passed.",
+    "No Quran reader or word boxes edited.",
+    "Jekyll build and targeted built-page canonical text checks passed",
+    "Desktop and mobile browser checks passed"
+  ],
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lhw",
+    "https://almougem.com/search.php?mdatabase=lmougem&query=لهو",
+    "https://islamport.com/l/adb/5542/28.htm",
+    "https://ablibrary.net/book_content/b/3869/264",
+    "https://holyquran.net/tafseer/view.php?book=majma&ch=31&vr=1"
+  ],
+  "limitations": [
+    "Poem attributed to pre-Islamic Imru al-Qays; individual dating not established.",
+    "Live concept directories accessible; related root pages inaccessible via browser tool, repository evidence consulted.",
+    "Corpus labels talahha Form I; linguistic analysis identifies Form V with initial ta omitted."
+  ],
+  "final_validation": {
+    "jekyll": "passed",
+    "library_preparation": "passed; 3958 published pages",
+    "shared_quran_check": "passed; 4412 quotations across 366 pages",
+    "targeted_text_check": "passed; 110 quotations across 12 pages",
+    "browser": "28 desktop/mobile views passed",
+    "word_boxes": "24:63 FA/EN unchanged; 38 lexical boxes pass completeness check",
+    "git_diff_check": "passed",
+    "deployment": "not pushed or deployed"
+  }
+}

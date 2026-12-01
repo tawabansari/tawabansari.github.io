@@ -1,0 +1,67 @@
+{
+  "changes": [
+    "Qualified the date and attribution of the poetic witness.",
+    "Shortened repeated comparison between tasallul and liwadh.",
+    "Clarified that the alternative accusative analysis does not make liwadh a same-root verbal noun of yatasallalun.",
+    "Updated only direct FA and EN translations of 24:63 per explicit source instruction; preserved all Arabic and word-button metadata byte-for-byte."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lw*",
+    "https://www.islamweb.net/ar/library/content/122/7659/لوذ",
+    "https://www.arabicacademy.gov.eg/ar/search_engine/roots/لوذ",
+    "https://ablibrary.net/book_content/b/6775/106?lang=ar",
+    "https://quran.ksu.edu.sa/tafseer/qortobi/sura24-aya63.html"
+  ],
+  "slug": "l-w-dh",
+  "date": "2026-12-01",
+  "status": "installed locally; not pushed or deployed",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "shared_verses": [
+    [
+      24,
+      63
+    ],
+    [
+      24,
+      62
+    ],
+    [
+      113,
+      1
+    ]
+  ],
+  "formatting": [
+    "Established root layout, bilingual TOC and derivative cards",
+    "Complete independent canonical shared Quran quotations",
+    "Research preambles and trailing work instructions excluded"
+  ],
+  "metadata": [
+    "Existing registered routes preserved; registry status published"
+  ],
+  "evidence_limits": [
+    "Poetic attribution does not independently establish exact composition date.",
+    "Live concept directories checked; unavailable related root pages checked in repository."
+  ],
+  "checks": [
+    "Shared resolver succeeds in both languages",
+    "Internal anchors and verse links verified",
+    "Six shared-Quran tests pass",
+    "No reader word-box changes",
+    "Jekyll build passed using existing Darwin 25 native extensions in the local Darwin 26 runtime; no dependency source changes",
+    "Targeted built-page Arabic and translations match canonical hashes and full text",
+    "Desktop and mobile browser checks passed; no horizontal overflow"
+  ],
+  "final_validation": {
+    "jekyll": "passed",
+    "library_preparation": "passed; 3958 published pages",
+    "shared_quran_check": "passed; 4412 quotations across 366 pages",
+    "targeted_text_check": "passed; 110 quotations across 12 pages",
+    "browser": "28 desktop/mobile views passed",
+    "word_boxes": "24:63 FA/EN unchanged; 38 lexical boxes pass completeness check",
+    "git_diff_check": "passed",
+    "deployment": "not pushed or deployed"
+  }
+}

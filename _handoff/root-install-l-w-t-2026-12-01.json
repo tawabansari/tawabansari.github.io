@@ -1,0 +1,66 @@
+{
+  "changes": [
+    "Qualified Classical Arabic definition rather than claiming independently established pre-Quranic usage.",
+    "Explained that even verbal analysis of lata does not establish waw-root derivation; distinguished LYT and laysa analyses.",
+    "Corrected poet name to Shabib ibn Juayl and hunna vocalization; preserved alternative attribution and wording.",
+    "Named Abu Amr for 49:14 hamza reading."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lwt",
+    "https://almougem.com/search.php?mdatabase=lmougem&query=لوت",
+    "https://ketabonline.com/ar/books/2119/read?index=5716693/5716697&page=380&part=1",
+    "https://ablibrary.net/book_content/b/18689/54?lang=ar"
+  ],
+  "slug": "l-w-t",
+  "date": "2026-12-01",
+  "status": "installed locally; not pushed or deployed",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "shared_verses": [
+    [
+      38,
+      3
+    ],
+    [
+      49,
+      14
+    ],
+    [
+      52,
+      21
+    ]
+  ],
+  "formatting": [
+    "Established root layout, bilingual TOC and derivative cards",
+    "Complete independent canonical shared Quran quotations",
+    "Research preambles and trailing work instructions excluded"
+  ],
+  "metadata": [
+    "Existing registered routes preserved; registry status published"
+  ],
+  "evidence_limits": [
+    "Poetic attribution does not independently establish exact composition date.",
+    "Live concept directories checked; unavailable related root pages checked in repository."
+  ],
+  "checks": [
+    "Shared resolver succeeds in both languages",
+    "Internal anchors and verse links verified",
+    "Six shared-Quran tests pass",
+    "No reader word-box changes",
+    "Jekyll build passed using existing Darwin 25 native extensions in the local Darwin 26 runtime; no dependency source changes",
+    "Targeted built-page Arabic and translations match canonical hashes and full text",
+    "Desktop and mobile browser checks passed; no horizontal overflow"
+  ],
+  "final_validation": {
+    "jekyll": "passed",
+    "library_preparation": "passed; 3958 published pages",
+    "shared_quran_check": "passed; 4412 quotations across 366 pages",
+    "targeted_text_check": "passed; 110 quotations across 12 pages",
+    "browser": "28 desktop/mobile views passed",
+    "word_boxes": "24:63 FA/EN unchanged; 38 lexical boxes pass completeness check",
+    "git_diff_check": "passed",
+    "deployment": "not pushed or deployed"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "changes": [
+    "Restricted forms list to forms substantively examined; preserved separation of lexical and Quranic forms.",
+    "Explained the wine merchants banners in the poetic witness without generalizing all pre-Islamic social values.",
+    "Distinguished feminine plural subject suffix, protective nun and object ya in lumtunnani.",
+    "Explained jussive talumuni: dropped inflectional nun versus retained protective nun.",
+    "Preserved contextual distinction and lexical overlap of malum and mulim.",
+    "Avoided inserting self-reproach as an explicit object in base rendering of lawwama."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lwm",
+    "https://www.ar.kotar.co.il/kotarapp/index/Page.aspx?nBookID=99288064&nPageID=99289677&nTocEntryID=99289874",
+    "https://libraryofarabicliterature.org/assets/DiwanAntarahPDF.pdf",
+    "https://www.islamweb.net/ar/library/content/122/7399/index.php?ID=7683&bk_no=122&idfrom=7670&idto=7670&page=bookcontents_ver3",
+    "https://quran.ksu.edu.sa/tafseer/tabary/sura75-aya2.html"
+  ],
+  "slug": "l-w-m",
+  "date": "2026-12-01",
+  "status": "installed locally; not pushed or deployed",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "shared_verses": [
+    [
+      12,
+      32
+    ],
+    [
+      14,
+      22
+    ],
+    [
+      68,
+      30
+    ],
+    [
+      68,
+      31
+    ],
+    [
+      5,
+      54
+    ],
+    [
+      17,
+      29
+    ],
+    [
+      17,
+      39
+    ],
+    [
+      23,
+      6
+    ],
+    [
+      70,
+      30
+    ],
+    [
+      51,
+      54
+    ],
+    [
+      37,
+      142
+    ],
+    [
+      51,
+      40
+    ],
+    [
+      75,
+      2
+    ],
+    [
+      75,
+      14
+    ],
+    [
+      75,
+      15
+    ]
+  ],
+  "formatting": [
+    "Established root layout, bilingual TOC and derivative cards",
+    "Complete independent canonical shared Quran quotations",
+    "Research preambles and trailing work instructions excluded"
+  ],
+  "metadata": [
+    "Existing registered routes preserved; registry status published"
+  ],
+  "evidence_limits": [
+    "Poetic attribution does not independently establish exact composition date.",
+    "Live concept directories checked; unavailable related root pages checked in repository."
+  ],
+  "checks": [
+    "Shared resolver succeeds in both languages",
+    "Internal anchors and verse links verified",
+    "Six shared-Quran tests pass",
+    "No reader word-box changes",
+    "Jekyll build passed using existing Darwin 25 native extensions in the local Darwin 26 runtime; no dependency source changes",
+    "Targeted built-page Arabic and translations match canonical hashes and full text",
+    "Desktop and mobile browser checks passed; no horizontal overflow"
+  ],
+  "final_validation": {
+    "jekyll": "passed",
+    "library_preparation": "passed; 3958 published pages",
+    "shared_quran_check": "passed; 4412 quotations across 366 pages",
+    "targeted_text_check": "passed; 110 quotations across 12 pages",
+    "browser": "28 desktop/mobile views passed",
+    "word_boxes": "24:63 FA/EN unchanged; 38 lexical boxes pass completeness check",
+    "git_diff_check": "passed",
+    "deployment": "not pushed or deployed"
+  }
+}

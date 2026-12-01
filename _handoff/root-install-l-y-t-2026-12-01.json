@@ -1,0 +1,59 @@
+{
+  "root": "l-y-t",
+  "date": "2026-12-01",
+  "operation": "Bilingual local installation with authorized editorial corrections; no commit/push/deploy.",
+  "paths": [
+    "quran-terminology/fa/roots/l-y-t/index.html",
+    "quran-terminology/en/roots/l-y-t/index.html"
+  ],
+  "content_changes": [
+    "Distinguished attested semantic overlap from historical derivation of LYT/LWT/ALT; disclosed أعنى/أغنى poetic variant; qualified attribution to Ruʾba and noted ندى/دحى variation; standardized Rasul as فرستاده; separated wish particle and neck sense from proven verbal derivation."
+  ],
+  "formatting_changes": [
+    "Five complete shared Quran verses in each language, independent references, linked derivative cards, TOC, RTL/LTR, existing visual template.",
+    "Removed source preamble, research counters, favicons, and trailing editorial instructions."
+  ],
+  "metadata_changes": [
+    "Existing registry slug retained; FA/EN status set to published (local catalog status only)."
+  ],
+  "validation": [
+    "Jekyll build passed with local Darwin gem-platform compatibility invocation.",
+    "Shared-verse resolution stage and check-shared-quran: 2656 quotations across 100 generated pages including the four new pages. Full prepare-library/search/export pipeline was not rerun.",
+    "test_shared_quran: six tests passed.",
+    "71 lexical boxes passed check-root-boxes; non-translation bytes of all six checked reader units identical to pre-edit snapshot.",
+    "check-reflection-quotes: no issues in edited units.",
+    "Eight browser views: both roots, both languages, 390px and 1280px; no horizontal overflow or unresolved placeholders.",
+    "All new-page internal links and verse anchors checked against generated files."
+  ],
+  "research_limits": [
+    "Live concept directories checked in both languages. Some live root URLs and English arrogance article fetch failed; repository content and installed destinations used for those checks.",
+    "Poetic attribution and exact dates are qualified rather than presented as independently dated inscriptions.",
+    "Canonical provisional-translation notices preserved."
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=lyt",
+      "purpose": "Single verbal occurrence"
+    },
+    {
+      "url": "https://islamweb.net/ar/library/content/122/7676/ليت",
+      "purpose": "Lisan: diminish, prevent, neck, reported litnahum variant, Adi poem and animal referent"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura49-aya14.html",
+      "purpose": "Readings and Adi poem interpretation"
+    },
+    {
+      "url": "https://ablibrary.net/book_content/b/14656/223?lang=ar",
+      "purpose": "Maqayis al-lugha 5:223 and editor’s attribution caveat for rajaz"
+    },
+    {
+      "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco002476/princeton_aco002476_lo.pdf#page=65",
+      "purpose": "Indexed printed Diwan variant أغنى; direct PDF retrieval unavailable"
+    },
+    {
+      "url": "https://lib.rafed.net/view.php?b_id=1965&page=225&type=c_fbook",
+      "purpose": "Tahdhib al-lugha recorded ولت يلت alongside لات يليت and ألت يألت"
+    }
+  ]
+}
