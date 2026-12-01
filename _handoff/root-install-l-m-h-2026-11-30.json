@@ -1,0 +1,40 @@
+{
+  "root": "ل م ح",
+  "slug": "l-m-h",
+  "date": "2026-11-30",
+  "scope": "Persian installation and complete English mirror; local only",
+  "content_changes": [
+    "Corrected poetic reading كمضيء and disclosed disputed attribution to Aws ibn Hajar and Ubayd ibn al-Abras.",
+    "Shortened non-Quranic examples and later usage as requested.",
+    "Distinguished syntactic oneness from the root meaning; qualified historical linkage of flash and glance.",
+    "Replaced fixed-duration wording in conclusion with comparison; explained equivalent Qur’anic renderings."
+  ],
+  "formatting_changes": [
+    "Existing root template, TOC and form card",
+    "Three independent shared verse blocks in each language: 16:77,54:50,54:49"
+  ],
+  "metadata_changes": [
+    "Both root pages created; existing registry entry marked published in each language"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lmH",
+    "https://ablibrary.net/book_content/b/14710/465",
+    "https://almougem.com/search.php?mdatabase=lmougem&query=لمح",
+    "https://forqan.co/quran-terminology/fa/roots/b-sad-r/",
+    "https://forqan.co/fa/quran-terminology/",
+    "https://forqan.co/en/quran-terminology/"
+  ],
+  "tests": [
+    "6 shared Quran tests passed",
+    "Each shared quotation resolved against canonical reader in both languages",
+    "Internal section anchors verified",
+    "git diff --check passed"
+  ],
+  "limitations": [
+    "No full build, deploy or push; user handles publication.",
+    "Canonical English 16:77 uses blink while 54:50 uses glance. Both are explained in the article; reader translations unchanged.",
+    "Related b-sad-r study has broader claims identifying sight with responsibility, and incomplete quotations 17:59 and22:46; not altered outside current root scope.",
+    "Poetry is transmitted with disputed attribution; precise pre-Quranic date not independently established."
+  ],
+  "protected_reader_boxes": "No reader files or word-box metadata edited."
+}
