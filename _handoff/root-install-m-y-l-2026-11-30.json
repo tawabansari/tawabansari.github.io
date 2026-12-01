@@ -1,0 +1,30 @@
+{
+  "root": "m-y-l",
+  "status": "installed locally",
+  "changes": [
+    "Historical introduction limited to evidence",
+    "Removed unsupported exact rider weight distribution",
+    "Quranic imperfect forms listed accurately",
+    "Single assault distinguished from lexical assertion of suddenness",
+    "Emotional interpretation of 4:129 labeled contextual rather than explicit lexical restriction"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=myl",
+    "https://usul.ai/t/sharh-mucallaqat/36",
+    "https://quran.ksu.edu.sa/tafseer/tabary/sura4-aya129.html",
+    "https://www.islamicbook.ws/adab/la/lsan-alarb-063.html"
+  ],
+  "checks": [
+    "83 blocks mirrored",
+    "3 complete shared verses in each language",
+    "6 shared Quran tests pass",
+    "IDs/card anchors/source coverage pass",
+    "Reader hashes unchanged",
+    "git diff --check pass"
+  ],
+  "limits": [
+    "Live concept directories checked; live m-y-d unavailable; local installed root used",
+    "Exact date of poem not independently established",
+    "No full build or deployment; user pushes"
+  ]
+}

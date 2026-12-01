@@ -1,0 +1,23 @@
+{
+  "root": "m-y-z",
+  "status": "installed locally",
+  "changes": [
+    "Preserved near-bursting qualifier in conclusion for 67:8",
+    "Made addressees and Messenger exception explicit in 3:179 discussion",
+    "Distinguished later nominal senses from Quranic forms",
+    "Removed research footer"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=myz",
+    "https://islamweb.net/ar/library/content/122/8028/ميز",
+    "https://ablibrary.net/book_content/b/12702/233?lang=ar",
+    "https://forqan.co/quran-terminology/fa/roots/f-r-q/"
+  ],
+  "checks": [
+    "4 canonical quotes per language",
+    "85 source blocks mirrored",
+    "Cards/anchors checked",
+    "Reader files unchanged"
+  ],
+  "deployment": "User pushes; no full build performed"
+}

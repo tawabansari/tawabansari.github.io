@@ -1,0 +1,28 @@
+{
+  "root": "m-y-r",
+  "status": "installed locally",
+  "changes": [
+    "Qualified historical wording",
+    "Mayyara defined without unsupported restriction to desert-to-town travel",
+    "Qualified MYR/MWR contrast because yamuruhu is recorded for supplying provisions",
+    "Completed 2:249,33:53,5:89,2:184 quotations in tt-ayn-m in both languages",
+    "Removed draft note in both tt-ayn-m pages"
+  ],
+  "validation": [
+    "48 source blocks mirrored",
+    "Canonical shared verse resolution passed",
+    "6 shared verse tests passed",
+    "Reader hashes unchanged",
+    "git diff --check passed"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=myr",
+    "https://www.islamweb.com/ar/library/index.php?ID=8027&bk_no=122&flag=1&page=bookcontents",
+    "https://www.islamweb.net/ar/library/content/204/996/"
+  ],
+  "limits": [
+    "Live concept directories checked; live tt-ayn-m inaccessible, local article consulted",
+    "Other pre-existing quotation/layout issues in tt-ayn-m remain outside the four specified corrections",
+    "No full build or deployment; user pushes"
+  ]
+}

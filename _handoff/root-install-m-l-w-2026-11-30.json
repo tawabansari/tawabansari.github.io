@@ -1,0 +1,56 @@
+{
+  "root": "م ل و",
+  "slug": "m-l-w",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Subtitle includes dictation branch.",
+    "Qualified dating of Bishr and Ibn Muqbil witnesses; removed unverified precise Islamic dating for Ibn Muqbil. Recorded يأتي/يمشي variant.",
+    "Distinguished الملوان witness from أملّ verb.",
+    "Expanded Quran 47:25 variant-reading analysis and differentiated prolonged hopes interpretation from canonical respite translation.",
+    "Clarified traditional amalla/amla alternation without presenting root indexing as proven historical derivation.",
+    "English mirror; research footer excluded."
+  ],
+  "formatting_changes": [
+    "Established bilingual template, TOC, three correctly targeted derivative cards, eight full independent canonical shared quotations."
+  ],
+  "metadata_path_changes": [
+    "Confirmed m-l-w bilingual routes installed; registry status, titles, summaries updated."
+  ],
+  "checks": {
+    "root_occurrences": 10,
+    "root_verses": [
+      "3:178",
+      "7:183",
+      "13:32",
+      "19:46",
+      "22:44",
+      "22:48",
+      "25:5",
+      "47:25",
+      "68:45"
+    ],
+    "all_root_verses_read": true,
+    "source_blocks": 102,
+    "shared_resolution": true,
+    "links_anchors": true,
+    "reader_unchanged": true,
+    "shared_quran_tests": 6,
+    "diff_check": true
+  },
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mlw",
+    "https://holyquran.net/tafseer/view.php?book=tebyan&ch=47&vr=21",
+    "https://quran.ksu.edu.sa/tafseer/qortobi/sura19-aya46.html",
+    "https://www.islamarchive.cc/ketab_content/6317/p-50",
+    "https://ablibrary.net/book_content/b/4695/226",
+    "https://ablibrary.net/book_content/b/14312/281?lang=ar",
+    "https://www.altafsir.com/Tafasir.asp?LanguageId=1&UserProfile=0&tAyahNo=282&tDisplay=yes&tMadhNo=2&tSoraNo=2&tTafsirNo=19"
+  ],
+  "limitations": [
+    "Several full external pages unavailable; indexed excerpts used where noted. Exact poem dates not established.",
+    "Live concept directories checked; live m-l-l and a-j-l inaccessible, repository content consulted.",
+    "Canonical Persian 13:32 still uses رسولانی rather than approved فرستادگانی; left unchanged for separate Quran translation review.",
+    "Canonical 47:25 selects respite; article presents prolonged hopes as interpretive alternative.",
+    "No full build, commit, push, or deployment."
+  ]
+}

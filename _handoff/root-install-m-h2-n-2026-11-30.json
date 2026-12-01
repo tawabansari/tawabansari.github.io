@@ -1,0 +1,50 @@
+{
+  "root": "م ه ن",
+  "slug": "m-h2-n",
+  "date": "2026-11-30",
+  "content_changes": [
+    "Clarified horse-use interpretation in al-Asha verse; removed unsupported hunting detail and stated dating limits.",
+    "Distinguished classical mahna/mihna vocalizations and common profession use.",
+    "Separated biological complexity from lexical meaning.",
+    "Full English mirror; editorial research notes excluded."
+  ],
+  "formatting_changes": [
+    "Established bilingual template, derivative card, contents, seven independent canonical shared verses."
+  ],
+  "metadata_path_changes": [
+    "Verified m-h2-n route; updated bilingual registry title, summary, status."
+  ],
+  "checks": {
+    "root_occurrences": 4,
+    "root_verses": [
+      "32:8",
+      "77:20",
+      "43:52",
+      "68:10"
+    ],
+    "supporting_quotations": [
+      "68:11",
+      "68:12",
+      "3:178"
+    ],
+    "source_blocks": 84,
+    "bilingual_coverage": true,
+    "shared_resolution": true,
+    "links_anchors": true,
+    "reader_unchanged": true,
+    "shared_quran_tests": 6,
+    "diff_check": true
+  },
+  "research_sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=mhn",
+    "https://islamweb.net/ar/library/content/122/7995/مهن",
+    "https://forqan.co/fa/quran-terminology/",
+    "https://forqan.co/en/quran-terminology/"
+  ],
+  "limitations": [
+    "Poem wording and attribution checked in Lisan al-Arab, not a directly inspected diwan; precise dating unknown.",
+    "Live h2-w-n retrieval failed. Local article confirms partial quotes of 24:15, 25:63, 30:27, 22:18; recorded for separate revision.",
+    "Canonical translations reused without modifying reader content or word boxes.",
+    "No full build, commit, push, or deployment."
+  ]
+}

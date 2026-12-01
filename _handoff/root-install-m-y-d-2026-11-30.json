@@ -1,0 +1,35 @@
+{
+  "root": "m-y-d",
+  "date": "2026-11-30",
+  "status": "installed locally; user deploys",
+  "content_changes": [
+    "Qualified classical evidence versus demonstrable pre-Quranic usage",
+    "Mayyad gloss restricted to swaying/inclination",
+    "Preserved second/third-person distinction in translation recommendations",
+    "Conclusion distinguishes lexical classification from historical etymology",
+    "Removed research notes from published prose"
+  ],
+  "related_changes": {
+    "r-s-w": "Replaced partial 31:10 and 41:10 quotations with full canonical shared verses in Persian and English; other article content unchanged"
+  },
+  "checks": [
+    "5 occurrences in 5 verses verified",
+    "103 source blocks mirrored; 5 shared verses per language",
+    "6 shared-Quran tests pass",
+    "Shared verse resolution and anchor checks pass",
+    "Reader file hashes unchanged",
+    "git diff --check passes"
+  ],
+  "limits": [
+    "Poem available in modern transmitted text; firm attribution/date not established",
+    "Live concept directories checked; live r-s-w unavailable, local source consulted",
+    "Additional pre-existing partial quotations in r-s-w remain outside the two explicitly requested locations",
+    "Canonical translations of 5:112 and 5:114 say table/spread without explicit food; article recommendations remain separate; canonical reader not edited"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=myd",
+    "https://www.islamweb.net/ar/library/content/122/8025/ميد",
+    "https://almuslih.org/wp-content/uploads/Library/Reynolds,%20G%20-%20On%20the%20Qur%E2%80%99%C4%81n%E2%80%99s%20M%C4%81%E2%80%99ida.pdf",
+    "https://ar.wikisource.org/wiki/ذنبي_لعبلة_ذنب_غير_مغتفر_ذنبي_لعبلة_ذنب_غير_مغتفر"
+  ]
+}
