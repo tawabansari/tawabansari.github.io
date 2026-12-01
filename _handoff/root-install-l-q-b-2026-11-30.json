@@ -1,0 +1,40 @@
+{
+  "root": "ل ق ب",
+  "slug": "l-q-b",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Corrected al-sawata in poetic witness to the documented accusative reading and adjusted translation to offensive bynames, not all bynames.",
+    "Condensed laqab/nabz comparison into contextual syntax with lexical overlap.",
+    "Removed seven repetitive paragraphs."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lqb",
+    "https://www.islamweb.net/ar/library/content/122/7579/لقب",
+    "https://najafdesertlibrary.com/book/شرح-الكافية-الشافية/v/1/p/313",
+    "https://ablibrary.net/book_content/b/11477/112"
+  ],
+  "limitations": [
+    "Date and individual authorship of poetic witness not established.",
+    "Some primary-source pages available only through indexed excerpts; live related-root access failed, local studies consulted."
+  ],
+  "quotation": [
+    49,
+    11
+  ],
+  "formatting": [
+    "Existing bilingual root template",
+    "Shared full verse and canonical translation",
+    "Derivative anchor and TOC"
+  ],
+  "registry": "Published in both languages",
+  "reader_edits": false,
+  "deployment": "Local only; user handles push.",
+  "checks": [
+    "Both shared quotations resolve",
+    "Source-block completeness",
+    "Anchor validity"
+  ]
+}

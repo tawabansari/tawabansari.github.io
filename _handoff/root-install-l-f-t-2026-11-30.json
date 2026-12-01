@@ -1,0 +1,36 @@
+{
+  "root": "ل ف ت",
+  "slug": "l-f-t",
+  "date": "2026-11-30",
+  "local_only": true,
+  "content_changes": [
+    "Corrected poem vocalization natunu and karraka.",
+    "Qualified grammatical interpretation of exception in 11:81; added separate-statement reading and avoided definite permission to look back.",
+    "Removed inaccurate claim that shared translation selects exception from family.",
+    "Preserved full article and English mirror; excluded research preface."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lft",
+    "https://ablibrary.net/book_content/b/14213/83?lang=ar",
+    "https://www.islamweb.net/ar/library/content/122/7568/لفت",
+    "https://islamport.com/l/qur/861/334.htm",
+    "https://islamicbook.ws/adab/la/almqtdhb-005.html"
+  ],
+  "quran_refs": [
+    "10:78",
+    "11:81",
+    "15:65"
+  ],
+  "limitations": [
+    "Live related roots sad-r-f, ayn-r-dad and f-t-l unavailable through web tool; local pages consulted.",
+    "Existing canonical Persian 11:81 says رسولان rather than approved فرستادگان. Left canonical reader and protected word boxes unchanged; flagged separately.",
+    "No full build, push or deployment."
+  ],
+  "validation": [
+    "75 source blocks mirrored",
+    "3 full shared quotations resolved per language",
+    "Card anchors and unique IDs verified",
+    "Six shared-Quran tests passed",
+    "git diff --check passed"
+  ]
+}

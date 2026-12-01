@@ -1,0 +1,63 @@
+{
+  "root": "ل ظ ي",
+  "slug": "l-zha-y",
+  "date": "2026-11-30",
+  "local_only": true,
+  "content_changes": [
+    "Historical opening qualified; attributed poem preserved; attested mawqif/mawtin variant recorded without unsupported claim of consulting a diwan.",
+    "Reading limited to Ruways from Yaqub, gemination in connected recitation and light initial ta when starting.",
+    "Both 92:14 verb and 70:15 proper noun included despite different corpus classifications.",
+    "Research footer excluded from public article."
+  ],
+  "related_audit": {
+    "root": "n-w-r",
+    "languages": [
+      "fa",
+      "en"
+    ],
+    "shared_quote_slots_per_language": 23,
+    "prose_preserved": true,
+    "refs": [
+      "2:17",
+      "20:10",
+      "56:71",
+      "36:80",
+      "2:24",
+      "2:39",
+      "9:81",
+      "98:6",
+      "10:5",
+      "71:16",
+      "2:257",
+      "64:8",
+      "42:52",
+      "7:157",
+      "57:12",
+      "57:13",
+      "24:35",
+      "22:8",
+      "25:61",
+      "33:46"
+    ]
+  },
+  "sources": [
+    "https://islamweb.net/ar/library/content/122/7531/لظي",
+    "https://corpus.quran.com/qurandictionary.jsp?q=lZy",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(70:15:3)",
+    "https://corpus.quran.com/wordmorphology.jsp?location=(92:14:3)",
+    "https://quranpedia.app/books/b8650/s44.html",
+    "https://islamcontent.com/storage/contents/4064/ar-qarat-ya3qoob-new.pdf",
+    "https://forqan.co/quran-terminology/fa/roots/n-w-r/"
+  ],
+  "limits": [
+    "Exact date of attributed poem not independently established.",
+    "No full site build, push or deployment performed."
+  ],
+  "validation": [
+    "77 source blocks mirrored with two shared quotation slots in each language",
+    "Shared resolver: all 50 quotation instances across four pages resolve to complete canonical Arabic and language-specific translations",
+    "Unique IDs and local card anchors verified",
+    "n-w-r prose retained verbatim",
+    "No Quran reader/word-box edits performed"
+  ]
+}

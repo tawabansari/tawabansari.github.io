@@ -1,0 +1,39 @@
+{
+  "root": "ل ف ح",
+  "slug": "l-f-h",
+  "date": "2026-11-30",
+  "local_only": true,
+  "content_changes": [
+    "Clarified sole root occurrence is 23:104; remaining verses are contextual/comparative.",
+    "Replaced requested comparison verse 21:68 with 22:22 (al-hariq), updating explanation in both languages.",
+    "Qualified classical dictionary dating instead of unsupported earliest-dictionaries claim.",
+    "Clarified heat-without-contact example does not exclude direct flame contact or define afterlife physics.",
+    "Restricted sword-blow etymology statement to attested analysis connecting it with n-f-h, removing unsupported metaphor attribution.",
+    "Excluded research preface and English editing prompts from public article."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lfH",
+    "https://tafsir.app/lisan/لفح",
+    "https://www.islamweb.net/ar/library/content/122/7570/لفح",
+    "https://ablibrary.net/book_content/b/12561/37?lang=ar"
+  ],
+  "quran_refs": [
+    "23:104",
+    "23:103",
+    "21:46",
+    "22:22"
+  ],
+  "limitations": [
+    "No independent datable pre-Islamic witness established.",
+    "Live related-root pages unavailable through web tool; local texts consulted.",
+    "No full build, push or deployment."
+  ],
+  "validation": [
+    "Bilingual source coverage",
+    "Four complete canonical quotations resolved per language",
+    "Card destinations and unique IDs",
+    "Six shared-Quran tests passed",
+    "git diff --check passed"
+  ],
+  "reader_changes": "None"
+}

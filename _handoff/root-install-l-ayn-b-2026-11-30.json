@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-30",
+  "root": "ل ع ب",
+  "slug": "l-ayn-b",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "local_only": true,
+  "content_changes": [
+    "Qualified opening historical claim and attributed Tarafah poem cautiously.",
+    "Distinguished ludba/plaything (لُعْبَة) from lidba/type or manner of play (لِعْبَة).",
+    "Revised 7:98 discussion to reflect its interrogative warning and explicit divine punishment.",
+    "Used canonical shared quotations and language-specific installed translations; did not modify canonical reader text.",
+    "Excluded research footer and external search labels from public article."
+  ],
+  "quran_review": {
+    "occurrences": 20,
+    "verb": 9,
+    "verbal_noun": 8,
+    "active_participle": 3,
+    "shared_quote_slots_per_language": 10,
+    "references": [
+      "6:91",
+      "7:98",
+      "9:65",
+      "12:12",
+      "21:2",
+      "43:83",
+      "44:9",
+      "52:12",
+      "70:42",
+      "5:57",
+      "5:58",
+      "6:32",
+      "6:70",
+      "7:51",
+      "29:64",
+      "47:36",
+      "57:20",
+      "21:16",
+      "21:55",
+      "44:38"
+    ]
+  },
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lEb",
+    "https://www.islamweb.net/ar/library/content/122/7532/لعب",
+    "https://www.islamarchive.cc/ketab_content/66853/p-61",
+    "https://www.islambook.com/sd/library/heritage-0381ibnhusaynnaysaburi-mabsutfiqiraatcashar?section=45",
+    "https://khzanah.com/books/5531/text/ar/18",
+    "https://forqan.co/fa/quran-terminology/",
+    "https://forqan.co/en/quran-terminology/"
+  ],
+  "limitations": [
+    "Exact poem date not independently established.",
+    "Live access to related ayn-b-th, h2-z-l and kh-w-dad pages failed; repository texts were consulted. No new links to unavailable live destinations were introduced.",
+    "No full site build, push or deployment performed."
+  ],
+  "checks": [
+    "145 source blocks mirrored with shared quotations replacing 10 Arabic/translation/reference triples",
+    "Full canonical text resolved for every shared quotation in both languages",
+    "20 root occurrences checked against corpus and canonical reader",
+    "Unique IDs and card destinations verified",
+    "Reader file hashes unchanged",
+    "Six shared-Quran tests passed",
+    "git diff --check passed"
+  ]
+}

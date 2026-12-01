@@ -1,0 +1,41 @@
+{
+  "root": "ل س ن",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "source_blocks": 181,
+  "changes": [
+    "Qualified pre-Islamic claim and poetic attribution",
+    "Separated material analogy from historical derivation",
+    "Clarified 24:15 commentary as an interpretive image, not a speed definition",
+    "Restored the conditional scope of 60:2"
+  ],
+  "occurrences": 25,
+  "occurrence_verses": 24,
+  "full_shared_quotes": 16,
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lsn",
+    "https://adab.wiki/wiki/شرح_المعلقات_التسع/زهير_بن_أبي_سلمى",
+    "https://arabiclexicon.hawramani.com/لَسَنَ/",
+    "https://forqan.co/quran-terminology/fa/roots/sad-d-q/"
+  ],
+  "validation": [
+    "Bilingual source-block coverage",
+    "All occurrence verse references covered",
+    "Full shared verses resolve",
+    "Card IDs valid",
+    "Shared Quran unit tests pass",
+    "Diff whitespace check passes"
+  ],
+  "reader_changes_by_this_task": false,
+  "concurrent_reader_hash_changes": [
+    "quran-reflection/en/003-al-imran/units/064.html",
+    "quran-reflection/fa/003-al-imran/units/064.html"
+  ],
+  "limitations": [
+    "Poem date not independently established",
+    "English live sad-d-q page unavailable; no unverified link added"
+  ],
+  "deployment": "Local installation only; no build, commit or push"
+}

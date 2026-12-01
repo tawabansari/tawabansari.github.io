@@ -1,0 +1,37 @@
+{
+  "root": "ل ف ظ",
+  "slug": "l-f-zha",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Clarified lafz/qawl as contextual roles rather than an absolute sound/meaning division.",
+    "Condensed Quran discussion; retained independent contextual references to 50:16 and 50:17.",
+    "Preserved historical qualification of attributed poetry."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lfZ",
+    "https://tafsir.app/iraab-aldarweesh/50/18",
+    "https://babelmadina.com/livre/q_sihah/3364"
+  ],
+  "limitations": [
+    "Exact composition date of attributed poetry not established.",
+    "Live related root access failed; local articles consulted."
+  ],
+  "formatting": [
+    "Existing bilingual root template",
+    "Shared canonical quotation 50:18",
+    "Separate verse links and Arabic direction"
+  ],
+  "metadata": [
+    "Published bilingual root registry entries"
+  ],
+  "reader_edits": false,
+  "deployment": "Local files only; user handles push.",
+  "checks": [
+    "Shared verse resolution in both languages",
+    "Complete source blocks",
+    "Unique IDs and valid local anchors"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "root": "ل ط ف",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "changes": [
+    "Qualified poetic attribution; retained unknown composition date",
+    "Corrected size to weight for mithqal in 31:16 commentary",
+    "Preserved Nabi title in 33:34 context",
+    "Recast claim about Joseph’s difficulties as a contextual reading rather than an independently established account of foresight"
+  ],
+  "source_blocks": 127,
+  "shared_quotes": [
+    "18:19",
+    "6:103",
+    "31:16",
+    "67:14",
+    "12:100",
+    "22:63",
+    "42:19",
+    "33:34"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lTf",
+    "https://islamweb.net/ar/library/content/122/7525/لطف",
+    "https://forqan.co/quran-terminology/fa/roots/r-h-m/"
+  ],
+  "validation": [
+    "Full bilingual source coverage",
+    "Eight complete shared verses resolve in each language",
+    "Card targets and IDs checked"
+  ],
+  "reader_files_edited_by_task": false,
+  "reader_hash_changes_during_task": [],
+  "limitations": [
+    "Live kh-b-r and r-a-f pages failed; repository counterparts consulted",
+    "Poem composition date not independently verified"
+  ],
+  "publication": "Local installation only; no build, commit or push"
+}

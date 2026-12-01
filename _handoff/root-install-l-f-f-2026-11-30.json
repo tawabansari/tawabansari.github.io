@@ -1,0 +1,54 @@
+{
+  "root": "ل ف ف",
+  "slug": "l-f-f",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Corrected proposed singular of alfaf from laff to liff.",
+    "Qualified pre-Quranic historical claims and the role of ba in 75:29.",
+    "Removed five repetitive paragraphs as requested.",
+    "Kept alternative readings separate from direct translations; canonical translations supplied by shared mechanism."
+  ],
+  "quotes": [
+    [
+      17,
+      104
+    ],
+    [
+      75,
+      29
+    ],
+    [
+      78,
+      16
+    ],
+    [
+      78,
+      14
+    ],
+    [
+      78,
+      15
+    ]
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lff",
+    "https://najafdesertlibrary.com/book/شرح-مقامات-الحريري/v/2/p/298",
+    "https://tafsir.app/iraab-aldarweesh/75/29",
+    "https://www.islamweb.net/ar/library/content/206/5612/jquery.cookie.js",
+    "https://books.rafed.net/view/2681/page/417"
+  ],
+  "limitations": [
+    "Exact date of attributed al-Asha poem unestablished. Place-name variants exist.",
+    "Some full lexical pages and live related-root access failed; search extracts and local related studies were used alongside accessible primary texts."
+  ],
+  "checks": [
+    "Both languages resolve all five canonical quotations",
+    "Source completeness and local anchors",
+    "Cards target individual derivatives"
+  ],
+  "reader_edits": false,
+  "deployment": "Local installation only; user handles push."
+}
