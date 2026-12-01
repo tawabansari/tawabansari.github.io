@@ -1,0 +1,58 @@
+{
+  "root": "ل ق ح",
+  "slug": "l-q-h",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Qualified pre-Islamic dating and poetic transmission; explained kishafan and thifal.",
+    "Distinguished two semantic readings from variant recitations; retained canonical fertilizing translation with laden reading separately explained.",
+    "Separated ancient water/cloud-bearing explanation from modern pollen/aerosol applications.",
+    "Removed wheat and barley from examples implying reliance on wind pollination.",
+    "Narrowed semantic-core conclusion to Quranic branch; unrelated tribal expression remains separate."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lqH",
+    "https://tafsir.app/tabari/15/22",
+    "https://books.islam-db.com/book/شرح_القصائد_العشر/117",
+    "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+    "https://www.fao.org/4/t0681E/t0681e02.htm",
+    "https://extension.umn.edu/agriculture/specialty-crops/pollination/requirements"
+  ],
+  "limitations": [
+    "Precise date of individual poetic line not established.",
+    "Related aqm and hml consulted locally; online concept directories checked."
+  ],
+  "quotes": [
+    [
+      15,
+      22
+    ],
+    [
+      7,
+      57
+    ],
+    [
+      51,
+      41
+    ],
+    [
+      51,
+      42
+    ]
+  ],
+  "formatting": [
+    "Bilingual established root template",
+    "Shared complete Quran quotations",
+    "Arabic direction and derivative anchor"
+  ],
+  "registry": "Published in both languages",
+  "reader_edits": false,
+  "deployment": "Local only; user handles publication.",
+  "checks": [
+    "Full shared quotation resolution in both languages",
+    "Source completeness",
+    "Unique IDs and valid anchors"
+  ]
+}

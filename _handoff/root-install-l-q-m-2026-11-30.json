@@ -1,0 +1,59 @@
+{
+  "root": "ل ق م",
+  "slug": "l-q-m",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Clarified iltiqam/bal distinction as semantic emphasis, not mandatory separate stages.",
+    "Preserved overlap in swallowing and distinguished digestion and speed from lexical entailment.",
+    "Reduced nine repetitive blocks and consolidated translation conclusion.",
+    "Qualified source chronology; retained uncertainty of Luqman etymology."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lqm",
+    "https://www.almougem.com/search.php?mdatabase=lmougem&query=اللّقم",
+    "https://ar.wikisource.org/wiki/لسان_العرب_:_لغط_-",
+    "https://najafdesertlibrary.com/book/مفردات-الراغب-الإصفهاني-مع-ملاحظات-العاملي/v/1/p/658"
+  ],
+  "limitations": [
+    "No independently datable pre-Quranic witness established.",
+    "Live related root pages inaccessible; local versions consulted."
+  ],
+  "quotes": [
+    [
+      37,
+      142
+    ],
+    [
+      37,
+      144
+    ],
+    [
+      37,
+      145
+    ],
+    [
+      11,
+      44
+    ],
+    [
+      26,
+      45
+    ]
+  ],
+  "formatting": [
+    "Shared full Quran quotations",
+    "Bilingual existing root template",
+    "Derivative anchor and Arabic direction"
+  ],
+  "registry": "Published both languages",
+  "reader_edits": false,
+  "deployment": "Local only; user handles push.",
+  "checks": [
+    "Bilingual shared quotation resolution",
+    "Source completeness",
+    "Unique IDs and valid anchor targets"
+  ]
+}

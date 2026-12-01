@@ -1,0 +1,58 @@
+{
+  "root": "ل ق ف",
+  "slug": "l-q-f",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Focused Quran analysis on action, object, and outcome; removed seven repetitive blocks.",
+    "Restricted Abu Dhuayb quotation to attested hemistich and noted yatafajjar variant to avoid combining transmissions.",
+    "Clarified Hafs indicative versus jussive forms."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lqf",
+    "https://arabiclexicon.hawramani.com/لقف/",
+    "https://ablibrary.net/book_content/b/12702/385?lang=en",
+    "https://www.arabicterminology.com/?book=All&page=2&search=توقيف"
+  ],
+  "limitations": [
+    "Poetic dating and historical connection of collapse branch remain uncertain.",
+    "Recitation details corroborated by indexed primary text; some full pages unavailable."
+  ],
+  "quotes": [
+    [
+      7,
+      117
+    ],
+    [
+      7,
+      118
+    ],
+    [
+      26,
+      45
+    ],
+    [
+      20,
+      69
+    ],
+    [
+      37,
+      142
+    ]
+  ],
+  "formatting": [
+    "Shared complete quotations",
+    "Established bilingual root template",
+    "Derivative anchors and Arabic direction"
+  ],
+  "registry": "Published in both languages",
+  "reader_edits": false,
+  "deployment": "Local only; user handles push.",
+  "checks": [
+    "Shared quotation resolution",
+    "Source completeness",
+    "Unique IDs and valid card anchors"
+  ]
+}

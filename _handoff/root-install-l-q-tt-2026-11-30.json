@@ -1,0 +1,54 @@
+{
+  "root": "ل ق ط",
+  "slug": "l-q-tt",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes": [
+    "Explained multaqit active participle versus multaqat passive participle, both non-Quranic forms; no inherent guardianship, rescue or ownership.",
+    "Qualified unverified pre-Quranic dating of rajaz.",
+    "Replaced involuntary with chance discovery in poem translation.",
+    "Attributed adoption proposal specifically to Pharaoh’s wife.",
+    "Removed six repetitive blocks and retained semantic distinctions."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lqT",
+    "https://www.arabdict.com/ar/عربي-عربي/ملتقط",
+    "https://forqan.co/quran-terminology/fa/roots/l-q-y/"
+  ],
+  "limitations": [
+    "Exact date of rajaz not established. Lexical poem text was checked in the indexed Lisan al-Arab reproduction; accessible page also confirms active-participle analysis."
+  ],
+  "quotes": [
+    [
+      12,
+      10
+    ],
+    [
+      12,
+      19
+    ],
+    [
+      28,
+      8
+    ],
+    [
+      28,
+      9
+    ]
+  ],
+  "formatting": [
+    "Established bilingual root template",
+    "Four shared full verses",
+    "Derivative anchors and Arabic direction"
+  ],
+  "registry": "Published in both languages",
+  "reader_edits": false,
+  "deployment": "Local only; user handles push.",
+  "checks": [
+    "Shared verse resolution",
+    "Source completeness",
+    "Unique IDs and working card anchors"
+  ]
+}
