@@ -19,9 +19,18 @@ const root=path.resolve(__dirname,'..');
   else {const url=kind==='article'?`${lang}/articles/polygamy-in-quran`:`${lang}/principles/the-authority-of-clear-foundational-verses`;source=fs.readFileSync(path.join(root,'_site',url,'index.html'),'utf8');selector=kind==='article'?'.shared-verse':'.principle-verse';}
   await page.setContent(`<html lang="${lang}" dir="${lang==='fa'?'rtl':'ltr'}" data-forqan-theme="${theme}"><head><base href="http://preview.test/">${styles}<link rel="stylesheet" href="/assets/css/shared-quran.css"><link rel="stylesheet" href="/assets/css/principles.css"><link rel="stylesheet" href="/assets/css/verse-typography.css"></head><body><main id="main-content" class="container"></main></body></html>`);
   await page.evaluate(({source,selector,kind})=>{const node=new DOMParser().parseFromString(source,'text/html').querySelector(selector);if(!node)throw Error('Missing fixture '+selector);document.querySelector('main').append(node);document.querySelectorAll('details').forEach(e=>e.open=true);}, {source,selector,kind});
+  const openingSource=fs.readFileSync(path.join(root,`quran-reflection/${lang}/003-al-imran/index.html`),'utf8');
+  await page.evaluate(source=>{
+   const a=new DOMParser().parseFromString(source,'text/html').querySelector('p.arabic-text');
+   const opening=document.createElement('section');opening.id='opening-fixture';
+   opening.append(a.cloneNode(true),a.nextElementSibling.cloneNode(true));
+   document.querySelector('main').prepend(opening);
+  },openingSource);
+  const openingBefore=await page.locator('#opening-fixture').evaluate(e=>({html:e.innerHTML,sizes:[...e.children].map(p=>getComputedStyle(p).fontSize)}));
   const before=await page.locator('main').evaluate(e=>({buttons:[...e.querySelectorAll('button')].map(x=>x.outerHTML),arabic:[...e.querySelectorAll('p.arabic-text')].map(x=>x.textContent),links:[...e.querySelectorAll('a')].map(x=>x.getAttribute('href')).sort()}));
   await page.evaluate(async()=>{const m=await import('/assets/js/reflection-quotes.mjs');m.formatReflectionQuotes();});
   await page.evaluate(()=>document.fonts.ready);
+  assert.deepEqual(await page.locator('#opening-fixture').evaluate(e=>({html:e.innerHTML,sizes:[...e.children].map(p=>getComputedStyle(p).fontSize)})),openingBefore,'Opening basmala and translation remain unchanged');
   const formatted=await page.locator('main').innerHTML();
   await page.evaluate(async()=>{(await import('/assets/js/reflection-quotes.mjs')).formatReflectionQuotes();});
   assert.equal(await page.locator('main').innerHTML(),formatted,'Idempotent formatting');

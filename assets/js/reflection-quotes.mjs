@@ -44,6 +44,13 @@ export function formatReflectionQuotes(root = document) {
     if (arabic.closest('[data-quote-formatted]') && !arabic.closest('.shared-verse')) return;
     // Main reader verses have their own controls and layout.
     if (arabic.closest('.ayah-block') && !arabic.closest('details[data-type="reflection"]')) return;
+    // Surah/article openings keep their original basmala typography. They are
+    // outside .ayah-block, so the reader-verse guard above does not cover them.
+    const plainArabic = arabic.textContent.normalize('NFD')
+      .replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
+      .replace(/ٱ/g, 'ا').replace(/\s+/g, ' ').trim();
+    if (plainArabic === 'بسم الله الرحمن الرحيم'
+        && !arabic.closest('details[data-type="reflection"],.shared-verse,.principle-verse')) return;
     const next = arabic.nextElementSibling;
     let reference, translation;
     if (isReference(next)) {

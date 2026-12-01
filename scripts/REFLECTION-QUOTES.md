@@ -44,3 +44,5 @@ markup. The shared formatter provides borders, cell spacing, equal comparison
 columns in a three-column table, trailing references on a separate line, and a
 keyboard-focusable horizontal scroll region on narrow screens. Avoid per-verse
 styles. Verify both languages and light/dark modes at desktop and mobile widths.
+
+Opening basmalas are excluded from quotation formatting: preserve their original Arabic size and translation presentation, including links and exact approved wording. The basmala can sit outside `.ayah-block`; do not rely on that wrapper alone to protect it.
