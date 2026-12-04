@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-03",
+  "root": "k-m-h2",
+  "input": "/Users/tawab/.codex/attachments/3c934505-6bb5-4e08-996a-31b77acfc737/Pasted text.txt",
+  "status": "Local bilingual installation complete",
+  "content_changes": [
+    "Preserved blind from birth as the preferred Quranic rendering while recognizing other attested meanings; context alone is not conclusive.",
+    "Qualified the Suwayd verse: metaphorical reading does not prove actual acquired physical blindness; composition date unestablished.",
+    "Named Ibn Barri and Ibn al-Arabi where their differing analyses are directly relevant.",
+    "Compressed medical discussion and removed unsupported clinical elaboration.",
+    "Replaced incomplete 24:61 quotation with a plain summary and verified verse link.",
+    "Consolidated comparisons and conclusion.",
+    "Used baraṣ in suggested translations consistently with the existing root study.",
+    "Removed research preamble and editorial tail."
+  ],
+  "formatting_changes": [
+    "FA/EN established root layout, TOC and one derivative card",
+    "Four full canonical shared Quran quotations in each language",
+    "Verified local comparison-study and verse links"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-m-h2/index.html",
+    "quran-terminology/en/roots/k-m-h2/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=kmh",
+      "use": "Two occurrences: 3:49 and 5:110."
+    },
+    {
+      "url": "https://ablibrary.net/book_content/b/3501/536?lang=ar",
+      "use": "Lisan full entry read; blindness, sun/daylight, wandering, Suwayd verse and Ibn Barri interpretation."
+    },
+    {
+      "url": "https://tafsir.app/tabari/3/49",
+      "use": "Alternative senses and editorial discussion of Suwayd verse context."
+    },
+    {
+      "url": "https://www.islamweb.net/ar/library/index.php?ID=3724&bk_no=124&flag=1&page=bookcontents",
+      "use": "Search excerpt: Maqayis allows congenital and acquired blindness."
+    }
+  ],
+  "live_access": "Both concept directories accessible; direct baraṣ page failed. Existing bilingual repository studies read as fallback.",
+  "evidence_limits": "The lexical record is clear; the individual poem is not independently dated. No modern clinical diagnosis established.",
+  "preexisting_issues_not_changed": [
+    "English canonical 5:110 uses leper for abraṣ, unlike 3:49 and the baraṣ root study; translations in both languages also have unclosed outer quotation marks.",
+    "Shared quotation retains the canonical text and provisional status; no duplicate translation was introduced to hide the inconsistency."
+  ],
+  "reader_changes": "None.",
+  "deployment": "No commit, push or online deployment.",
+  "validation": {
+    "source": "FA/EN blocks, local links, IDs and four shared quotes passed",
+    "jekyll": "passed",
+    "prepare_library": "3980 pages passed",
+    "shared_tests": "6 passed",
+    "shared_generated": "4542 quotes across 388 pages passed",
+    "browser": "4 views: FA/EN at 390 and 1280; no overflow or unresolved placeholders",
+    "reader_changes": "None made by this task; concurrent 3:68 changes preserved."
+  }
+}

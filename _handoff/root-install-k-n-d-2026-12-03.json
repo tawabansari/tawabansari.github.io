@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-03",
+  "root": "k-n-d",
+  "input": "/Users/tawab/.codex/attachments/5038881a-ac2b-4267-9a1c-9a6b91da2e1b/Pasted text.txt",
+  "status": "Local bilingual installation complete",
+  "content_changes": [
+    "Removed unverified alternative Nimr reading كنودة; retained attested كنود.",
+    "Qualified poem dates and origin stories about Kindah.",
+    "Restricted faul analysis: intensity supported by context, not automatic recurrence or permanence.",
+    "Preserved both pronoun readings of 100:7 and compressed repeated exposition.",
+    "Separated grief, wealth attachment and ingratitude; retained limiting Quranic evidence."
+  ],
+  "formatting_changes": [
+    "Bilingual root layout, TOC and derivative card",
+    "Eight full shared Quran quotations per language",
+    "Verified local references and comparison links"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-n-d/index.html",
+    "quran-terminology/en/roots/k-n-d/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=knd",
+    "https://ar.wikisource.org/wiki/لسان_العرب_:_كاف_-",
+    "https://www.islamweb.org/ar/library/content/124/3737/باب-الكاف-والنون-وما-يثلثهما",
+    "https://quran.ksu.edu.sa/tafseer/katheer/sura100-aya7.html",
+    "https://quran.ksu.edu.sa/tafseer/katheer/sura100-aya8.html"
+  ],
+  "evidence_limits": "Poems lack independent composition dates. Lexical classification does not prove historical semantic development.",
+  "validation": {
+    "source": "Passed aligned FA/EN blocks, IDs, cards and local links",
+    "shared_tests": "6 passed",
+    "build": "Jekyll and prepare-library: 3982 pages",
+    "generated": "4558 quotations across 390 pages passed",
+    "browser": "FA/EN 390 and 1280, no overflow; screenshots inspected"
+  },
+  "reader_changes": "None by this task; concurrent 3:68 edits preserved.",
+  "deployment": "No commit or push."
+}

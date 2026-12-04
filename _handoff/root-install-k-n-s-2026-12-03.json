@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-03",
+  "status": "Local bilingual installation complete",
+  "reader_changes": "None by this task. Existing reflected-verse word boxes preserved.",
+  "deployment": "No commit or push.",
+  "validation": {
+    "source": "FA/EN block alignment, local links, unique IDs, card targets and shared references passed",
+    "shared_tests": "6 passed",
+    "build": "Jekyll and prepare-library completed: 3986 published pages",
+    "generated": "4584 shared quotations across 394 pages verified",
+    "browser": "FA/EN at 390 and 1280 pixels: no overflow or unresolved placeholders; four representative screenshots inspected across the two roots",
+    "arabic_review": "Supplied quotations reviewed against canonical reader; Uthmani/standard spelling differences retained in canonical rendering. No reader source changes."
+  },
+  "root": "k-n-s",
+  "input": "/Users/tawab/.codex/attachments/1ee1598a-15b4-49c1-bf5b-17a152bb8c82/Pasted text.txt",
+  "content_changes": [
+    "Qualified Labid as a poet of both pre-Islamic and Islamic periods; poem attribution alone does not independently date the verse.",
+    "Explained masculine plural pronouns, the two readings of qutunan and hin/yawm variation; selected the covering reading in the translation.",
+    "Explained the grammatical continuity of 81:15 and 81:16, apposition/adjective analyses and shared referent; no obligatory sequence or contradiction between movement and concealment.",
+    "Preserved stellar and animal readings, adding the receding-muzzle explanation of khunnas in some animal readings.",
+    "Named Ibn Faris where his two-root analysis differs from the proposed sweeping/retreat connection.",
+    "Removed unrelated kanisah excursus and repetitive expressions.",
+    "Retained limits on the black-hole interpretation and verified its physical caveat with NASA.",
+    "Removed research preamble and editorial tail."
+  ],
+  "formatting_changes": [
+    "FA/EN root layout, TOC and derivative card",
+    "Five full shared Quran quotations per language",
+    "Verified local comparison and verse links"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-n-s/index.html",
+    "quran-terminology/en/roots/k-n-s/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=kns",
+      "use": "Single occurrence 81:16."
+    },
+    {
+      "url": "https://islamport.com/l/adb/6595/521.htm",
+      "use": "Ibn al-Anbari, Sharh al-qasaid: coverings/groups, litter and creaking explanations; relevant full text read."
+    },
+    {
+      "url": "https://mc.dlib.nyu.edu/files/books/auc_aco001086/auc_aco001086_lo.pdf#page=98",
+      "use": "Search-indexed primary commentary excerpt: masculine plural refers to hayy; two qutunan readings."
+    },
+    {
+      "url": "https://www.islamweb.net/ar/library/content/124/3740/?idfrom=&idto=&start=",
+      "use": "Ibn Faris entry read: sweeping and concealment as separate bases."
+    },
+    {
+      "url": "https://lisan.digital/ar/kok/كنس/sozluk/lisan",
+      "use": "Primary-entry search excerpts; direct page unavailable. Lexical definitions and yawm variation also available in indexed Lisan text."
+    },
+    {
+      "url": "https://ablibrary.net/book_content/b/13069/43?lang=ar",
+      "use": "Indexed al-Jadwal primary text: apposition and adjective; direct page unavailable."
+    },
+    {
+      "url": "https://moustaqim.com/ar/قرآن/إعراب/سورة-81-التكوير/",
+      "use": "Indexed excerpt of Iʿrab al-Quran wa-bayanuh: adjective or apposition, kunnas adjective."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura81-aya16.html",
+      "use": "Animal interpretations and nonexclusive lexical reading."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura81-aya15.html",
+      "use": "Planetary and animal readings, muzzle sense, contextual preference."
+    },
+    {
+      "url": "https://science.nasa.gov/universe/black-holes/",
+      "use": "Black holes are not cosmic vacuum cleaners; gravitational effects depend on mass and distance."
+    }
+  ],
+  "live_access": "Live concept directories checked during this work. Direct KH N S pages failed in both languages; verified bilingual repository studies used.",
+  "evidence_limits": "No independently dated composition for Labid verse. Stellar identification is a contextual preference, not an exclusive lexical fact."
+}

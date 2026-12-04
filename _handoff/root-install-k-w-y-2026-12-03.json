@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-03",
+  "root": "k-w-y",
+  "status": "Completed bilingual local installation",
+  "input": "/Users/tawab/.codex/attachments/617e6e19-5872-43d1-a2f0-c3975b9233c9/Pasted text.txt",
+  "deployment": "No commit or push",
+  "reader_changes": "None; canonical9:35 and all word boxes preserved",
+  "content_changes": [
+    "Qualified historical definition as Classical Arabic; proverb not established as pre-Quranic",
+    "Changed subtitle molten object to heated object: melting is not required",
+    "Added lexical site-of-brand sense to kayyah",
+    "Specified jubahu-hum as passive subject, with sides and backs coordinated; passive imperfect feminine singular tukwa",
+    "Condensed repeated heat/branding contrast and overlapping comparison/conclusion paragraphs",
+    "Translation proposals preserve fa sequence, instrumental biha and contextual wealth referent; direct taste what you hoarded distinguished from interpretive punishment expansion"
+  ],
+  "formatting_changes": [
+    "Bilingual established template, TOC, derivative card and three verified related-root links",
+    "One full shared canonical quotation per language"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-w-y/index.html",
+    "quran-terminology/en/roots/k-w-y/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=kwy",
+      "use": "One occurrence9:35, form I passive verb"
+    },
+    {
+      "url": "https://www.islamweb.net/amp/ar/library/content/125/2680/ك-و-ى",
+      "use": "Mukhtar al-Sihah: proverb, basic verb, mikwat as branding instrument; grammatical kay distinct"
+    },
+    {
+      "url": "https://www.islamweb.net/ar/library/content/123/8379/فصل-الكاف",
+      "use": "Qamus full relevant passage1395–1402: local skin burn, instrument, kayyah site, iktawa"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya35.html",
+      "use": "Full verse and heating/branding distinction; not adopting reports of physical details"
+    },
+    {
+      "url": "https://www.almutadaber.com/index.php/irab/9/35",
+      "use": "Primary grammatical works reproduced: passive verb analysis; differing analysis of yuhma not made into sole rule"
+    }
+  ],
+  "live_access": "Live bilingual concept directories checked during this batch; direct HMY page inaccessible through web tool, actual bilingual related-root repository content consulted",
+  "validation": {
+    "source": "Passed FA/EN block parity, full canonical references, unique IDs, card targets, local destinations and publication-boundary checks.",
+    "canonical_translation": "FA existing that wealth heated and branded; EN existing passive heated/branded. Retained source, refined proposals only.",
+    "build": "Full Jekyll build and prepare-library completed successfully",
+    "shared_quran": "4714 quotations across 412 pages verified; six shared mechanism tests passed",
+    "browser": "FA/EN at 390 and 1280 px passed; Persian mobile and English desktop screenshots visually inspected",
+    "diff": "git diff --check passed"
+  }
+}

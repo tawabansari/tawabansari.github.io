@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-03",
+  "root": "k-h2-n",
+  "status": "Local bilingual installation complete",
+  "input": "/Users/tawab/.codex/attachments/e10405cc-e44f-4657-ab05-f72826c9346a/Pasted text.txt",
+  "deployment": "No commit or push",
+  "reader_changes": "None; canonical translations and all existing word-box metadata preserved",
+  "content_changes": [
+    "Distinguished Islamic-period retrospective accounts from contemporaneous pre-Islamic evidence",
+    "Separated kahin and arraf where the primary lexicon does; removed unsupported list of dream interpretation, dispute settlement and natural-sign practices",
+    "Restricted comparative Semitic discussion to verified Hebrew and Aramaic forms; no unproved borrowing direction",
+    "Clarified grammatical case of bi-kahinin and its negative predicate function",
+    "Limited 6:50 explanation to the actual denial of being an angel rather than a general ontological claim",
+    "Separated hidden subject matter from divine source in the naba comparison",
+    "Removed duplicated lexical examples and repeated full translation proposals; shared Quran quotations use the canonical reader",
+    "Kept no independently datable pre-Quranic Arabic witness as a stated limitation"
+  ],
+  "formatting_changes": [
+    "FA/EN matched root layout, TOC, derivative card and verified local links",
+    "Eleven full shared Quran quotations per language"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-h2-n/index.html",
+    "quran-terminology/en/roots/k-h2-n/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=khn",
+      "use": "Two noun occurrences:52:29,69:42"
+    },
+    {
+      "url": "https://islamweb.net/ar/library/content/122/7347/كهن",
+      "use": "Full relevant Lisan passage read: morphology, temporal claims, distinction of arraf, retrospective accounts, saj and extended uses"
+    },
+    {
+      "url": "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كهن",
+      "use": "Primary modern lexicon: forms and religious-office sense"
+    },
+    {
+      "url": "https://cal.huc.edu/oneentry.php?cits=all&lemma=khn+N",
+      "use": "Comprehensive Aramaic Lexicon: khn,khnʾ (kāhen,kāhnā), priest, with TAD A4.7R.1 and Ezra7:24 citations"
+    },
+    {
+      "url": "https://www.sefaria.org/Haggai.1.14?with=BDB",
+      "use": "Indexed BDB entry כֹּהֵן (kōhēn), priest; direct opened page displayed loading shell, not full lexicon"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura52-aya29.html",
+      "use": "Full Quran verse and early interpretation read"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura69-aya42.html",
+      "use": "Full Quran verse and interpretation read"
+    },
+    {
+      "url": "https://www.arabdict.com/en/عربي-عربي/تنبؤ",
+      "use": "Indexed Modern Arabic Dictionary definition uses takahhun in broader prediction context"
+    }
+  ],
+  "evidence_limits": "No independently datable Arabic pre-Quranic witness established; Hebrew BDB used as indexed primary excerpt, Aramaic entry directly read; no claim about loan direction or earliest semantic chronology.",
+  "live_access": "Live FA/EN concept directories checked in this installation session. Direct relevant root pages failed online; verified local bilingual studies used.",
+  "validation": {
+    "source": "Matched blocks, eleven references, unique IDs, card and local links passed",
+    "shared_tests": "Six tests passed during this batch",
+    "canonical_review": "All eleven canonical translations reviewed in both languages; uses of Persian kahin in canonical quotes retained, soothsayer proposed in article explanation",
+    "build": "3992 published pages",
+    "generated": "4634 shared quotations across400 pages verified",
+    "browser": "FA/EN at390/1280px: no overflow or unresolved placeholders; Persian mobile and English desktop screenshots inspected"
+  }
+}

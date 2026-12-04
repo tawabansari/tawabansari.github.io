@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "root": "k-l-f",
-  "status": "local installation; build verification in progress",
+  "status": "Local bilingual installation complete; ready for user deployment",
   "input": "/Users/tawab/.codex/attachments/60c776d8-a8ab-4cdd-a290-d19c84b2e7a9/Pasted text.txt",
   "content_changes": [
     "Retitled the initial section around semantic branches and their historical evidence.",
@@ -77,5 +77,14 @@
     "The unfinished English word boxes at 38:86 lack data-context for قل, أسألكم, أجر and المتكلفين. These are pre-existing reader issues and were not altered by installing this root."
   ],
   "reader_changes": "None made by this task. Unrelated reader edits appeared concurrently after the initial unchanged-hash check and were preserved.",
-  "deployment": "No commit, push, or online deployment performed."
+  "deployment": "No commit, push, or online deployment performed.",
+  "validation": {
+    "jekyll": "passed",
+    "prepare_library": "passed; 3978 published pages",
+    "shared_quran_unit_tests": "6 passed",
+    "shared_quran_generated_check": "4534 quotations across 386 pages passed",
+    "source_checks": "Matched FA/EN source blocks and Quran references; unique IDs; card destinations and all local links verified",
+    "browser": "FA/EN at 390 and 1280 pixels: no horizontal overflow or unresolved placeholders; screenshot samples inspected",
+    "diff_check": "Passed for files in this task. Concurrent unrelated reader changes excluded."
+  }
 }

@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "status": "Local bilingual installation complete",
+  "reader_changes": "None. Existing word boxes and canonical translations preserved.",
+  "deployment": "No commit or push.",
+  "formatting_changes": [
+    "Bilingual root layout, table of contents, derivative cards and verified internal links",
+    "Complete shared Quran quotations from canonical reader"
+  ],
+  "validation": {
+    "source": "Bilingual block alignment, unique IDs, card targets, installed local links and shared references passed",
+    "shared_tests": "6 passed",
+    "build": "Jekyll and prepare-library completed: 3990 pages",
+    "generated": "4612 shared quotations across 398 pages verified",
+    "browser": "Four views per root: FA/EN at 390 and 1280 pixels; no overflow or placeholders. Persian mobile KHF and English desktop KHL screenshots inspected."
+  },
+  "root": "k-h2-f",
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-h2-f/index.html",
+    "quran-terminology/en/roots/k-h2-f/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "input": "/Users/tawab/.codex/attachments/ad4a6dfd-8e29-4fd4-a296-00ff81d66147/Pasted text.txt",
+  "content_changes": [
+    "Corrected poetic accusative wa-junnatan; anonymous attribution and date remain unestablished",
+    "Distinguished Classical Arabic lexical evidence from late dictionary records and pre-Quranic evidence",
+    "Explained cave as setting for refuge; mercy, guidance and the sign of resurrection come from the narrative, including 18:21, not lexical meaning",
+    "Kept six occurrences and eight complete shared quotations per language; reduced repetition"
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=khf",
+      "use": "Six occurrences:18:9,10,11,16,17,25"
+    },
+    {
+      "url": "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كهف",
+      "use": "Full modern lexical entries read; iktahafa is not represented as independently pre-Quranic"
+    },
+    {
+      "url": "https://www.islamweb.net/ar/library/content/122/7340/كهف",
+      "use": "Primary lexical search excerpts"
+    },
+    {
+      "url": "https://download.almohsinlibrary.com/ARAB/ARAB050.pdf",
+      "use": "Kitab al-Ayn vol3; poetic witness, extracted OCR imperfect; corroborated by indexed primary lexicon excerpts"
+    },
+    {
+      "url": "https://www.arabdict.com/ar/عربي-عربي/تكهف",
+      "use": "Indexed Taj al-Arus excerpt supports junnatan and broader ghar category"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura18-aya9.html",
+      "use": "Verse and context"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura18-aya21.html",
+      "use": "Discovery connected to truth of promise and Hour"
+    }
+  ],
+  "evidence_limits": "No independently established poet/date for anonymous verse; lexicographical size distinction is not an exact universal measurement.",
+  "live_access": "Live concept directories checked in both languages. Several related root pages could not be opened online; installed bilingual repository destinations used and validated."
+}

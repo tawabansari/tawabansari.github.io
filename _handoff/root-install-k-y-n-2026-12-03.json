@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-03",
+  "root": "k-y-n",
+  "status": "Completed bilingual local installation",
+  "content_changes": [
+    "Limited bi-kinati saw phrase to bad condition, without unsupported emotional detail",
+    "Form X supports KYN or KWN; historical derivation remains disputed; SKN lengthening analysis distinguished",
+    "Both Quranic occurrences reviewed; replaced Nabi title in prose and canonical 3:146 translation with approved نبی / Prophet; word boxes unchanged"
+  ],
+  "formatting_changes": [
+    "Established bilingual template, section/card anchors, full shared Quran quotations"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-y-n/index.html",
+    "quran-terminology/en/roots/k-y-n/index.html",
+    "_data/quran-root-studies.json",
+    "quran-reflection/fa/003-al-imran/units/146.html",
+    "quran-reflection/en/003-al-imran/units/146.html"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=kyn",
+    "https://www.islamweb.net/ar/library/content/122/7383/كين",
+    "https://lib.rafed.net/view.php?b_id=2173&page=60&type=c_fbook"
+  ],
+  "evidence_limits": "Classical lexical evidence does not independently establish pre-Quranic dating or a unique historical derivation.",
+  "live_access": "Concept directories checked; relevant direct root access failed, repository counterparts consulted.",
+  "deployment": "No commit or push",
+  "validation": {
+    "source": "Passed FA/EN block parity, full canonical references, unique IDs, card targets, local destinations and publication-boundary checks.",
+    "build": "Full Jekyll build and prepare-library completed successfully",
+    "word_boxes": "24 lexical boxes complete; all button markup in FA/EN 3:146 is byte-identical to HEAD. Only the approved Nabi title translation changed.",
+    "reflection_quotes": "Both 3:146 units passed markup checker; no secondary standalone quotations.",
+    "shared_quran": "4714 quotations across 412 pages verified; six shared mechanism tests passed",
+    "browser": "FA/EN at 390 and 1280 px passed; Persian mobile and English desktop screenshots visually inspected",
+    "diff": "git diff --check passed"
+  }
+}

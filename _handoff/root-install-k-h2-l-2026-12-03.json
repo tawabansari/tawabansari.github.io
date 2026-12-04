@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-03",
+  "status": "Local bilingual installation complete",
+  "reader_changes": "None. Existing word boxes and canonical translations preserved.",
+  "deployment": "No commit or push.",
+  "formatting_changes": [
+    "Bilingual root layout, table of contents, derivative cards and verified internal links",
+    "Complete shared Quran quotations from canonical reader"
+  ],
+  "validation": {
+    "source": "Bilingual block alignment, unique IDs, card targets, installed local links and shared references passed",
+    "shared_tests": "6 passed",
+    "build": "Jekyll and prepare-library completed: 3990 pages",
+    "generated": "4612 shared quotations across 398 pages verified",
+    "browser": "Four views per root: FA/EN at 390 and 1280 pixels; no overflow or placeholders. Persian mobile KHF and English desktop KHL screenshots inspected."
+  },
+  "root": "k-h2-l",
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-h2-l/index.html",
+    "quran-terminology/en/roots/k-h2-l/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "input": "/Users/tawab/.codex/attachments/957f4870-82fa-405b-b48f-30adc816b40d/Pasted text.txt",
+  "content_changes": [
+    "Condensed repetitive examples and interpretive discussion at explicit request in attachment",
+    "Kept middle age distinct from senescence and moral/intellectual maturity; avoided a fixed numerical age",
+    "Clarified botanical verse translation using al-Mukhassas: blossoms well watered and shining in sunlight",
+    "Identified Ibn Faris as author of the proposed strength/constitution connection; did not turn it into proven historical derivation",
+    "Reduced non-Quranic morphological list; waw distinguished from lexical form",
+    "Expanded verse ranges into individual verified references",
+    "Retained six complete shared quotations in each language; canonical 5:110 uses broader adulthood/maturity while 3:46 uses middle age, both acknowledged by article translation discussion"
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=khl",
+      "use": "Two occurrences:3:46 and5:110; noun"
+    },
+    {
+      "url": "https://islamweb.net/ar/library/index.php?ID=7356&bk_no=122&idfrom=7343&idto=7343&page=bookcontents_ver3",
+      "use": "Lisan entry: varying age limits, plant growth and poetic witness"
+    },
+    {
+      "url": "https://lib.rafed.net/view.php?b_id=3555&page=197&type=c_fbook",
+      "use": "Al-Mukhassas: primary passage with poem and explanation sharq bil-ma and shining flowers"
+    },
+    {
+      "url": "https://www.islamweb.net/ar/library/content/124/3748/باب-الكاف-والهاء-وما-يثلثهما",
+      "use": "Ibn Faris analysis; botanical analogy proposed by him, not independently dated"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura3-aya46.html",
+      "use": "Primary lexical/grammatical interpretation and historical interpretation variants"
+    }
+  ],
+  "evidence_limits": "Poem attributed to al-Asha; exact composition date not independently established. Age boundaries vary. Return of Jesus not decided by this root study.",
+  "live_access": "Live concept directories checked in both languages. Several related root pages could not be opened online; installed bilingual repository destinations used and validated."
+}

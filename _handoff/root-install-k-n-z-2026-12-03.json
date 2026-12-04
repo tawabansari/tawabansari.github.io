@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-03",
+  "status": "Local bilingual installation complete",
+  "reader_changes": "None by this task. Existing reflected-verse word boxes preserved.",
+  "deployment": "No commit or push.",
+  "validation": {
+    "source": "FA/EN block alignment, local links, unique IDs, card targets and shared references passed",
+    "shared_tests": "6 passed",
+    "build": "Jekyll and prepare-library completed: 3986 published pages",
+    "generated": "4584 shared quotations across 394 pages verified",
+    "browser": "FA/EN at 390 and 1280 pixels: no overflow or unresolved placeholders; four representative screenshots inspected across the two roots",
+    "arabic_review": "Supplied quotations reviewed against canonical reader; Uthmani/standard spelling differences retained in canonical rendering. No reader source changes."
+  },
+  "root": "k-n-z",
+  "input": "/Users/tawab/.codex/attachments/123da0ff-d160-4f37-a482-089ce3a911a9/Pasted text.txt",
+  "content_changes": [
+    "Distinguished the two derived types from attached pronouns and inflectional forms.",
+    "Qualified historical claims; retained Zuhayr verse, documented hudītumā/wa-ghayrihā variation and restored the prayer in its translation.",
+    "Restricted the orphans’ treasure argument: a positive use is not a blanket legal permission for all saving.",
+    "Shortened separate discussions of financial duties and removed the out-of-scope zakat comparison.",
+    "Attributed 28:77 counsel to Qarun’s people rather than treating it as an unexplained direct imperative to him.",
+    "Used canonical shared translations; Hud 11:12 preserves the reader’s perhaps wording rather than silently converting it to an imperative.",
+    "Removed research preamble and editorial tail."
+  ],
+  "formatting_changes": [
+    "FA/EN root layout, TOC, five cards with appropriate destinations",
+    "Eight complete shared Quran quotations per language",
+    "Verified local comparison and verse links"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-n-z/index.html",
+    "quran-terminology/en/roots/k-n-z/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=knz",
+      "use": "Nine tokens, seven ayahs, two derived types."
+    },
+    {
+      "url": "https://islamweb.net/ar/library/content/122/7308/كنز",
+      "use": "Full relevant Lisan entry: wealth, grain, dates, firm flesh, legal distinction."
+    },
+    {
+      "url": "https://ar.wikisource.org/wiki/معلقة_زهير_بن_أبي_سلمى",
+      "use": "Poem and surrounding peace-making verses read."
+    },
+    {
+      "url": "https://ablibrary.net/book_content/b/14308/9?lang=ar",
+      "use": "Search excerpt of Khizanat al-adab: wa-ghayriha variant."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura18-aya82.html",
+      "use": "Recorded wealth and writings interpretations."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura9-aya34.html",
+      "use": "Early disagreement on legally condemned treasure."
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura28-aya76.html",
+      "use": "Keys/treasuries explanations."
+    }
+  ],
+  "live_access": "Both concept directories and English N F Q accessible. Persian N F Q failed; local bilingual studies used as fallback.",
+  "evidence_limits": "Poetic attribution is supported by the received text; exact composition date not independently established. Legal applications are distinguished from lexical definition."
+}

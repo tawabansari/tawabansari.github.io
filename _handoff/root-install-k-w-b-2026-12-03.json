@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-03",
+  "root": "k-w-b",
+  "status": "Completed bilingual local installation",
+  "input": "/Users/tawab/.codex/attachments/92cf997b-e623-4b28-bcab-27ef68d27a06/Pasted text.txt",
+  "deployment": "No commit or push",
+  "reader_changes": "None; all word boxes and canonical translations preserved",
+  "content_changes": [
+    "Limited pre-Quranic dating claim; author attribution alone does not date the individual verse",
+    "Used the Lisan reading tusfaqu, attributed to Adi ibn Zayd; adjusted translation and noted tuqrau variant",
+    "Removed unsupported claim that this same verse was attributed to al-Asha: the examined Qurtubi passage attributes a different neighboring verse to al-Asha",
+    "Clarified overlapping usage of kub and kas and reported the less restrictive lexical reading for kas",
+    "Explained qawarira as predicate of kana and kept76:16 complete",
+    "Reduced repetitive definitions and removed editorial tail"
+  ],
+  "formatting_changes": [
+    "FA/EN root template, TOC, derivative card and verified kas study links",
+    "Five complete shared Quran quotations per language"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-w-b/index.html",
+    "quran-terminology/en/roots/k-w-b/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=kwb",
+      "use": "Four occurrences:43:71,56:18,76:15,88:14"
+    },
+    {
+      "url": "https://www.islamweb.net/ar/library/content/122/7350/كوب",
+      "use": "Full lexical passage: Adi poem with tusfaqu, handleless cup, round mouth, kaba and kuba"
+    },
+    {
+      "url": "https://ar.wikisource.org/wiki/لسان_العرب/كاف_-",
+      "use": "Indexed primary lexicon footnote also records iktaba"
+    },
+    {
+      "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco004053/columbia_aco004053_lo.pdf#page=72",
+      "use": "Indexed primary Adi account/poem and footnote original yuqrau; direct scan not inspected"
+    },
+    {
+      "url": "https://www.cia.gov/library/abbottabad-compound/C8/C8D5520EE785675FF38475FEC5B3D0BE%C3%B3%C6%92%C3%B1%20%C6%92%CE%98%CF%80%E2%8C%90%CF%86%C2%BD%20-%2022.pdf#page=115",
+      "use": "Indexed Taj al-Arus passage cites al-Saghani on tuqrau variant"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/qortobi/sura43-aya71.html",
+      "use": "Full relevant passage: gold interpretation, shape variants, al-Asha attribution belongs to separate verse"
+    },
+    {
+      "url": "https://islamweb.net/ar/library/content/122/6984/كأس",
+      "use": "Primary definition: vessel with drink, drink itself, and reported broader vessel use"
+    },
+    {
+      "url": "https://mc.dlib.nyu.edu/files/books/cornell_aco000480/cornell_aco000480_lo.pdf#page=77",
+      "use": "Indexed primary Quran parsing retains mawd uah as adjective of akwab, conjoined with surur; original adjective analysis retained."
+    }
+  ],
+  "evidence_limits": "Poetic attribution retained as attributed; exact date not independently established. Shape descriptions vary. No physical reconstruction of heavenly vessels.",
+  "live_access": "Direct FA/EN kas study URLs unavailable through web tool; actual bilingual repository pages read and links verified. Live concept directories checked during this installation session.",
+  "validation": {
+    "source": "Matched bilingual blocks, five references, unique IDs, card and internal links passed",
+    "canonical_review": "Five translations reviewed in both languages. Existing Persian canonical quotes use jam for akwab and piyala for kas in56:18; article proposes piyala for akwab but does not silently change canonical reader.",
+    "shared_tests": "Six tests passed earlier in this batch",
+    "build": "Jekyll and prepare-library completed; 3994 published pages",
+    "shared_output": "4644 verses across 402 pages verified",
+    "browser": "FA and EN at 390px and 1280px passed; Persian mobile and English desktop screenshots visually inspected",
+    "diff": "git diff --check passed"
+  }
+}

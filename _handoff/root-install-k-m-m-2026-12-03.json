@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "status": "installed locally; generated build checks pending",
+  "status": "Local bilingual installation complete; ready for user deployment",
   "reader_changes_by_this_task": "None. Concurrent changes to unrelated reader words appeared during validation; preserved and excluded from this task.",
   "deployment": "No commit, push or deployment.",
   "formatting_changes": [
@@ -39,5 +39,14 @@
     "quran-terminology/fa/roots/k-m-m/index.html",
     "quran-terminology/en/roots/k-m-m/index.html",
     "_data/quran-root-studies.json"
-  ]
+  ],
+  "validation": {
+    "jekyll": "passed",
+    "prepare_library": "passed; 3978 published pages",
+    "shared_quran_unit_tests": "6 passed",
+    "shared_quran_generated_check": "4534 quotations across 386 pages passed",
+    "source_checks": "Matched FA/EN source blocks and Quran references; unique IDs; card destinations and all local links verified",
+    "browser": "FA/EN at 390 and 1280 pixels: no horizontal overflow or unresolved placeholders; screenshot samples inspected",
+    "diff_check": "Passed for files in this task. Concurrent unrelated reader changes excluded."
+  }
 }

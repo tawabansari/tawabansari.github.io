@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-03",
+  "root": "k-w-r",
+  "status": "Completed bilingual local installation",
+  "input": "/Users/tawab/.codex/attachments/d751f8e8-7927-4baf-9c16-3d292c96e1d0/Pasted text.txt",
+  "deployment": "No commit or push",
+  "reader_changes": "None; canonical translations and word boxes preserved",
+  "content_changes": [
+    "Qualified historical definition: Classical Arabic records and attributed near-revelation poetry do not securely date the verse before the Quran",
+    "Corrected poem reading wa-surradi; retained attributed Abu Dhuayb witness with date limitation",
+    "Distinguished makur, basic-verb passive participle, from mukawwar, form II passive participle",
+    "Specified passive perfect feminine singular kuwwirat and active imperfect yukawwiru; conjunction wa does not create a derivative",
+    "Separated non-Quranic verbal noun takwir from translation list of Quranic forms",
+    "Standardized Persian takwir spelling, without tatweel",
+    "Removed conflation of two readings of81:2; retained neutral transformation of stars",
+    "Preserved contemporary Earth-rotation illustration without treating it as lexical proof or assigning specific stellar mechanism to81:1"
+  ],
+  "formatting_changes": [
+    "Bilingual template, TOC, two targeted derivative cards and verified internal links",
+    "Two shared full verses per language"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-w-r/index.html",
+    "quran-terminology/en/roots/k-w-r/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=kwr",
+      "use": "All three occurrences in39:5 and81:1; form II"
+    },
+    {
+      "url": "https://www.islamweb.net/ar/library/content/122/7357/كور",
+      "use": "Full relevant passage, lines609–629 and vocalized poem667; wrapping, belongings, passive participle poem, historical solar glosses"
+    },
+    {
+      "url": "https://www.arabicacademy.gov.eg/ar/search_engine/roots/كور",
+      "use": "FormV reflexive and other senses, wrapping and bundling"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura81-aya1.html",
+      "use": "Historical lexical interpretations, not physical proof"
+    },
+    {
+      "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura39-aya5.html",
+      "use": "Full verse and classical covering/alternation interpretations"
+    },
+    {
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-earth/",
+      "use": "Earth rotation and day/night"
+    },
+    {
+      "url": "https://science.nasa.gov/sun/facts/",
+      "use": "Stellar change background; no exact Quranic identification"
+    }
+  ],
+  "live_access": "Live concept directories checked in both languages; requested related root URLs failed through web tool, actual bilingual local pages consulted",
+  "validation": {
+    "source": "Passed FA/EN block parity, full canonical references, unique IDs, card targets, local destinations and publication-boundary checks.",
+    "canonical_translation": "FA39:5 uses mi-pichad; EN81:1 folded up. Existing source preserved; article translation proposals remain prose.",
+    "build": "Full Jekyll build and prepare-library completed successfully",
+    "browser": "FA/EN at 390 and 1280 px passed; Persian mobile and English desktop screenshots visually inspected",
+    "shared_quran": "4714 quotations across 412 pages verified; six shared mechanism tests passed",
+    "diff": "git diff --check passed"
+  }
+}

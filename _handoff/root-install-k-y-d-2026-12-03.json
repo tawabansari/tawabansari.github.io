@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-03",
+  "root": "k-y-d",
+  "status": "Completed bilingual local installation",
+  "content_changes": [
+    "All 35 occurrences in 29 verses checked; added full shared quotations for 13 verses previously referenced only in prose",
+    "Qualified historical dating and poem attribution; lexical planning and approximation verbs distinguished without claiming certain independent origins",
+    "Preserved unless The God wills qualifier in 12:76 analysis; retained canonical translations"
+  ],
+  "formatting_changes": [
+    "Established bilingual template, section/card anchors, full shared Quran quotations"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-y-d/index.html",
+    "quran-terminology/en/roots/k-y-d/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=kyd",
+    "https://www.islamweb.net/ar/library/content/122/7374/كيد"
+  ],
+  "evidence_limits": "Classical lexical evidence does not independently establish pre-Quranic dating or a unique historical derivation.",
+  "live_access": "Concept directories checked; relevant direct root access failed, repository counterparts consulted.",
+  "deployment": "No commit or push",
+  "validation": {
+    "source": "Passed FA/EN block parity, full canonical references, unique IDs, card targets, local destinations and publication-boundary checks.",
+    "build": "Full Jekyll build and prepare-library completed successfully",
+    "canonical_translations": "All 29 Arabic texts and their existing FA/EN translations inspected. Kept canonical translations; article proposals remain separate.",
+    "shared_quran": "4714 quotations across 412 pages verified; six shared mechanism tests passed",
+    "browser": "FA/EN at 390 and 1280 px passed; Persian mobile and English desktop screenshots visually inspected",
+    "diff": "git diff --check passed"
+  }
+}
