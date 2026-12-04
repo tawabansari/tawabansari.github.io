@@ -1,0 +1,97 @@
+{
+  "occurrences": 6,
+  "verses": 4,
+  "changes": [
+    "Verified Safaitic WH 1516 in Al-Jallad’s dictionary, without inferring inscription author biography or vocalization.",
+    "Corrected singular vicious dog in the Hatim poem translation.",
+    "Distinguished the verb أمسكن from hunting animals.",
+    "Preserved the qualification in 18:22 that a few know the number.",
+    "Separated independent language evidence from lexical explanations tied to 5:4."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=klb",
+    "https://www.academia.edu/180025953/Al_Jallad_2026_Dictionary_of_the_Inscriptions_of_Ancient_North_Arabia_Volume_I_Safaitic",
+    "https://usul.ai/ar/t/diwan-10/38",
+    "https://scribetools.com/en/library/dictionaries/تاج-العروس/taga04-5b6f581d/text/0009"
+  ],
+  "date": "2026-12-01",
+  "root": "k-l-b",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes_authorized": true,
+  "formatting_changes": [
+    "Existing bilingual root layout",
+    "Full canonical shared Quran quotations",
+    "Derivative cards and section anchors"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-l-b/index.html",
+    "quran-terminology/en/roots/k-l-b/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "shared_verses": [
+    [
+      5,
+      4
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      18,
+      22
+    ],
+    [
+      7,
+      176
+    ],
+    [
+      6,
+      38
+    ]
+  ],
+  "validation": {
+    "shared_unit_tests": "6 passed",
+    "jekyll_build": "passed",
+    "shared_resolution": "106 pages",
+    "shared_check": "2710 verse blocks verified across 106 pages",
+    "source_ids_links_bilingual_quote_order": "passed",
+    "reader_hashes": "unchanged from batch baseline",
+    "browser": [
+      {
+        "root": "k-l-b",
+        "lang": "fa",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 5
+      },
+      {
+        "root": "k-l-b",
+        "lang": "fa",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 5
+      },
+      {
+        "root": "k-l-b",
+        "lang": "en",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 5
+      },
+      {
+        "root": "k-l-b",
+        "lang": "en",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 5
+      }
+    ],
+    "build_scope": "Jekyll plus shared-Quran resolution; full search/PDF library preparation not run"
+  },
+  "deployment": "Local installation only; no commit or push performed.",
+  "live_access": "Both concept directories accessible. Some root-page and English concept requests failed; repository counterparts used as fallback."
+}

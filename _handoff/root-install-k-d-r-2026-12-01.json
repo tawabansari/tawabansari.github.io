@@ -1,0 +1,98 @@
+{
+  "occurrences": 1,
+  "changes": [
+    "Preserved descending/falling and darkening readings without treating parallel imagery as proof.",
+    "Identified انكدرت as active and intransitive, not passive.",
+    "Qualified poetic dating and clarified the praise context of the bird image."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=kdr",
+    "https://www.islamweb.net/ar/library/content/124/3805/باب-الكاف-والدال-وما-يثلثهما",
+    "https://books.islam-db.com/book/شرح_القصائد_العشر/245",
+    "https://quran-tafsir.net/atia/sura81-aya2.html"
+  ],
+  "date": "2026-12-01",
+  "root": "k-d-r",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes_authorized": true,
+  "formatting_changes": [
+    "Existing bilingual root layout",
+    "Full canonical shared Quran quotations",
+    "Derivative cards and section anchors"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-d-r/index.html",
+    "quran-terminology/en/roots/k-d-r/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "shared_verses": [
+    [
+      81,
+      2
+    ],
+    [
+      82,
+      2
+    ],
+    [
+      77,
+      8
+    ],
+    [
+      81,
+      14
+    ],
+    [
+      47,
+      15
+    ],
+    [
+      53,
+      1
+    ]
+  ],
+  "validation": {
+    "shared_unit_tests": "6 passed",
+    "jekyll_build": "passed",
+    "shared_resolution": "106 pages",
+    "shared_check": "2710 verse blocks verified across 106 pages",
+    "source_ids_links_bilingual_quote_order": "passed",
+    "reader_hashes": "unchanged from batch baseline",
+    "browser": [
+      {
+        "root": "k-d-r",
+        "lang": "fa",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 6
+      },
+      {
+        "root": "k-d-r",
+        "lang": "fa",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 6
+      },
+      {
+        "root": "k-d-r",
+        "lang": "en",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 6
+      },
+      {
+        "root": "k-d-r",
+        "lang": "en",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 6
+      }
+    ],
+    "build_scope": "Jekyll plus shared-Quran resolution; full search/PDF library preparation not run"
+  },
+  "deployment": "Local installation only; no commit or push performed.",
+  "live_access": "Both concept directories accessible. Some root-page and English concept requests failed; repository counterparts used as fallback."
+}

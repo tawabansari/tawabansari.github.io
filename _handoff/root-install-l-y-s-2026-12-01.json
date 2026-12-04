@@ -1,0 +1,128 @@
+{
+  "occurrences": 89,
+  "verses": 85,
+  "changes": [
+    "Qualified the Safaitic evidence: damaged reading, unknown vocalization, no precise date.",
+    "Separated proposed etymologies from demonstrated evidence.",
+    "Distinguished negation, contextual force and exemption from blame."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lys",
+    "https://ociana.osu.edu/inscriptions/23052",
+    "https://archaeopresspublishing.com/ojs/index.php/PSAS/article/view/1206",
+    "https://ablibrary.net/book_content/b/18481/91?lang=ar",
+    "https://ablibrary.net/book_content/b/14316/200?lang=ar"
+  ],
+  "date": "2026-12-01",
+  "root": "l-y-s",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes_authorized": true,
+  "formatting_changes": [
+    "Existing bilingual root layout",
+    "Full canonical shared Quran quotations",
+    "Derivative cards and section anchors"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/l-y-s/index.html",
+    "quran-terminology/en/roots/l-y-s/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "shared_verses": [
+    [
+      3,
+      113
+    ],
+    [
+      2,
+      189
+    ],
+    [
+      17,
+      36
+    ],
+    [
+      2,
+      198
+    ],
+    [
+      2,
+      272
+    ],
+    [
+      88,
+      21
+    ],
+    [
+      88,
+      22
+    ],
+    [
+      16,
+      99
+    ],
+    [
+      42,
+      11
+    ],
+    [
+      3,
+      182
+    ],
+    [
+      4,
+      40
+    ],
+    [
+      53,
+      39
+    ],
+    [
+      46,
+      34
+    ]
+  ],
+  "validation": {
+    "shared_unit_tests": "6 passed",
+    "jekyll_build": "passed",
+    "shared_resolution": "106 pages",
+    "shared_check": "2710 verse blocks verified across 106 pages",
+    "source_ids_links_bilingual_quote_order": "passed",
+    "reader_hashes": "unchanged from batch baseline",
+    "browser": [
+      {
+        "root": "l-y-s",
+        "lang": "fa",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 13
+      },
+      {
+        "root": "l-y-s",
+        "lang": "fa",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 13
+      },
+      {
+        "root": "l-y-s",
+        "lang": "en",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 13
+      },
+      {
+        "root": "l-y-s",
+        "lang": "en",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 13
+      }
+    ],
+    "build_scope": "Jekyll plus shared-Quran resolution; full search/PDF library preparation not run"
+  },
+  "deployment": "Local installation only; no commit or push performed.",
+  "live_access": "Both concept directories accessible. Some root-page and English concept requests failed; repository counterparts used as fallback."
+}

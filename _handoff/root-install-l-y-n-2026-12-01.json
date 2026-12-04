@@ -1,0 +1,107 @@
+{
+  "indexed_occurrences": 5,
+  "changes": [
+    "Kept disputed derivation of لينة separate from secure root forms.",
+    "Clarified that the first poetic comparison describes the beloved’s body.",
+    "Qualified historical dating and retained competing readings of the second poem.",
+    "Corrected morphological descriptions and removed repetition."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=lyn",
+    "https://ablibrary.net/book_content/b/14213/46",
+    "https://najafdesertlibrary.com/book/الأمالي-4/v/2/p/254",
+    "https://www.islamweb.net/ar/library/content/125/2814/ل-ي-ن"
+  ],
+  "date": "2026-12-01",
+  "root": "l-y-n",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes_authorized": true,
+  "formatting_changes": [
+    "Existing bilingual root layout",
+    "Full canonical shared Quran quotations",
+    "Derivative cards and section anchors"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/l-y-n/index.html",
+    "quran-terminology/en/roots/l-y-n/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "shared_verses": [
+    [
+      34,
+      10
+    ],
+    [
+      34,
+      11
+    ],
+    [
+      3,
+      159
+    ],
+    [
+      20,
+      43
+    ],
+    [
+      20,
+      44
+    ],
+    [
+      39,
+      23
+    ],
+    [
+      39,
+      22
+    ],
+    [
+      59,
+      5
+    ]
+  ],
+  "validation": {
+    "shared_unit_tests": "6 passed",
+    "jekyll_build": "passed",
+    "shared_resolution": "106 pages",
+    "shared_check": "2710 verse blocks verified across 106 pages",
+    "source_ids_links_bilingual_quote_order": "passed",
+    "reader_hashes": "unchanged from batch baseline",
+    "browser": [
+      {
+        "root": "l-y-n",
+        "lang": "fa",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 8
+      },
+      {
+        "root": "l-y-n",
+        "lang": "fa",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 8
+      },
+      {
+        "root": "l-y-n",
+        "lang": "en",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 8
+      },
+      {
+        "root": "l-y-n",
+        "lang": "en",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 8
+      }
+    ],
+    "build_scope": "Jekyll plus shared-Quran resolution; full search/PDF library preparation not run"
+  },
+  "deployment": "Local installation only; no commit or push performed.",
+  "live_access": "Both concept directories accessible. Some root-page and English concept requests failed; repository counterparts used as fallback."
+}

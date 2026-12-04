@@ -1,0 +1,96 @@
+{
+  "occurrences": 1,
+  "changes": [
+    "Removed poems and non-Quranic example quotations at the user’s explicit request.",
+    "Replaced unqualified pre-Islamic claims with the limits of Classical Arabic evidence.",
+    "Corrected the syntactic explanation: ها, not the entire phrase فيها, refers to the Fire.",
+    "Removed the unsupported proposed historical connection to lightning and the repeated full translation suggestion.",
+    "Retained overlap with عبوس and بسور rather than imposing an absolute distinction."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=klH",
+    "https://ablibrary.net/book_content/b/14214/125",
+    "https://ablibrary.net/book_content/b/3685/183?lang=ar"
+  ],
+  "evidence": "The commentary on the poem ascribed to Antarah flags possible spurious attribution. The poem is not published in this article. Classical lexical definitions support the contracted-lips/exposed-teeth sense; they do not independently date every detail before the Quran.",
+  "date": "2026-12-01",
+  "root": "k-l-h",
+  "languages": [
+    "fa",
+    "en"
+  ],
+  "content_changes_authorized": true,
+  "formatting_changes": [
+    "Existing bilingual root layout",
+    "Full canonical shared Quran quotations",
+    "Derivative cards and section anchors"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-l-h/index.html",
+    "quran-terminology/en/roots/k-l-h/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "shared_verses": [
+    [
+      23,
+      104
+    ],
+    [
+      23,
+      105
+    ],
+    [
+      80,
+      1
+    ],
+    [
+      74,
+      22
+    ],
+    [
+      75,
+      24
+    ]
+  ],
+  "validation": {
+    "shared_unit_tests": "6 passed",
+    "jekyll_build": "passed",
+    "shared_resolution": "106 pages",
+    "shared_check": "2710 verse blocks verified across 106 pages",
+    "source_ids_links_bilingual_quote_order": "passed",
+    "reader_hashes": "unchanged from batch baseline",
+    "browser": [
+      {
+        "root": "k-l-h",
+        "lang": "fa",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 5
+      },
+      {
+        "root": "k-l-h",
+        "lang": "fa",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 5
+      },
+      {
+        "root": "k-l-h",
+        "lang": "en",
+        "width": 390,
+        "placeholders": 0,
+        "verses": 5
+      },
+      {
+        "root": "k-l-h",
+        "lang": "en",
+        "width": 1280,
+        "placeholders": 0,
+        "verses": 5
+      }
+    ],
+    "build_scope": "Jekyll plus shared-Quran resolution; full search/PDF library preparation not run"
+  },
+  "deployment": "Local installation only; no commit or push performed.",
+  "live_access": "Both concept directories accessible. Some root-page and English concept requests failed; repository counterparts used as fallback."
+}
