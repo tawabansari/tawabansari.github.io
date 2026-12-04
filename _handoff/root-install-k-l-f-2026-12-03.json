@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-03",
+  "root": "k-l-f",
+  "status": "local installation; build verification in progress",
+  "input": "/Users/tawab/.codex/attachments/60c776d8-a8ab-4cdd-a290-d19c84b2e7a9/Pasted text.txt",
+  "content_changes": [
+    "Retitled the initial section around semantic branches and their historical evidence.",
+    "Qualified historical claims: the Zuhayr verse supports burdens of life, not equal antiquity for every branch.",
+    "Reduced repetition of the capacity principle and combined connected paragraphs.",
+    "Distinguished assigning a task from undertaking it; negative affectation is not inherent in every Form V usage.",
+    "Corrected the generalization about Form II: 4:84 concerns personal responsibility, whereas six other occurrences explicitly limit obligation by capacity or resources.",
+    "Specified the syntax of wusʿahā as second object.",
+    "Replaced claims of an extensive principle article with an accurate description of the installed short principle entry.",
+    "Made the connection with 38:5, 38:6 and 38:7 contextual rather than importing its details into the lexical definition.",
+    "Replaced partial Quran quotation lists with derivative explanations and individual verse references.",
+    "Removed research preamble, favicon and trailing editorial directions."
+  ],
+  "formatting_changes": [
+    "Bilingual established root layout",
+    "Four derivative cards with specific destinations",
+    "Nine full shared Quran quotations per language",
+    "Verified root-study, principle and ayah destinations"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-l-f/index.html",
+    "quran-terminology/en/roots/k-l-f/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "quran_occurrences": {
+    "count": 8,
+    "references": [
+      "2:233",
+      "2:286",
+      "4:84",
+      "6:152",
+      "7:42",
+      "23:62",
+      "38:86",
+      "65:7"
+    ],
+    "form_II": 7,
+    "form_V_active_participle": 1
+  },
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=klf",
+      "use": "All eight occurrences and two derived forms; independently compared with local Quran tokens."
+    },
+    {
+      "url": "https://islamicbook.ws/adab/la/lsan-alarb-050.html",
+      "use": "Lisan al-Arab, كلف: attachment, effort, charging with a task, takalluf and skin coloration."
+    },
+    {
+      "url": "https://www.islamweb.net/ar/library/index.php?ID=3722&bk_no=124&flag=1&page=bookcontents",
+      "use": "Maqayis al-lughah root interpretation."
+    },
+    {
+      "url": "https://lisan.digital/ar/kok/كلف/sozluk/lisan",
+      "use": "Primary dictionary extracts, including al-Raghib on commendable and blameworthy takalluf and Asas al-balagha quoting Zuhayr. The Maqayis card incorrectly displays كلم; not used for that source."
+    },
+    {
+      "url": "https://ablibrary.net/book_content/b/2894/45",
+      "use": "Ibn Abi al-Hadid quotes the Zuhayr verse and discusses لا أبا لك as parenthesis."
+    },
+    {
+      "url": "https://mc.dlib.nyu.edu/files/books/uaena_aco000066/uaena_aco000066_lo.pdf",
+      "use": "Search excerpt identified the Diwan commentary p.29; direct PDF access failed, so not claimed as inspected scan."
+    }
+  ],
+  "live_access": {
+    "concept_directories": "Both languages accessible",
+    "baqarah": "Live chapter accessible; local authored reflections 2:233 and 2:286 inspected",
+    "root_and_principle_pages": "Some direct requests failed; verified repository language counterparts used."
+  },
+  "preexisting_issues_not_changed": [
+    "English canonical 38:86 has an unmatched opening quotation mark.",
+    "The unfinished English word boxes at 38:86 lack data-context for قل, أسألكم, أجر and المتكلفين. These are pre-existing reader issues and were not altered by installing this root."
+  ],
+  "reader_changes": "None made by this task. Unrelated reader edits appeared concurrently after the initial unchanged-hash check and were preserved.",
+  "deployment": "No commit, push, or online deployment performed."
+}

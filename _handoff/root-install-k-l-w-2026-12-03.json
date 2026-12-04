@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "status": "installed locally; generated build checks pending",
+  "reader_changes_by_this_task": "None. Concurrent changes to unrelated reader words appeared during validation; preserved and excluded from this task.",
+  "deployment": "No commit, push or deployment.",
+  "formatting_changes": [
+    "Established bilingual layout, TOC and derivative cards",
+    "Full Quran quotations resolved from canonical shared verses",
+    "Verified local verse anchors and root-study destinations"
+  ],
+  "live_access": "Both concept directories accessible. Some direct root URLs failed; existing repository counterparts verified.",
+  "input": "/Users/tawab/.codex/attachments/4896b7ac-52d1-46fb-8a5d-eefbc473a089/Pasted text.txt",
+  "content_changes": [
+    "Clarified that the Labid verse concerns perceived danger in both directions, not actual danger in both.",
+    "Explained singular grammatical form with dual meaning.",
+    "Distinguished registry classification from proven historical derivation; identified al-Farra’s alternative.",
+    "Named Hamzah and al-Kisai for the dual reading at 17:23.",
+    "Reduced repeated discussion of both and removed production notes."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=klw",
+    "https://www.islamicbook.ws/Adab/la/lsan-alarb-086.html",
+    "https://www.jamharah.net/showthread.php?p=181549&s=a705cce80057829b00c3db81bdbe5140",
+    "https://najafdesertlibrary.com/book/اعراب-القرآن-الكريم-وبيانه/v/9/p/464"
+  ],
+  "evidence_limits": "Labid is a mukhadram; the individual verse is not independently dated. Grammarians disagree about derivation and some agreement constructions. Variant case marking of khalfuha/khalfaha does not alter the semantic point.",
+  "quran_occurrences": [
+    "17:23",
+    "18:33"
+  ],
+  "shared_quotations_per_language": 2,
+  "root": "k-l-w",
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-l-w/index.html",
+    "quran-terminology/en/roots/k-l-w/index.html",
+    "_data/quran-root-studies.json"
+  ]
+}

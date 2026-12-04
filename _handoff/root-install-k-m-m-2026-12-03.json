@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-03",
+  "status": "installed locally; generated build checks pending",
+  "reader_changes_by_this_task": "None. Concurrent changes to unrelated reader words appeared during validation; preserved and excluded from this task.",
+  "deployment": "No commit, push or deployment.",
+  "formatting_changes": [
+    "Established bilingual layout, TOC and derivative cards",
+    "Full Quran quotations resolved from canonical shared verses",
+    "Verified local verse anchors and root-study destinations"
+  ],
+  "live_access": "Both concept directories accessible. Some direct root URLs failed; existing repository counterparts verified.",
+  "input": "/Users/tawab/.codex/attachments/77efd1fb-d1ad-4300-bcc1-57e346c34995/Pasted text.txt",
+  "content_changes": [
+    "Corrected akmam from collective noun to broken plural.",
+    "Clarified kimm/kumm: familiar flower-covering/sleeve distinction has attested overlap.",
+    "Specified kimam al-udhuq as coverings placed over date clusters.",
+    "Named readers of thamarat/thamarah at 41:47.",
+    "Removed the overgeneralization that every living creature develops inside its mother.",
+    "Qualified botanical specificity and interpretation of 55:11.",
+    "Merged repeated explanations and shortened conclusion without removing substantive distinctions.",
+    "Replaced verse copies with complete canonical shared quotations, including 41:47.",
+    "Removed research preamble, favicon, and editorial tail."
+  ],
+  "sources": [
+    "https://corpus.quran.com/qurandictionary.jsp?q=kmm",
+    "https://islamweb.net/ar/library/content/122/7280/كمم",
+    "https://ablibrary.net/book_content/b/5409/304?lang=ar",
+    "https://najafdesertlibrary.com/book/ديوان-لبيد-بن-ربيعة/v/1/p/100",
+    "https://quran.ksu.edu.sa/tafseer/baghawy/sura41-aya47.html"
+  ],
+  "evidence_limits": "The digital Diwan text and notes were read directly; no manuscript inspection claimed. Labid’s individual verse has no independently established composition date. The lexical meanings are securely recorded in classical dictionaries, not all independently dated to pre-Islamic Arabic.",
+  "quran_occurrences": [
+    "41:47",
+    "55:11"
+  ],
+  "shared_quotations_per_language": 3,
+  "root": "k-m-m",
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/k-m-m/index.html",
+    "quran-terminology/en/roots/k-m-m/index.html",
+    "_data/quran-root-studies.json"
+  ]
+}

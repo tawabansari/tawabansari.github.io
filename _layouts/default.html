@@ -3898,9 +3898,10 @@
     }
 
     if (data.root) lines.push(labels.root + ': ' + data.root);
+    if (data.rootNote && data.rootNotePosition === 'after-root') lines.push(data.rootNote);
     if (data.rootMeaning) lines.push(labels.rootMeaning + ': ' + data.rootMeaning);
     if (data.contextMeaning) lines.push(labels.contextMeaning + ': ' + data.contextMeaning);
-    if (data.rootNote) lines.push(data.rootNote);
+    if (data.rootNote && data.rootNotePosition !== 'after-root') lines.push(data.rootNote);
     if (data.learnMoreUrl) lines.push(labels.source + ': ' + data.learnMoreUrl);
     if (data.conceptUrl) lines.push((data.isFarsi ? 'مطالعهٔ مفهوم' : 'Concept study') + ': ' + data.conceptUrl);
 
@@ -4048,6 +4049,7 @@
     const rootMeaning = target.dataset.rootMeaning || '';
     const contextMeaning = target.dataset.context || '';
     const rootNote = target.dataset.rootNote || '';
+    const rootNotePosition = target.dataset.rootNotePosition || '';
     const learnMore = target.dataset.learnMore || '';
     const concept = target.dataset.conceptUrl || '';
 
@@ -4071,6 +4073,13 @@
       );
     }
 
+    if (rootNote && rootNotePosition === 'after-root') {
+      const note = document.createElement('div');
+      note.className = 'root-popover-value';
+      note.textContent = rootNote;
+      popoverContent.appendChild(note);
+    }
+
     if (rootMeaning) {
       popoverContent.appendChild(
         createPopoverRow(
@@ -4089,7 +4098,7 @@
       );
     }
 
-    if (rootNote) {
+    if (rootNote && rootNotePosition !== 'after-root') {
       const note = document.createElement('div');
       note.className = 'root-popover-value';
       note.textContent = rootNote;
@@ -4151,6 +4160,7 @@
       root: root,
       rootMeaning: rootMeaning,
       rootNote: rootNote,
+      rootNotePosition: rootNotePosition,
       contextMeaning: contextMeaning,
       learnMoreUrl: learnMoreUrl,
       conceptUrl: conceptUrl
