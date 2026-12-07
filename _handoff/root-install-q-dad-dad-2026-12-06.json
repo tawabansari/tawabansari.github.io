@@ -1,0 +1,52 @@
+{
+  "root": "q-dad-dad",
+  "date": "2026-12-06",
+  "input": "/Users/tawab/.codex/attachments/f1149c79-82dd-4dbe-a394-f9ca4e4add36/Pasted text.txt",
+  "status": "Completed bilingual local installation",
+  "content_changes": [
+    "Qualified opening as Classical Arabic evidence, not blanket pre-Quranic attestation",
+    "Qadad includes small pebbles; inqadda may mean wall cracking without falling",
+    "Retained Jihash/Sulaym variants after verifying Ibn Qutaybah; explained alternate interpretations of awkau without falsely rejecting the original strength gloss",
+    "Acknowledged reported alternative derivation from NQD alongside the standard QDD form VII analysis",
+    "Imminence belongs to sentence and context, not every yuridu an construction; wall not described as already fallen"
+  ],
+  "formatting_changes": [
+    "Established FA/EN template, TOC and derivative card",
+    "Full shared canonical Quran quotation 18:77; individual verified links to supporting verses"
+  ],
+  "metadata_path_changes": [
+    "quran-terminology/fa/roots/q-dad-dad/index.html",
+    "quran-terminology/en/roots/q-dad-dad/index.html",
+    "_data/quran-root-studies.json"
+  ],
+  "verse_changes": "Removed only obsolete preliminary-study notice from QDD button in both unreflected 18:77 units; all definitions, contexts, links, Arabic and translations preserved.",
+  "sources": [
+    {
+      "url": "https://corpus.quran.com/qurandictionary.jsp?q=qDD",
+      "evidence": "one form VII occurrence18:77:17"
+    },
+    {
+      "url": "https://islamweb.net/ar/library/content/122/6692/قضض",
+      "evidence": "Lisan582–588 wall/bird uses, alternate morphology; pebbles587; attributed Aws verse630–632"
+    },
+    {
+      "url": "https://www.islamicbook.ws/adab/alshar-walshara-001.html",
+      "evidence": "Ibn Qutaybah1232–1236: Sulaym variant, awkau=ishtaddu"
+    },
+    {
+      "url": "https://thahabi.org/book/3142/read/187",
+      "evidence": "Indexed edition footnotes: camels explanation from Sharh al-Qamus; page open lacks body; principal poem verified independently in full primary text"
+    }
+  ],
+  "limitations": "Poetry attribution is literary, not independently datable proof of wall-collapse sense. Live concept directories accessible; direct related root page access failed, local texts consulted.",
+  "validation": {
+    "source": "FA/EN block parity, full shared verse, IDs and destinations passed",
+    "word_boxes": "34 lexical boxes complete; exact target-note-only diff verified",
+    "shared_tests": "6 passed",
+    "build": "Full Jekyll build and prepare-library completed",
+    "shared_output": "4716 verses across 414 pages passed",
+    "browser": "FA/EN 390 and 1280 widths passed; FA mobile and EN desktop screenshots visually inspected",
+    "diff": "git diff --check passed"
+  },
+  "deployment": "No commit or push"
+}
