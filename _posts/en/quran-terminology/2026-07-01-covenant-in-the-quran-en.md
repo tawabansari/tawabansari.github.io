@@ -96,6 +96,15 @@ excerpt: "A Qur’an-centered study of covenant, mithaq, promise, and contracts 
     <div class="shared-verse-placeholder" data-quran-verses="2:27"></div>
 
     <p>In its root sense, fusuq means going out from the proper boundary or shell. When the Qur’an makes covenant-breaking one of the marks of the fasiq, it means that covenant is a kind of protective boundary for human ethical life. A society in which covenants are broken loses trust, cuts bonds, and produces corruption on the earth.</p>
+    <p id="fisq-and-covenant-breaking">This connection between breaking a covenant and fusuq is not confined to <a href="/quran-reflection/en/002-al-baqarah/#ayah-027">Al-Baqarah 2:27</a>. In <a href="/quran-reflection/en/003-al-imran/#ayah-081">Al Imran 3:81</a>, God takes a covenant from the Prophets to believe in and support a Messenger who confirms what is with them. Immediately afterward, He says:</p>
+
+    <div class="shared-verse-placeholder" data-quran-verses="3:82"></div>
+
+    <p>In Surah Al-A‘raf, we also read:</p>
+
+    <div class="shared-verse-placeholder" data-quran-verses="7:102"></div>
+
+    <p>These verses show that covenant-breaking is one of the prominent manifestations of fusuq in the Qur’an. Fusuq is not limited to committing individual sins: a person who breaks a commitment to God or His creation steps beyond the bounds of a responsibility they have accepted. This is why fulfilling covenants has a foundational place in Qur’anic ethics.</p>
     <p>For this reason, the Qur’an does not allow anyone to treat covenant-breaking as small while maintaining an appearance of religiosity. Breaking a covenant is not merely a private mistake. It is departure from the moral order The God has placed for human life.</p>
   </section>
 
@@ -104,6 +113,8 @@ excerpt: "A Qur’an-centered study of covenant, mithaq, promise, and contracts 
     <p>The Qur’an uses several words to describe human commitment. These words are close to one another, but they are not identical.</p>
     <p><span class="term">Ahd</span> has the broadest meaning. It can include any promise, covenant, commitment, or responsibility, whether between the human being and The God or between human beings.</p>
     <p><span class="term">Mithaq</span> is a firmer and more emphasized covenant. It is a pledge with greater weight, often accompanied by emphasis, binding, or witness.</p>
+<p id="covenant-of-prophets-3-81">A clear example of a mithaq appears in <a href="/quran-reflection/en/003-al-imran/#ayah-081">Al Imran 3:81</a>. God took a covenant from the Prophets to believe in and support a Messenger who confirms what is with them. In this verse, the word «إِصرى» emphasizes the binding force of the commitment. The Prophets’ affirmation, together with their testimony and God’s testimony to the covenant, shows its firmness.</p>
+<p id="covenant-of-prophets-3-81-2">This covenant shows that fidelity to divine truth is a responsibility from which even the Prophets are not exempt.</p>
     <p><span class="term">‘Aqd</span> comes from the idea of tying or knotting. When two parties bind their wills to one another, an ‘aqd comes into existence. From this root come social, commercial, family, and legal contracts.</p>
     <p>Through these words, the Qur’an shows that covenant-keeping is not merely private ethics. It begins inside the human being and extends into the social and legal structures of human life.</p>
   </section>

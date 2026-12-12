@@ -1,0 +1,3 @@
+.local-research-shortcut{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:1000;padding:8px 12px;border:1px solid var(--lib-line,#deddd6);border-radius:20px;background:var(--lib-surface,#fff);color:var(--lib-gold,#89672f);font:500 13px/1.6 Vazirmatn,sans-serif;text-decoration:none;box-shadow:0 3px 12px #0001}
+.local-research-shortcut:hover{border-color:currentColor}.local-research-shortcut:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media print{.local-research-shortcut{display:none!important}}

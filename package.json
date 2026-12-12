@@ -8,7 +8,10 @@
     "check": "python3 scripts/check-reflection-quotes.py && python3 scripts/check-verse-references.py && python3 scripts/check-verse-extraction.py && python3 scripts/check-library.py _site && python3 scripts/check-collections.py _site && python3 scripts/check-contributions.py _site && node scripts/check-contributions.mjs && node scripts/check-search.mjs _site && node scripts/check-search-ranking.mjs _site && node scripts/check-search-recovery.mjs && node scripts/check-collection-browser.mjs && node scripts/check-surah-directory.mjs && node scripts/check-verse-picker.mjs && node scripts/check-search-passages.mjs && python3 scripts/check-homepages.py _site && node scripts/check-reading-panel.mjs && python3 scripts/check-reading-enrichment.py && node scripts/check-reading-position.mjs && node scripts/check-pdf-download.mjs && node scripts/check-pdf-failover.mjs && node scripts/check-pdf-cloudflare.mjs && python3 scripts/check-discovery.py _site && python3 scripts/check-tabsira-catalog.py _site",
     "preview:pdf": "node services/pdf/server.mjs --preview",
     "check:pdf": "node scripts/check-pdf-browser.mjs",
-    "check:pdf:fallback": "node scripts/check-pdf-fallback-browser.mjs"
+    "check:pdf:fallback": "node scripts/check-pdf-fallback-browser.mjs",
+    "research:verses": "python3 scripts/verse-links.py --serve",
+    "research:verses:build": "python3 scripts/verse-links.py",
+    "check:verse-links": "python3 scripts/test_verse_links.py"
   },
   "devDependencies": {
     "@cloudflare/playwright": "1.3.6",
