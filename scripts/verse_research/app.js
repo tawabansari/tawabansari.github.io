@@ -1,10 +1,11 @@
 'use strict';
+const publicMode=document.documentElement.dataset.researchMode==='public';
 const $=id=>document.getElementById(id);
 const digits=s=>s.replace(/[۰-۹٠-٩]/g,c=>String('۰۱۲۳۴۵۶۷۸۹'.includes(c)?'۰۱۲۳۴۵۶۷۸۹'.indexOf(c):'٠١٢٣٤٥٦٧٨٩'.indexOf(c)));
 const norm=s=>s.normalize('NFKC').replace(/[\u064b-\u065f\u0670]/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک').toLowerCase();
 const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
-const readerLink=(url,label)=>{const a=el('a',label);a.href='https://forqan.co'+url;a.target='_blank';a.rel='noopener noreferrer';return a};
+const readerLink=(url,label)=>{const a=el('a',label);a.href=publicMode?url:'https://forqan.co'+url;a.target='_blank';a.rel='noopener noreferrer';return a};
 let data,selected='3:13',edgeMap,reviewLimit=40;
 function title(id){return fa(data.nodes[id]?.labels.fa||id)}
 function choose(id){if(!data.nodes[id]){$('error').textContent='این آیه در نمایه موجود نیست.';return}selected=id;const [s,v]=id.split(':');$('surah').value=s;$('verse').value=fa(v);$('reference').value='';$('error').textContent='';location.hash=id;reviewLimit=40;render()}
@@ -39,10 +40,10 @@ async function poll(){
  try{
   const r=await fetch('status.json',{cache:'no-store'});if(!r.ok)throw Error(r.status);const state=await r.json();
   if(state.fingerprint!==data?.source_fingerprint)applyData(await readIndex(),!data);
-  const labels={ready:'به‌روزرسانی خودکار فعال است.',waiting:'تغییرات شناسایی شد؛ در انتظار پایان ذخیره…',updating:'در حال بازسازی نمایه؛ آخرین نسخهٔ سالم نمایش داده می‌شود.',error:'بازسازی کامل نشد؛ آخرین نسخهٔ سالم حفظ شده است.'};
+  const labels={ready:publicMode?'نمایهٔ منتشرشده به‌روز است؛ نسخه‌های تازه خودکار دریافت می‌شوند.':'به‌روزرسانی خودکار فعال است.',waiting:'تغییرات شناسایی شد؛ در انتظار پایان ذخیره…',updating:'در حال بازسازی نمایه؛ آخرین نسخهٔ سالم نمایش داده می‌شود.',error:'بازسازی کامل نشد؛ آخرین نسخهٔ سالم حفظ شده است.'};
   $('live-status').textContent=labels[state.status]||labels.ready;
   if(state.error)$('live-status').textContent+=' '+state.error;
- }catch{$('live-status').textContent='اتصال به ابزار محلی قطع است؛ پس از اجرای دوبارهٔ سرور، صفحه خودکار متصل می‌شود.'}
- finally{setTimeout(poll,2500)}
+ }catch{$('live-status').textContent=publicMode?'بررسی نسخهٔ تازه ممکن نشد؛ نسخهٔ فعلی نمایش داده می‌شود و اتصال دوباره بررسی خواهد شد.':'اتصال به ابزار محلی قطع است؛ پس از اجرای دوبارهٔ سرور، صفحه خودکار متصل می‌شود.'}
+ finally{setTimeout(poll,publicMode?60000:2500)}
 }
-readIndex().then(d=>applyData(d,true)).catch(()=>{$('error').textContent='نمایه خوانده نشد. ابزار را با فرمان python3 scripts/verse-links.py --serve اجرا کنید.'}).finally(poll);
+readIndex().then(d=>applyData(d,true)).catch(()=>{$('error').textContent=publicMode?'نمایه خوانده نشد؛ اتصال اینترنت را بررسی کنید. دریافت آن خودکار دوباره امتحان می‌شود.':'نمایه خوانده نشد. ابزار را با فرمان python3 scripts/verse-links.py --serve اجرا کنید.'}).finally(poll);

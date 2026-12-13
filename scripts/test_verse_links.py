@@ -11,7 +11,7 @@ class VerseLinksTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
-        self.root = Path(self.temp.name)
+        self.root = Path(self.temp.name).resolve()
         nav = self.root / 'assets/js/quran-navigation-data.js'
         nav.parent.mkdir(parents=True)
         nav.write_text('window.NAV = ' + json.dumps([dict(number=1, slug='001-test', ayahs=3, faName='نمونه', enName='Test')]) + ';')
@@ -146,6 +146,40 @@ class VerseLinksTests(unittest.TestCase):
             self.assertEqual(live.status()['status'], 'ready')
         finally:
             live.close()
+
+    def test_public_snapshot_and_build_validation(self):
+        import shutil
+        from verse_research.indexer import expand
+        actual_root = Path(__file__).resolve().parent.parent
+        (self.root / 'scripts/verse_research').mkdir(parents=True)
+        for name in ('index.html','app.js','style.css'):
+            shutil.copyfile(actual_root / 'scripts/verse_research' / name, self.root / 'scripts/verse_research' / name)
+        (self.root / 'assets/fonts').mkdir(parents=True)
+        (self.root / 'assets/fonts/Vazirmatn-Regular.woff2').write_bytes(b'test-font')
+        site = self.root / '_site'
+        site.mkdir()
+        (site / 'index.html').write_text('<html>Site</html>')
+        for lang in ('fa','en'):
+            relative = f'quran-reflection/{lang}/001-test/index.html'
+            target = site / relative
+            target.parent.mkdir(parents=True)
+            target.write_text(expand(self.root / relative, self.root, {})[0])
+        def load(name):
+            spec = importlib.util.spec_from_file_location(name, Path(__file__).with_name(name+'.py'))
+            module = importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+            return module
+        publisher = load('prepare-verse-research')
+        result = publisher.publish(site,self.root)
+        self.assertNotIn('manifest',result)
+        self.assertEqual(result['publication'],'public')
+        page = (site / 'research/verse-links/index.html').read_text()
+        self.assertIn('data-research-mode="public"',page)
+        self.assertNotIn('نسخهٔ محلی و مستقل',page)
+        load('check-verse-research').check(site)
+        # A new build replaces removed references rather than accumulating them.
+        for lang in ('fa','en'):
+            self.unit(lang).write_text('<section class="ayah-block" id="ayah-001"></section>')
+        self.assertEqual(publisher.publish(site,self.root)['edges'],[])
 
     def test_output_cannot_be_published_from_repo(self):
         spec = importlib.util.spec_from_file_location('runner',Path(__file__).with_name('verse-links.py'))

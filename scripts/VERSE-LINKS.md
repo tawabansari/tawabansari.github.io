@@ -1,8 +1,8 @@
-# Local verse-to-verse research index
+# Verse-to-verse research index: public page and local live tool
 
 ## Purpose and research decisions
 
-This is a private, read-only research tool for **recorded authored citations between
+This is a read-only research tool for **recorded authored citations between
 Quran verses**. It does not claim that the Quran explicitly establishes every
 relationship, that two verses have equivalent meanings, or that a reverse citation
 exists. Concepts, articles, principles, root studies, word-box study links, navigation,
@@ -30,14 +30,38 @@ Alternatives considered:
 - **Automatically infer semantic links:** outside the approved scope. Rejected.
 - **A hidden public UI:** does not keep research private. Rejected.
 
-Jekyll supports excluding tool directories from publication, documented at
-<https://jekyllrb.com/docs/configuration/options/>. This repo already excludes
-`scripts`. Research assets live there, while **generated output is outside the
-repository**. The research index is not part of the public build or search ranking. The shared
-reader loads only the small shortcut script/style; the script creates a button
-exclusively on loopback hosts.
+## Public website (approved December 12, 2026)
 
-## Start and refresh
+The public shortcut opens `/research/verse-links/` on the same website and carries
+an explicit chapter/verse URL fragment when available. It never sends public
+visitors to localhost. Loopback previews retain the local live tool on port 4072.
+The public research UI and evidence are accessible to everyone; no sign-in is used.
+
+`pnpm run build:library` now ends with:
+
+```sh
+python3 scripts/prepare-verse-research.py _site
+```
+
+The publisher regenerates the complete directed index from the checked-out reader
+sources, publishes HTML, shared UI assets, compact JSON and a small `status.json`
+at `_site/research/verse-links/`, and omits the internal file-hash manifest.
+It runs after other enrichment so their broad content transforms do not modify the
+research interface. Source file/line evidence and review reports remain available.
+The public page is noindex because it is a research tool, not a new canonical copy
+of Quran content; noindex is not an access restriction.
+
+The existing GitHub Actions workflow runs `build:library` on push and deploys only
+after checks succeed. A successful deployment therefore updates the research page
+with the same commit's verses. The open page checks `status.json` every 60 seconds
+and downloads a new index only when its source fingerprint changes. Hosting caches
+may delay visibility. An unpublished local save cannot change the public page.
+
+`python3 scripts/check-verse-research.py _site` is included in `pnpm run check`.
+It verifies all generated assets, snapshot/status consistency, graph adjacency and
+every reader destination against the actual built chapter anchors.
+
+## Start and refresh the local live tool
 
 From the repository root:
 
@@ -128,13 +152,12 @@ The report is an inventory of candidates, **not a count of editorial errors**.
 
 The interface supports verse selection, incoming/outgoing lists, evidence language,
 source section, context text search, all-verse/per-verse review and JSON downloads.
-A corner shortcut appears only when the main website is opened on localhost,
-127.0.0.1 or IPv6 loopback. It opens the research server (default port 4072),
-carrying the chapter/verse from the URL where present. On public domains the
-shortcut is not created and no localhost request is sent. Start the server before
-using the shortcut. The small shortcut assets contain no research data.
+The corner shortcut appears on both public and local pages. Public pages use the
+same-origin research route; loopback previews use the running local server. There
+is no localhost probe from public pages. Start the local server before using the
+shortcut in a local preview.
 
-Reader links open the public verse; local source file/line is also shown so an
+Reader links use the same site in public mode and the live website in local mode; local source file/line is also shown so an
 unpublished change can be inspected in the editor. The interface safely renders
 source excerpts as text, not executable HTML. No analytics or external assets load.
 
@@ -157,6 +180,7 @@ No authored verse or shared Quran renderer is changed by this tool; editorial
 word-box/translation checks are not a substitute for these graph tests and are not
 needed merely to generate this read-only index.
 
-Do not copy the generated JSON or UI into `_site`, `assets` or a deployed directory.
-There is intentionally no hook into the production build. Future public use or
-search-ranking integration requires a separate decision and evaluation.
+The standalone local command still rejects output under the repository. Public
+publication happens only through the explicit publisher in the build pipeline;
+the local watcher never writes directly into the public site. Search ranking remains
+unchanged. Public availability does not change what qualifies as a verse relation.
