@@ -1,5 +1,9 @@
 # Forqan website editorial rules
 
+## Persian prose and link labels
+
+Use Persian wording for English terms and names in visible Persian content, including reflection prose and link labels. Correct English wording supplied in a Persian draft during installation instead of copying it unchanged. For example, render the theological movement Free Grace as `جریان الهیاتیِ فیض رایگان` and keep its source link on the Persian wording. Check the completed Persian text for remaining English words. Preserve Arabic quotations, actual URLs, code, and technical metadata.
+
 ## Separate files for Quranic principles
 
 Store each principle in its own `_data/principles/{id}.json` file, with Persian and English content together. The filename must match the permanent principle ID. Add future principles as new files in this folder; do not recreate a combined principles content file. Preserve existing page URLs and keep both languages synchronized when editing. Follow `scripts/PRINCIPLES.md` for page stubs, review markers, and validation.
