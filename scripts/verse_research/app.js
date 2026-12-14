@@ -10,7 +10,14 @@ let data,selected='3:13',edgeMap,reviewLimit=40;
 function title(id){return fa(data.nodes[id]?.labels.fa||id)}
 function choose(id){if(!data.nodes[id]){$('error').textContent='این آیه در نمایه موجود نیست.';return}selected=id;const [s,v]=id.split(':');$('surah').value=s;$('verse').value=fa(v);$('reference').value='';$('error').textContent='';location.hash=id;reviewLimit=40;render()}
 function evidenceView(item){const div=el('div',undefined,'evidence');const meta=el('div',undefined,'meta');meta.append(el('span',item.language==='fa'?'فارسی':'English'),el('span',item.kind==='reflection'?'تأویل':'ارجاعات متقابل'),readerLink(item.source_url,'دیدن آیهٔ مبدأ'));const q=el('blockquote',item.context);q.dir=item.language==='fa'?'rtl':'ltr';div.append(meta,q,el('code',item.file+':'+item.line,'source-file'));return div}
-function edgeView(edge,dir,evidence){const card=el('article',undefined,'edge'),h=el('h3');card.dataset.edge=edge.id;const other=dir==='incoming'?edge.source:edge.target;const b=el('button',title(other));b.type='button';b.onclick=()=>choose(other);h.append(b);card.append(h,el('div',`مبدأ: ${title(edge.source)} · مقصد: ${title(edge.target)} · ${fa(evidence.length)} شاهد`,'meta'),evidenceView(evidence[0]));if(evidence.length>1){const d=el('details'),s=el('summary',`${fa(evidence.length-1)} شاهد دیگر`);d.append(s);evidence.slice(1).forEach(e=>d.append(evidenceView(e)));card.append(d)}return card}
+function edgeView(edge,dir,evidence){const card=el('article',undefined,'edge'),h=el('h3');card.dataset.edge=edge.id;const other=dir==='incoming'?edge.source:edge.target;const b=el('button',title(other));b.type='button';b.onclick=()=>choose(other);h.append(b);card.append(h,el('div',`مبدأ: ${title(edge.source)} · مقصد: ${title(edge.target)} · ${fa(evidence.length)} شاهد`,'meta'),evidenceView(evidence[0]));if(evidence.length>1){const d=el('details'),s=el('summary',`${fa(evidence.length-1)} شاهد دیگر`);d.append(s);evidence.slice(1).forEach(e=>d.append(evidenceView(e)));card.append(d)}for(const [lang,item] of Object.entries(edge.returns || {})){
+  if(!evidence.some(e=>e.language===lang && e.kind==='cross-reference'))continue;
+  const d=el('details'),summary=el('summary',lang==='fa'?'ارجاع بازگشتی فارسی':'ارجاع بازگشتی انگلیسی');
+  const text=el('p',item.context);text.dir=lang==='fa'?'rtl':'ltr';text.lang=lang;
+  d.append(summary,readerLink(item.source_url,'محل ارجاع بازگشتی'),text,el('code',item.file+':'+item.line,'source-file'));
+  card.append(d);
+ }
+ return card}
 function render(){
  $('selected').textContent=title(selected);$('reader-links').replaceChildren();for(const [lang,url]of Object.entries(data.nodes[selected].urls))$('reader-links').append(readerLink(url,lang==='fa'?'خواندن آیه · فارسی':'Read verse · English'));
  const language=$('language').value,kind=$('kind').value,query=norm($('search').value.trim());

@@ -43,7 +43,10 @@ def main():
             for edge in data['edges']:
                 evidence = [e for e in edge['evidence'] if not args.language or e['language'] == args.language]
                 if edge[key] == verse and evidence:
-                    results[direction].append({**edge, 'evidence':evidence})
+                    row = {**edge, 'evidence':evidence}
+                    if args.language and 'returns' in row:
+                        row['returns'] = {k:v for k,v in row['returns'].items() if k == args.language}
+                    results[direction].append(row)
         print(json.dumps(results, ensure_ascii=False, indent=2))
         return
     output.mkdir(parents=True, exist_ok=True)

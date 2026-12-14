@@ -105,3 +105,24 @@ Keep article explanations and ta'wil outside the shared block. Never automatical
 ## Shared nas word box
 
 All ناس / الناس word boxes, including attached prepositions and conjunctions, use the exact bilingual definition in `_data/nas-word-box.json`. The user explicitly approved identical general and contextual text across all occurrences, including verses with existing reflections. Never choose أ ن س versus ن و س based on verse context. Keep Arabic, transliteration, translations, and existing study links unchanged. Display the derivation note immediately after Root using `data-root-note-position="after-root"`. When editing these words, run `python3 scripts/sync-nas-word-boxes.py --write`, then `python3 scripts/sync-nas-word-boxes.py` to verify consistency. Only revise the shared definition with explicit user authorization.
+
+## Reciprocal verse references
+
+For every new or revised reflection in Persian and English, follow
+`scripts/VERSE-RETURNS.md`. Start by reading the existing cross-reference
+panels and the incoming evidence for the verse. Keep collected returns
+when adding a reflection. For each explicit verse in the authored
+cross-reference list, verify the primary link and add one bilingual
+return in the destination's cross-references unless an authored reference
+there already covers it. Include verses without reflections, leaving
+translations, word boxes, provisional status and reflection status intact.
+Do not infer primary links from prose, study links or return rows.
+
+Write each short explanation from the receiving verse's perspective.
+Review the original evidence in context. Avoid merely reversing a label
+or copying its note. Flag weak or uncertain associations for editorial
+review. Preserve the primary source identifier on the return. Never use
+a return as independent evidence or generate a further return from it.
+Run `python3 scripts/verse-returns.py` and the source and built checks
+in the guide. Report new, retained, reviewed and unresolved references
+and any bilingual or destination issues. Do not edit generated indexes.

@@ -119,6 +119,7 @@ def build(root):
     catalog = {c['number']: c for c in chapters}
     manifest = {str(nav_path.relative_to(root)): digest(nav_raw)}
     nodes, installed, pending, issues = {}, {}, [], []
+    returns = []
     counters = Counter()
 
     def issue(kind, source, lang, origin, text, **extra):
@@ -152,6 +153,20 @@ def build(root):
                     if not panel or element.ancestor(lambda e: e.tag in {'nav', 'header', 'footer', 'script', 'style', 'button'}):
                         continue
                     kind = panel.attrs['data-type']
+                    # A generated return belongs to the primary edge. Never feed
+                    # it back into pending citations or the evidence counter.
+                    if 'data-return-for' in element.attrs:
+                        links = [a for a in element.walk() if a.tag == 'a']
+                        notes = [n.clean() for n in element.walk() if n.tag == 'span' and n.clean()]
+                        if kind != 'cross-reference' or element.tag != 'li' or len(links) != 1 or len(notes) != 1:
+                            raise ValueError(f'Invalid return at {element.origin}')
+                        link = links[0]
+                        returns.append(dict(primary=element.attrs['data-return-for'], language=lang,
+                                            source=source, source_url=url, href=link.attrs.get('href'),
+                                            label=link.clean(), context=notes[0], **element.origin))
+                        continue
+                    if element.ancestor(lambda e: 'data-return-for' in e.attrs):
+                        continue
                     if element.tag == 'a' and element.attrs.get('href'):
                         href = element.attrs['href']
                         parsed = urlsplit(urljoin('https://forqan.co' + url, href))
@@ -210,13 +225,31 @@ def build(root):
         edge = edges.setdefault(edge_id, dict(id=edge_id, source=item['source'], target=target, evidence=[]))
         edge['evidence'].append(item)
 
+    for item in returns:
+        key, lang = item['primary'], item['language']
+        edge = edges.get(key)
+        if not edge or edge['target'] != item['source'] or not any(
+                ev['kind'] == 'cross-reference' and ev['language'] == lang for ev in edge['evidence']):
+            raise ValueError(f'Orphan return {key} at {item["file"]}:{item["line"]}')
+        origin = edge['source']
+        labels = list(NUMBER.finditer(item['label']))
+        if (item['href'] != installed.get((lang, origin)) or len(labels) != 1 or labels[0][3]
+                or (int(labels[0][1]), int(labels[0][2])) != ref_key(origin)):
+            raise ValueError(f'Incorrect return destination for {key} ({lang})')
+        reverse = edges.get(item['source'] + '>' + origin, {})
+        if any(ev['kind'] == 'cross-reference' and ev['language'] == lang for ev in reverse.get('evidence', [])):
+            raise ValueError(f'Duplicate authored and return reference for {key} ({lang})')
+        by_language = edge.setdefault('returns', {})
+        if lang in by_language:
+            raise ValueError(f'Duplicate return {key} ({lang})')
+        by_language[lang] = item
     edge_list = sorted(edges.values(), key=lambda e: (ref_key(e['source']), ref_key(e['target'])))
     incoming, outgoing = {}, {}
     for edge in edge_list:
         incoming.setdefault(edge['target'], []).append(edge['id'])
         outgoing.setdefault(edge['source'], []).append(edge['id'])
     mismatch = [e['id'] for e in edge_list if {v['language'] for v in e['evidence']} != {'fa', 'en'}]
-    stats = dict(verses=len(nodes), edges=len(edge_list), evidence=sum(len(e['evidence']) for e in edge_list),
+    stats = dict(return_links=len(returns), verses=len(nodes), edges=len(edge_list), evidence=sum(len(e['evidence']) for e in edge_list),
                  review_items=len(issues), language_differences=len(mismatch), **counters)
     # Refuse a mixed snapshot if another editor changed input during indexing.
     for name, checksum in manifest.items():

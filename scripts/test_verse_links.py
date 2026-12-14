@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 import unittest
 from verse_research.indexer import build
+from verse_research.returns import install, missing
 
 
 class VerseLinksTests(unittest.TestCase):
@@ -147,6 +148,33 @@ class VerseLinksTests(unittest.TestCase):
         finally:
             live.close()
 
+    def test_returns_have_provenance_and_cannot_seed_new_evidence(self):
+        before = build(self.root)
+        self.assertEqual(list(missing(before)), [('1:1>1:2','fa'), ('1:1>1:2','en')])
+        notes = {'1:1>1:2': {'fa':'پیوند با آیهٔ نخست', 'en':'Connection to the first verse'}}
+        with self.assertRaises(ValueError):
+            install(self.root, before, {})
+        self.assertEqual(install(self.root, before, notes), 2)
+        data = build(self.root)
+        self.assertEqual(list(missing(data)), [])
+        self.assertEqual(data['stats']['return_links'], 2)
+        self.assertEqual(before['stats']['evidence'], data['stats']['evidence'])
+        self.assertEqual(before['incoming'], data['incoming'])
+        self.assertEqual(before['outgoing'], data['outgoing'])
+        self.assertEqual(install(self.root, data, notes), 0)
+        target = self.unit().parent.parent / 'index.html'
+        text = target.read_text()
+        self.assertNotIn('data-type="reflection"', text)
+        target.write_text(text.replace('1:1&gt;1:2', '1:3&gt;1:2'))
+        with self.assertRaisesRegex(ValueError, 'Orphan'):
+            build(self.root)
+        target.write_text(text.replace('#ayah-001', '#ayah-003'))
+        with self.assertRaisesRegex(ValueError, 'Incorrect'):
+            build(self.root)
+        target.write_text(text.replace('</ul>', text[text.index('<li'):text.index('</ul>')] + '</ul>'))
+        with self.assertRaisesRegex(ValueError, 'Duplicate'):
+            build(self.root)
+
     def test_public_snapshot_and_build_validation(self):
         import shutil
         from verse_research.indexer import expand
@@ -156,6 +184,7 @@ class VerseLinksTests(unittest.TestCase):
             shutil.copyfile(actual_root / 'scripts/verse_research' / name, self.root / 'scripts/verse_research' / name)
         (self.root / 'assets/fonts').mkdir(parents=True)
         (self.root / 'assets/fonts/Vazirmatn-Regular.woff2').write_bytes(b'test-font')
+        install(self.root, build(self.root), {'1:1>1:2': {'fa':'آزمایش', 'en':'Test'}})
         site = self.root / '_site'
         site.mkdir()
         (site / 'index.html').write_text('<html>Site</html>')
@@ -179,6 +208,7 @@ class VerseLinksTests(unittest.TestCase):
         # A new build replaces removed references rather than accumulating them.
         for lang in ('fa','en'):
             self.unit(lang).write_text('<section class="ayah-block" id="ayah-001"></section>')
+            (self.unit(lang).parent.parent / 'index.html').write_text('{% include_relative units/001.html %}\n')
         self.assertEqual(publisher.publish(site,self.root)['edges'],[])
 
     def test_output_cannot_be_published_from_repo(self):
