@@ -102,9 +102,9 @@ excerpt: "A Qur’anic and linguistic explanation of why Allah is not a proper n
 
 <p>
   The Qur’an says:
-  <a href="{{ '/quran-reflection/en/042-ash-shuraa/011/' | relative_url }}" style="color: inherit; text-decoration: none;">“There is nothing like Him”</a>.
+  <a href="{{ '/quran-reflection/en/042-ash-shura/#ayah-011' | relative_url }}" style="color: inherit; text-decoration: none;">“There is nothing like Him”</a>.
   It also says:
-  <a href="{{ '/quran-reflection/en/112-al-ikhlas/004/' | relative_url }}" style="color: inherit; text-decoration: none;">“Nor is there to Him any equivalent”</a>.
+  <a href="{{ '/quran-reflection/en/112-al-ikhlas/#ayah-004' | relative_url }}" style="color: inherit; text-decoration: none;">“Nor is there to Him any equivalent”</a>.
 </p>
 
 <p>When we say “merciful,” we usually think of human mercy. When we say “compassionate,” we imagine human compassion. But divine mercy is not human kindness multiplied. The mercy of The God is not limited by emotion, weakness, fear, mood, fatigue, or need. His compassion is not a reaction like ours. It is a reality rooted in His own perfection.</p>
@@ -125,16 +125,18 @@ excerpt: "A Qur’anic and linguistic explanation of why Allah is not a proper n
 
 <p>These are not casual adjectives. They are divine names. They point toward realities greater than human language can fully contain.</p>
 
+<p>People who seek God can find common ground in the One they worship, whatever names or languages they use. <a class="verse-citation" data-verse-citation="true" href="/quran-reflection/en/029-al-ankabut/#ayah-046">Al-Ankabut <bdi dir="ltr">29:46</bdi></a> affirms that we and the People of the Book worship the same God. <a class="verse-citation" data-verse-citation="true" href="/quran-reflection/en/003-al-imran/#ayah-101">Al Imran <bdi dir="ltr">3:101</bdi></a> tells us that whoever holds fast to Him has been guided to a straight path. Those who follow revealed scriptures can share this devotion even when their languages, religious laws, and rites differ.</p>
+
 <p>The Qur’an itself opens the door beyond linguistic rigidity:</p>
 
 <blockquote class="quran-quote" dir="ltr" lang="en">
-  <a href="{{ '/quran-reflection/en/017-al-isra/110/' | relative_url }}" style="color: inherit; text-decoration: none;">
+  <a href="{{ '/quran-reflection/en/017-al-isra/#ayah-110' | relative_url }}" style="color: inherit; text-decoration: none;">
     Say, “Call upon Allah or call upon Al-Rahman. Whichever you call upon, to Him belong the Most Beautiful Names.”
   </a>
 </blockquote>
 
 <p class="verse-reference">
-  <a href="{{ '/quran-reflection/en/017-al-isra/110/' | relative_url }}" style="color: inherit; text-decoration: none;">
+  <a href="{{ '/quran-reflection/en/017-al-isra/#ayah-110' | relative_url }}" style="color: inherit; text-decoration: none;">
     Surah Al-Isra, verse 110
   </a>
 </p>

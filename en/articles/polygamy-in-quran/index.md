@@ -48,7 +48,7 @@ And immediately after it:
 وَإِنْ خِفْتُمْ أَلَّا تُقْسِطُوا فِي الْيَتَامَىٰ فَانكِحُوا مَا طَابَ لَكُم مِّنَ النِّسَاءِ مَثْنَىٰ وَثُلَاثَ وَرُبَاعَ ۖ فَإِنْ خِفْتُمْ أَلَّا تَعْدِلُوا فَوَاحِدَةً أَوْ مَا مَلَكَتْ أَيْمَانُكُمْ ۚ ذَٰلِكَ أَدْنَىٰ أَلَّا تَعُولُوا  
 ([An-Nisa 4:3](/quran-reflection/en/004-an-nisa/003/))
 
-“And if you fear that you will not act with equity concerning the orphans, then marry from the women what is good to you: two, three, or four. But if you fear that you will not be just, then one. That is nearer to keeping you from deviating from justice.”
+“If you fear that you will not deal equitably with the orphans, marry women who are pleasing to you: two, three, and four. But if you fear that you will not be just, then one, or what your right hands possess. That is nearer to your not acting unjustly.”
 
 These two verses should not be separated from one another. The first verse speaks about the wealth of orphans. The second verse also begins with the same condition: **“if you fear that you will not act with equity concerning the orphans.”** Therefore, the main subject is justice toward orphans and preventing wrongdoing against the vulnerable, not giving men a general permission to marry a second, third, or fourth wife whenever they wish.
 
@@ -163,7 +163,7 @@ Even for the Prophet himself, a limit was set:
 لَّا يَحِلُّ لَكَ النِّسَاءُ مِن بَعْدُ وَلَا أَن تَبَدَّلَ بِهِنَّ مِنْ أَزْوَاجٍ وَلَوْ أَعْجَبَكَ حُسْنُهُنَّ إِلَّا مَا مَلَكَتْ يَمِينُكَ ۗ وَكَانَ اللَّهُ عَلَىٰ كُلِّ شَيْءٍ رَّقِيبًا  
 ([Al-Ahzab 33:52](/quran-reflection/en/033-al-ahzab/052/))
 
-“Women are not lawful for you after this, nor may you exchange them for other wives, even if their beauty pleases you. And The God is Watchful over all things.”
+“Women are not lawful for you after this, nor may you exchange them for other wives, even if their beauty pleases you, except what your right hand possesses. And The God is Watchful over all things.”
 
 Therefore, the marriages of the Prophet should be understood in the context of messengership, social responsibility, building the community, supporting unsupported women, forming social bonds, and preventing bloodshed and tribal hostility. At that time, one marriage could prevent war, establish a covenant, or protect a group of believers from danger. This is not the same as a man today who already has a home, a wife, and children, and seeks a second wife merely from personal desire.
 

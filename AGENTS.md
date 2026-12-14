@@ -126,3 +126,26 @@ a return as independent evidence or generate a further return from it.
 Run `python3 scripts/verse-returns.py` and the source and built checks
 in the guide. Report new, retained, reviewed and unresolved references
 and any bilingual or destination issues. Do not edit generated indexes.
+
+## Technical and editorial review during verse installation
+
+During each bilingual verse installation, check the verse, its word boxes,
+citations, and relevant passages in linked studies. Correct clear technical
+errors encountered in that work directly in the source when the intended
+result is verifiable, such as a broken anchor with a known destination,
+duplicate markup, or a stale availability notice. Preserve approved wording,
+shared definitions, and citation provenance. Verify and report the fixes.
+
+If passages appear to conflict in meaning, compare them in context, including
+the corresponding language version. Leave the disputed wording unchanged
+and report the two passages with their locations, the apparent disagreement,
+and a concise question for discussion. Continue independent work. A difference
+in phrasing alone does not establish a contradiction.
+
+Before adding proposed material, compare it with the existing discussion in
+both languages. Check whether the evidence supports the claim and what new
+meaning, distinction, or evidence the addition gives the reader. If a proposal
+is weak, unnecessary, or repeats an existing point at greater length, flag it
+before insertion. Identify the overlap or gap in the reasoning and recommend
+omission, a short clarification, or a link to the existing discussion as
+appropriate. Preserve approved text and continue with independent changes.
