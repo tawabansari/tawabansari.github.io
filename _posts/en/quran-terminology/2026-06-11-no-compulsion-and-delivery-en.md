@@ -121,6 +121,8 @@ excerpt: "A Quran-centered reflection on freedom of belief, the Messenger’s du
 
   <p>The Qur’an does not understand freedom of belief as freedom to commit injustice. A person is free to believe or not believe; but he is not free to prevent others from the way of The God, expel them from their homes and lands, destroy places of worship, block the possibility of delivery, or oppress people because of their belief.</p>
 
+  <p>In <a class="verse-citation" data-verse-citation="true" href="/quran-reflection/en/003-al-imran/#ayah-097">Al-Imran <bdi dir="ltr">3:97</bdi></a>, The God makes no particular belief or religious affiliation a condition of safety for those who enter the Sacred House. After setting out the duty of Hajj (pilgrimage to the House), He says that even if someone disbelieves, He has no need of anyone. No one should use the safety God has granted at this House, a source of guidance for all humanity, to force people to adopt a belief. The study <a href="/en/quran-terminology/hajj-in-the-quran/">Hajj in the Qur’an</a> also examines the scope of the rules governing entry to the Sacred Mosque.</p>
+
   <div class="shared-verse-placeholder" data-quran-verses="7:45"></div>
 
   <div class="shared-verse-placeholder" data-quran-verses="4:167"></div>
