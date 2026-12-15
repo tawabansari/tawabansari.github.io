@@ -3,6 +3,20 @@ from verse_references import verse_references
 from library_enrichment import unavailable_references
 
 def wrap(s):return '<main id="main-content">'+s+'</main>'
+
+# A return has one source link. Its explanation can mention that same
+# verse or a different verse without creating another link.
+for lang, pair, slug, label, note in [
+    ('fa', '3:100&gt;3:199', '003-al-imran/#ayah-100', 'آل عمران ۳:۱۰۰', 'هشدار آل‌عمران ۳:۱۰۰'),
+    ('en', '3:102&gt;4:82', '003-al-imran/#ayah-102', 'Al Imran 3:102', 'See At-Taghabun 64:16'),
+]:
+    href = f'/quran-reflection/{lang}/{slug}'
+    row = f'<li data-return-for="{pair}"><a href="{href}">{label}</a> — <span>{note}</span></li>'
+    out = verse_references(wrap(f'<ul class="verse-returns">{row}</ul><p>{note}</p>'), lang)
+    panel, prose = out.split('</ul>')
+    assert panel.count('href=') == 1 and f'href="{href}"' in panel and f'<span>{note}</span>' in panel
+    assert 'data-verse-citation=' in prose
+
 source=wrap('<p>ابراهیم ۱۴:۳۵–۳۷</p>')
 out=verse_references(source,'fa')
 assert out.count('data-verse-citation=')==3

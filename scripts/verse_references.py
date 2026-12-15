@@ -99,6 +99,10 @@ def verse_references(source, lang):
             preceding = self.block_text
             self.block_text += data
             if self.source_offset() < self.consumed or self.anchor or not self.eligible() or not REF.search(data): return
+            # A reciprocal reference has exactly one explicit source link.
+            # Keep verse mentions in its explanation as authored text.
+            if any(t == 'li' and 'data-return-for' in a for t, a in self.stack):
+                return
             citation_context = any(re.search(r'(?:ref|source|citation|verse|ayah)', a.get('class','')) for _,a in self.stack)
             def replace(m):
                 if not valid(m): return m[0]
