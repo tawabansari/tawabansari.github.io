@@ -3,6 +3,9 @@ from html.parser import HTMLParser
 import re
 
 VOID={'area','base','br','col','embed','hr','img','input','link','meta','param','source','track','wbr'}
+WORD_FIELDS = ('word', 'transliteration', 'root', 'root-meaning', 'context', 'root-note',
+               'root-note-position', 'learn-more', 'concept-url', 'unpublished-learn-more',
+               'unpublished-concept-url')
 class Element:
     def __init__(self,tag='',attrs=None): self.tag=tag;self.attrs=dict(attrs or []);self.children=[]
     def has_class(self,name): return name in self.attrs.get('class','').split()
@@ -11,10 +14,13 @@ class Element:
         for child in self.children:
             if isinstance(child,Element): yield from child.walk()
     def first(self,predicate): return next((e for e in self.walk() if predicate(e)),None)
-    def text(self):
+    def text(self, inline=False):
         if self.tag in {'script','style','nav','form','button'} and not self.has_class('word-link'):return ''
         if 'data-pagefind-ignore' in self.attrs:return ''
-        return ' '.join(c.text() if isinstance(c,Element) else c for c in self.children)
+        # Preserve punctuation around inline translation links, including the basmala.
+        if self.tag == 'br':return ' '
+        inline = inline or self.has_class('english-verse') or self.has_class('farsi-verse') or self.has_class('translation')
+        return ('' if inline else ' ').join(c.text(inline) if isinstance(c,Element) else c for c in self.children)
 
 class Document(HTMLParser):
     def __init__(self,source):
@@ -75,12 +81,15 @@ def extract(entry,source):
             roots=sorted({e.attrs['data-learn-more'].rstrip('/').split('/')[-1] for node in verse_nodes for e in node.walk() if '/roots/' in e.attrs.get('data-learn-more','')})
             words=[]
             for node in verse_nodes:
+                if not node.has_class('arabic-text'): continue
                 for word in node.walk():
                     if not word.has_class('word-link'): continue
                     root_url=word.attrs.get('data-learn-more','')
+                    # Retain each word's own authored note, even for repeated forms of the same root.
+                    box = {key: word.attrs['data-'+key] for key in WORD_FIELDS if 'data-'+key in word.attrs}
                     words.append(dict(text=clean(word),transliteration=word.attrs.get('data-transliteration',''),
                                       root=root_url.rstrip('/').split('/')[-1] if '/roots/' in root_url else '',
-                                      concept=word.attrs.get('data-concept-url','')))
+                                      concept=word.attrs.get('data-concept-url',''),box=box))
             if verse:
                 records.append(dict(url=verse_url,title=name,original=verse,lang=lang,kind='Quran',verse=verse,arabic=arabic,translation=translation,roots=roots,words=words))
             reflection=' '.join(clean(e) for e in section.children if isinstance(e,Element) and e.attrs.get('data-type')=='reflection')

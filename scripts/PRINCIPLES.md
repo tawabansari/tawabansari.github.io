@@ -12,7 +12,7 @@ The directory supports local search, positive/negative and topic filters, sugges
 
 Homepage has six destinations. Contributions is entered from the homepage, not the Books & Articles hub. Global header navigation is unchanged.
 
-Validation: `python3 scripts/check-principle-data.py`, `python3 scripts/check-principle-regeneration.py`, `python3 scripts/check-principles.py BUILD_DIR`, `node scripts/check-principles.mjs`, plus the existing homepage, contribution and reading-panel checks. Build Jekyll, then run `prepare-library.py` and `build-search.mjs` before validating generated output.
+Validation: `python3 scripts/check-principle-data.py`, `python3 scripts/check-principle-regeneration.py`, `python3 scripts/check-principles.py BUILD_DIR`, `node scripts/check-principles.mjs`, plus the existing homepage, contribution and reading-panel checks. Build Jekyll, then run `pnpm run build:library` before validating generated output.
 
 `reading_order` is an editorial study sequence, not a claim of divine ranking. It starts with faith and Quranic foundations, justice, life and dignity, then related practical duties. All 144 principal selections were reviewed in November 2026; dependent fragments receive adjacent evidence or a self-contained alternative, while original and shared citations remain intact.
 

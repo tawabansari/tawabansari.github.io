@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check generated routes, availability, anchors, and featured excerpts."""
 from pathlib import Path
+from functools import lru_cache
 from html.parser import HTMLParser
 import json
 import re
@@ -14,7 +15,9 @@ for url,page in pages.items():
     assert file.exists(),url
     text=file.read_text()
     assert '<html lang="'+page['lang']+'">' in text,url
-    for anchor in page.get('anchors',[]): assert 'id="'+anchor+'"' in text,(url,anchor)
+    if page.get('anchors'):
+        ids=set(re.findall(r'\sid="([^"]+)"',text))
+        for anchor in page['anchors']: assert anchor in ids,(url,anchor)
     if page.get('translation'):
         assert page['translation'] in pages,(url,'translation')
         assert pages[page['translation']]['lang'] != page['lang']
@@ -46,6 +49,13 @@ for control in ['zoom-in','zoom-out','theme-toggle-btn']:
 assert '<!-- ARCHIVE_FEATURE -->' not in home
 assert 'feature-heading' in home
 features=json.loads((site/'assets/data/features.json').read_text())
+# Consecutive verse excerpts share a chapter. Validate every anchor and
+# excerpt while parsing that chapter just once.
+@lru_cache(maxsize=1)
+def featured_page(url):
+    source=(site/url.lstrip('/')/'index.html').read_text()
+    return set(re.findall(r'\sid="([^"]+)"',source)),clean(Document(source).root)
+
 for lang in ['en','fa']:
     for kind in ['Quran','Roots','Terminology','Articles']:
         pool=[f for f in features if f['lang']==lang and f['kind']==kind]
@@ -53,8 +63,7 @@ for lang in ['en','fa']:
         for item in pool:
             url,_,anchor=item['url'].partition('#')
             assert url in pages,item['url']
-            source=(site/url.lstrip('/')/'index.html').read_text()
-            if anchor:assert 'id="'+anchor+'"' in source,item['url']
-            text=clean(Document(source).root)
+            ids,text=featured_page(url)
+            if anchor:assert anchor in ids,item['url']
             assert item['excerpt'].removesuffix(' …') in text,'Featured excerpt changed: '+item['url']
 print('Passed visible controls, feature pools in both languages, live destinations, and verbatim excerpts.')

@@ -27,11 +27,6 @@ def publish(site, root=ROOT):
     write_json(output / 'status.json', {'status':'ready', 'fingerprint':data['source_fingerprint'], 'generated_at':data['generated_at']})
     page = (root / 'scripts/verse_research/index.html').read_text()
     page = page.replace('<html lang="fa" dir="rtl">', '<html lang="fa" dir="rtl" data-research-mode="public">')
-    page = page.replace('فرقان · میز پژوهش محلی', 'فرقان · پژوهش آیه‌به‌آیه')
-    page = page.replace('<header><div>', '<header><div><p><a href="/fa/">بازگشت به فرقان</a></p>')
-    page = page.replace('در حال بررسی اتصال زنده…', 'در حال بررسی آخرین نسخهٔ منتشرشده…')
-    page = page.replace('نسخهٔ محلی و مستقل از سایت عمومی. تا وقتی سرور محلی اجراست، تغییر فایل‌های آیات به‌طور خودکار وارد نمایه می‌شود.',
-                        'این نمایه با هر انتشار موفق سایت از ارجاع‌های آیات بازسازی می‌شود. صفحهٔ باز نیز نسخهٔ جدید را خودکار دریافت می‌کند.')
     (output / 'index.html').write_text(page, encoding='utf-8')
     for name in ('app.js', 'style.css'):
         shutil.copyfile(root / 'scripts/verse_research' / name, output / name)

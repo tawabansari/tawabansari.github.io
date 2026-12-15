@@ -94,9 +94,7 @@ def main():
         entry=pages.get(url)
         if entry and (entry['kind']=='Quran' or url.endswith('/surahs/')):
             source=source.replace('<script src="/assets/js/quran-navigation-data.js">','<script>window.FORQAN_READING_AVAILABILITY='+json.dumps(reading,separators=(',',':'))+';</script>\n<script src="/assets/js/quran-navigation-data.js">')
-        if entry and 'data-pagefind-body' in source:
-            records, selections = extract(entry, source)
-            search_records.extend(records); features.extend(selections)
+        index_source = source
         if entry:
             source=source.replace('id="main-content"', 'id="main-content" data-pagefind-filter="type:'+entry['kind']+'"')
             def mirror(m):
@@ -126,6 +124,10 @@ def main():
         if entry:
             source=verse_references(source,entry['lang'])
             source=unavailable_references(source,url,entry['lang'],pages,redirects)
+            if 'data-pagefind-body' in index_source:
+                # Search word boxes must respect the same unpublished actions as the reader.
+                records, selections = extract(entry, source if entry['kind']=='Quran' else index_source)
+                search_records.extend(records); features.extend(selections)
         if 'class="shared-verse-group"' in source:
             source=source.replace('</head>', '<link rel="stylesheet" href="/assets/css/shared-quran.css">\n</head>')
         path.write_text(source)

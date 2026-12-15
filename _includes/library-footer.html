@@ -1,0 +1,6 @@
+<footer class="site-footer">
+  <p class="quran-source-credit" dir="{% if include.lang == 'fa' %}rtl{% else %}ltr{% endif %}" data-pagefind-ignore>{% if include.lang == 'fa' %}متن قرآن از{% else %}Quran text:{% endif %} <a href="https://tanzil.net/" target="_blank" rel="noopener">{% if include.lang == 'fa' %}تنزیل{% else %}Tanzil{% endif %}</a> · <a href="https://tanzil.net/docs/text_license" target="_blank" rel="noopener" dir="ltr">CC BY 3.0</a></p>
+  <p><a href="https://tabsira.forqan.co/{{ include.lang }}">{% if include.lang == 'fa' %}تبصره — گفت‌وگو{% else %}Tabsira — Discussions{% endif %} <span aria-hidden="true">↗</span></a></p>
+  <p>© {{ site.time | date: "%Y" }} {% if include.lang == 'fa' %}آرشیو فرقان{% else %}Forqan Archive{% endif %}.</p>
+  <p>{% if include.lang == 'fa' %}بازنشر غیرتجاری با ذکر منبع آزاد است.{% else %}Free to share and distribute for non-commercial purposes with attribution.{% endif %}</p>
+</footer>

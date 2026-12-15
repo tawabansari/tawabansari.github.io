@@ -13,8 +13,11 @@
   link.rel = 'noopener noreferrer';
   function update() {
     const chapter = location.pathname.match(/\/quran-reflection\/(?:fa|en)\/(\d{3})-/);
-    const verse = location.hash.match(/^#ayah-(\d+)$/);
-    link.href = (local ? 'http://127.0.0.1:4072/' : '/research/verse-links/') + (chapter && verse ? `#${Number(chapter[1])}:${Number(verse[1])}` : '');
+    const verse = location.hash.match(/^#ayah-(\d+)(?:-reflection|-cross-reference)?$/);
+    const url = new URL(local ? 'http://127.0.0.1:4072/' : '/research/verse-links/', location.origin);
+    url.searchParams.set('lang', fa ? 'fa' : 'en');
+    if (chapter && verse) url.hash = `${Number(chapter[1])}:${Number(verse[1])}`;
+    link.href = url.href;
   }
   update();
   window.addEventListener('hashchange', update);

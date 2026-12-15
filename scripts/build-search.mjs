@@ -10,6 +10,21 @@ const records=JSON.parse(await fs.readFile(input,'utf8'));
 if(records.some(r=>/^\/(?:fa|en)\/contributions(?:\/|$)/.test(r.url)))throw Error('Submitted writings must never enter central search.');
 const studies=new Map(JSON.parse(await fs.readFile(path.join(site,'assets/data/collections.json'),'utf8')).studies.map(r=>[r.url,r]));
 const vocabulary={en:new Map(),fa:new Map()};
+
+// Keep the notes in the lazy fragment only. Ranges leave the original spacing
+// and standalone Quranic signs intact, including between adjacent buttons.
+function wordBoxes(record) {
+  let cursor=0;
+  return record.words.map(word=>{
+    const start=record.arabic.indexOf(word.text,cursor);
+    if(start<0 || !word.text || !word.box)throw Error('Cannot locate annotated word in '+record.url);
+    cursor=start+word.text.length;
+    const box=word.box;
+    delete word.box; // Keep the existing verses.json export small.
+    return [start,cursor,box];
+  });
+}
+
 const {index,errors}=await pagefind.createIndex();
 if(errors.length||!index)throw Error(errors.join('\n'));
 try {
@@ -23,8 +38,10 @@ try {
         const map=vocabulary[record.lang];map.set(token,(map.get(token)||0)+1);
       }
     }
+    const meta={passages:JSON.stringify(record.passages||[]),description:record.description||'',title:record.title,original:record.original,verse:record.verse||'',arabic:record.arabic||'',translation:record.translation||''};
+    if(record.kind==='Quran')meta.boxes=JSON.stringify(wordBoxes(record));
     const added=await index.addCustomRecord({url:record.url,content:normalized,language:record.lang,
-      meta:{passages:JSON.stringify(record.passages||[]),description:record.description||'',title:record.title,original:record.original,verse:record.verse||'',arabic:record.arabic||'',translation:record.translation||''},filters:{type:[record.kind]}});
+      meta,filters:{type:[record.kind]}});
     if(added.errors.length)throw Error(added.errors.join('\n'));
   }
   await fs.rm(path.join(site,'pagefind'),{recursive:true,force:true});

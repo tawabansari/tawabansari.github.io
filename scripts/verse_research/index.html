@@ -1,13 +1,71 @@
 <!doctype html>
-<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>پیوندهای پژوهشی آیات · فرقان</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title data-en="Verse research · Forqan">پیوندهای پژوهشی آیات · فرقان</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js?v=2" defer></script>
+</head>
 <body><main>
-<header><div><span class="eyebrow">فرقان · میز پژوهش محلی</span><h1>پیوندهای ثبت‌شده میان آیات</h1><p>ردّ استنادهای پژوهشی ما؛ هر رابطه همراه با شاهد و محل ثبت آن.</p></div><button id="theme" type="button" aria-label="تغییر نمای روشن و تاریک">نمای تاریک</button></header>
-<section class="overview" aria-label="گزارش نمایه"><div id="stats" aria-live="polite">در حال خواندن نمایه…</div><p id="freshness"></p><p id="live-status" role="status">در حال بررسی اتصال زنده…</p></section>
-<form id="lookup"><label>سوره<select id="surah"></select></label><label>آیه<input id="verse" inputmode="numeric" value="13" required aria-label="شماره آیه"></label><button type="submit">بررسی آیه</button><label>یا نشانی مستقیم<input id="reference" placeholder="۳:۱۳" inputmode="text" dir="ltr"></label></form>
-<p id="error" role="alert"></p>
-<section class="selection"><h2 id="selected"></h2><div id="reader-links"></div></section>
-<div class="filters"><label>زبان شواهد<select id="language"><option value="">هر دو زبان</option><option value="fa">فارسی</option><option value="en">انگلیسی</option></select></label><label>محل ثبت<select id="kind"><option value="">تأویل و ارجاعات متقابل</option><option value="reflection">تأویل</option><option value="cross-reference">ارجاعات متقابل</option></select></label><label class="search">جستجو در متنِ استناد<input id="search" type="search" placeholder="واژه یا عبارت"></label></div>
-<div class="columns"><section><h2>کدام آیات به این آیه استناد کرده‌اند؟ <span id="incoming-count"></span></h2><div id="incoming"></div></section><section><h2>این آیه به کدام آیات استناد می‌کند؟ <span id="outgoing-count"></span></h2><div id="outgoing"></div></section></div>
-<details class="audit"><summary>موارد نیازمند بازبینی <span id="review-count"></span></summary><p>این موارد وارد روابط تأییدشده نشده‌اند. ارجاع عددی بدون پیوند صرفاً نامزد بررسی است؛ نبود رابطه نیز به معنای نبود ارتباط میان آیات نیست.</p><label>دامنهٔ گزارش<select id="review-scope"><option value="verse">همین آیه</option><option value="all">تمام آیات</option></select></label><div id="review"></div><button id="more-review" type="button" hidden>نمایش موارد بیشتر</button><p><a href="review.json" download>دریافت گزارش کامل JSON</a></p></details>
-<footer><p>این ابزار هیچ رابطهٔ معنایی را حدس نمی‌زند. پیوند برگشتی، مشاهدهٔ همان استناد از سمت مقصد است؛ نه استنادی تازه در جهت عکس.</p><p>نسخهٔ محلی و مستقل از سایت عمومی. تا وقتی سرور محلی اجراست، تغییر فایل‌های آیات به‌طور خودکار وارد نمایه می‌شود.</p><a href="index.json" download>دریافت نمایهٔ کامل برای تحقیق</a></footer>
-</main></body></html>
+  <header>
+    <div>
+      <p id="home" hidden><a href="/fa/" data-en="Back to Forqan">بازگشت به فرقان</a></p>
+      <span class="eyebrow" id="eyebrow"></span>
+      <h1 data-en="Recorded citations between verses">پیوندهای ثبت‌شده میان آیات</h1>
+      <p data-en="Follow each citation to the passage where Forqan’s researchers recorded it.">ردّ استنادهای پژوهشی ما، همراه با شاهد و محل ثبت هر پیوند.</p>
+    </div>
+    <button id="theme" type="button" data-en="Dark mode">نمای تاریک</button>
+  </header>
+  <section class="overview" aria-label="گزارش نمایه" data-en-label="Index overview">
+    <div id="stats" aria-live="polite" data-en="Loading the index…">در حال خواندن نمایه…</div>
+    <p id="freshness"></p>
+    <p id="live-status" role="status"></p>
+  </section>
+  <form id="lookup">
+    <label><span data-en="Surah">سوره</span><select id="surah"></select></label>
+    <label><span data-en="Verse">آیه</span><input id="verse" inputmode="numeric" value="13" required aria-label="شماره آیه" data-en-label="Verse number"></label>
+    <button type="submit" data-en="Look up verse">بررسی آیه</button>
+    <label><span data-en="Or enter a reference">یا نشانی مستقیم</span><input id="reference" placeholder="۳:۱۳" data-en-placeholder="3:13" inputmode="text" dir="ltr"></label>
+  </form>
+  <p id="error" role="alert"></p>
+  <section class="selection"><h2 id="selected"></h2><div id="reader-links"></div></section>
+  <div class="filters">
+    <label><span data-en="Evidence language">زبان شواهد</span>
+      <select id="language">
+        <option value="" data-en="Both languages">هر دو زبان</option>
+        <option value="fa" data-en="Persian">فارسی</option>
+        <option value="en" data-en="English">انگلیسی</option>
+      </select>
+    </label>
+    <label><span data-en="Citation source">محل ثبت</span>
+      <select id="kind">
+        <option value="" data-en="Reflections and cross-references">تأویل و ارجاعات متقابل</option>
+        <option value="reflection" data-en="Reflection">تأویل</option>
+        <option value="cross-reference" data-en="Cross-references">ارجاعات متقابل</option>
+      </select>
+    </label>
+    <label class="search"><span data-en="Search citation text">جستجو در متنِ استناد</span><input id="search" type="search" placeholder="واژه یا عبارت" data-en-placeholder="Word or phrase"></label>
+  </div>
+  <div class="columns">
+    <section><h2><b data-en="Notes that cite this verse">کدام آیات به این آیه استناد کرده‌اند؟</b> <span id="incoming-count"></span></h2><div id="incoming"></div></section>
+    <section><h2><b data-en="Verses cited in this verse’s notes">این آیه به کدام آیات استناد می‌کند؟</b> <span id="outgoing-count"></span></h2><div id="outgoing"></div></section>
+  </div>
+  <details class="audit">
+    <summary><span data-en="Items for review">موارد نیازمند بازبینی</span> <span id="review-count"></span></summary>
+    <p data-en="These items are excluded from confirmed citations. An unlinked verse number needs review. Verses may be related even when no citation is recorded.">این موارد وارد روابط تأییدشده نشده‌اند. ارجاع عددی بدون پیوند صرفاً نامزد بررسی است. نبود رابطه نیز به معنای نبود ارتباط میان آیات نیست.</p>
+    <label><span data-en="Report scope">دامنهٔ گزارش</span>
+      <select id="review-scope"><option value="verse" data-en="This verse">همین آیه</option><option value="all" data-en="All verses">تمام آیات</option></select>
+    </label>
+    <div id="review"></div>
+    <button id="more-review" type="button" hidden data-en="Show more items">نمایش موارد بیشتر</button>
+    <p><a href="review.json" download data-en="Download full report (JSON)">دریافت گزارش کامل</a></p>
+  </details>
+  <footer>
+    <p data-en="This tool does not infer meaning. A return link shows the original citation from the destination verse. It adds no independent evidence.">این ابزار هیچ رابطهٔ معنایی را حدس نمی‌زند. پیوند برگشتی همان استناد را از سمت مقصد نشان می‌دهد و شاهد مستقلی به شمار نمی‌رود.</p>
+    <p id="publication"></p>
+    <a href="index.json" download data-en="Download the full research index">دریافت نمایهٔ کامل برای تحقیق</a>
+  </footer>
+</main></body>
+</html>

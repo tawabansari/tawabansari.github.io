@@ -2386,7 +2386,7 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="{{ "/assets/css/library.css?v=forqan-brand-1" | relative_url }}">
+  <link rel="stylesheet" href="{{ "/assets/css/library.css?v=search-3" | relative_url }}">
   <script type="module" src="{{ "/assets/js/library.js?v=contribution-tools-1" | relative_url }}"></script>
   <link rel="stylesheet" href="/assets/css/study-toolbar.css?v=ink-icons-2">
   <link rel="stylesheet" href="{{ "/assets/css/collections.css?v=collection-rows-2" | relative_url }}">
@@ -2397,7 +2397,7 @@
 <link rel="stylesheet" href="/assets/css/reading-panel.css">
 <link rel="stylesheet" href="/assets/css/tabsira-reader.css?v=work-discussion-2">
 <script>if(window.self!==window.top && new URLSearchParams(location.search).get('reading-panel')==='1')document.documentElement.classList.add('study-embedded');</script>
-<script type="module" src="/assets/js/reading-panel.mjs?v=principles-workspace-3"></script>
+<script type="module" src="/assets/js/reading-panel.mjs?v=search-3"></script>
 <script type="module" src="/assets/js/tabsira-reader.mjs?v=compact-picker-1"></script>
 <meta name="forqan-pdf-endpoint" content="{{ site.pdf_endpoint | escape }}">
 <meta name="forqan-pdf-fallback" content="{{ site.pdf_fallback | default: false }}">
@@ -2554,12 +2554,8 @@
   ↑
 </button>
 
-<footer class="site-footer">
-  <p class="quran-source-credit" dir="ltr" data-pagefind-ignore>Quran text: <a href="https://tanzil.net/" target="_blank" rel="noopener">Tanzil</a> · <a href="https://tanzil.net/docs/text_license" target="_blank" rel="noopener">CC BY 3.0</a></p>
-  <p><a href="https://tabsira.forqan.co/{{ ui_lang }}">{% if ui_lang == 'fa' %}تبصره — گفت‌وگو{% else %}Tabsira — Discussions{% endif %} <span aria-hidden="true">↗</span></a></p>
-  <p>© {{ site.time | date: "%Y" }} {% if ui_lang == 'fa' %}آرشیو فرقان{% else %}Forqan Archive{% endif %}.</p>
-  <p>{% if ui_lang == 'fa' %}بازنشر غیرتجاری با ذکر منبع آزاد است.{% else %}Free to share and distribute for non-commercial purposes with attribution.{% endif %}</p>
-</footer>
+{% include library-footer.html lang=ui_lang %}
+{% if page.url == '/search/' %}{% include search-language.html %}{% endif %}
 
 {% if page.url contains "/quran-reflection/" %}
 <script src="/assets/js/quran-navigation-data.js"></script>
@@ -3819,7 +3815,7 @@
   popoverClose.className = 'root-popover-close';
   popoverClose.type = 'button';
   popoverClose.textContent = '×';
-  popoverClose.setAttribute('aria-label', 'Close word information');
+  popoverClose.setAttribute('aria-label', document.body.classList.contains('lang-fa') ? 'بستن اطلاعات واژه' : 'Close word information');
 
   const popoverContent = document.createElement('div');
 
@@ -4212,7 +4208,7 @@
     });
   }
 
-  document.querySelectorAll('.word-link').forEach(function (wordLink) {
+  function prepareWordLink(wordLink) {
     if (wordLink.tagName !== 'BUTTON') {
       wordLink.setAttribute('role', 'button');
 
@@ -4255,7 +4251,21 @@
     wordLink.addEventListener('blur', function () {
       scheduleRootPopoverHoverClose();
     });
-  });
+  }
+
+  document.querySelectorAll('.word-link').forEach(prepareWordLink);
+  const searchResults = document.getElementById('search-results');
+  if (searchResults) {
+    // Search inserts the first matches and later pages after the reader has initialized.
+    new MutationObserver(function (changes) {
+      if (activeWord && !activeWord.isConnected) closeRootPopover(false);
+      for (const change of changes) {
+        for (const node of change.addedNodes) {
+          if (node.nodeType === 1) node.querySelectorAll('.word-link').forEach(prepareWordLink);
+        }
+      }
+    }).observe(searchResults, {childList: true, subtree: true});
+  }
 
   popover.addEventListener('mouseenter', function () {
     clearRootPopoverHoverTimer();
@@ -4724,6 +4734,6 @@
 </script>
 
 <link rel="stylesheet" href="{{ "/assets/css/local-research.css" | relative_url }}">
-<script type="module" src="{{ "/assets/js/local-research.mjs?v=public-1" | relative_url }}"></script>
+<script type="module" src="{{ "/assets/js/local-research.mjs?v=public-2" | relative_url }}"></script>
 </body>
 </html>

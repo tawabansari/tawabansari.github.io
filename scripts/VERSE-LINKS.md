@@ -37,10 +37,18 @@ an explicit chapter/verse URL fragment when available. It never sends public
 visitors to localhost. Loopback previews retain the local live tool on port 4072.
 The public research UI and evidence are accessible to everyone; no sign-in is used.
 
-`pnpm run build:library` now ends with:
+The shortcut passes the interface language separately from the verse number.
+For example, `/research/verse-links/?lang=en#2:2` opens the English interface
+on 2:2 from the verse, its reflection or its cross-references. Older links
+without `lang` retain the Persian interface. Both languages of evidence remain
+available by default, with the current interface language shown first.
+
+`pnpm run build:library` publishes the research snapshot after HTML enrichment
+and before Pagefind builds the search catalogs.
 
 ```sh
 python3 scripts/prepare-verse-research.py _site
+node scripts/build-search.mjs _site
 ```
 
 The publisher regenerates the complete directed index from the checked-out reader
@@ -50,6 +58,12 @@ It runs after other enrichment so their broad content transforms do not modify t
 research interface. Source file/line evidence and review reports remain available.
 The public page is noindex because it is a research tool, not a new canonical copy
 of Quran content; noindex is not an access restriction.
+
+Search reads the same snapshot during the build. Each verse stores only the
+neighboring verse numbers from the two ordered lists. Repeated evidence in
+either language and automatic return links do not increase these counts.
+The search version covers both lists, so a citation change refreshes the
+catalog even when the searchable wording stays the same.
 
 The existing GitHub Actions workflow runs `build:library` on push and deploys only
 after checks succeed. A successful deployment therefore updates the research page
@@ -176,6 +190,9 @@ automatic refresh, recovery after incomplete saves and newly installed units.
 Browser checks should cover desktop and narrow mobile layouts, direct Persian-digit
 lookup, incoming/outgoing navigation, language/text filters, empty results, keyboard
 controls, report pagination and light/dark mode. Verify counts against `index.json`.
+Run `node scripts/check-research-browser.mjs` with the built site served on
+loopback port 4000 (or set `FORQAN_TEST_PORT`). Set `CHROME_PATH` for an installed
+Chrome binary. Add `--local` when the local watcher is running on port 4072.
 No authored verse or shared Quran renderer is changed by this tool; editorial
 word-box/translation checks are not a substitute for these graph tests and are not
 needed merely to generate this read-only index.

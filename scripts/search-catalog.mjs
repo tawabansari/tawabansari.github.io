@@ -27,6 +27,10 @@ export async function writeCatalog(site, records) {
   const entry = await read('pagefind/pagefind-entry.json');
   const studies = (await read('assets/data/collections.json')).studies;
   const studyByURL = new Map(studies.map(r => [r.url,r]));
+  // The public tool already combined bilingual evidence and excluded returns.
+  // Ship just the two ordered lists of verse references with each matching verse.
+  const research = await read('research/verse-links/index.json');
+  const edges = new Map(research.edges.map(edge => [edge.id,edge]));
   const rootData = await assignedJSON(path.join(repo,'assets/js/root-search-data.js'));
   const surahs = await assignedJSON(path.join(repo,'assets/js/quran-navigation-data.js'));
   const extraRoots = JSON.parse(await fs.readFile(path.join(repo,'_data/search-root-aliases.json'),'utf8'));
@@ -75,6 +79,7 @@ export async function writeCatalog(site, records) {
     const aliases = study ? [...new Set([study.concept || '',study.title,...study.aliases || []].map(normalize).filter(Boolean))] : (record.kind === 'Principles' ? [record.title,...record.aliases || []].map(normalize) : []);
     const item = {id:file.replace('.pf_fragment',''),url:record.url,title:record.title,kind:record.kind,aliases};
     if (study) item.annotatedRoots = [...conceptRoots[record.url] || []];
+    if (study?.collections.includes('reflections')) item.independent = true;
     if (record.kind === 'Roots') item.root = record.url.split('/').filter(Boolean).pop();
     if (record.kind === 'Quran') {
       item.arabicSearch = normalize(record.arabic);
@@ -82,6 +87,10 @@ export async function writeCatalog(site, records) {
       item.concepts = [...new Set(record.words.map(w=>w.concept).filter(url=>studyByURL.has(url)))];
       item.chapter = Number(record.url.match(/\/(\d{3})-/)?.[1]);
       item.verseNumber = Number(record.url.match(/#ayah-0*(\d+)$/)?.[1]);
+      const ref = item.chapter+':'+item.verseNumber;
+      if (research.nodes[ref]?.urls[record.lang] !== record.url) throw Error('Verse research mismatch: '+record.url);
+      if (research.incoming[ref]) item.incoming = research.incoming[ref].map(id=>edges.get(id).source);
+      if (research.outgoing[ref]) item.outgoing = research.outgoing[ref].map(id=>edges.get(id).target);
     }
     catalogs[record.lang].records.push(item);
   }

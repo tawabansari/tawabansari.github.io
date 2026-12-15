@@ -176,3 +176,92 @@ body .library-header .sibling-site-link:hover{color:var(--lib-gold)}
   .library-search-page .search-filters label { flex: 1 1 100%; }
   .library-search-page .search-filters select { width: 100%; }
 }
+
+/* Search results share the reader’s word buttons and theme. */
+.library-search-page .verse-arabic .word-link { overflow-wrap:normal; white-space:nowrap; }
+body .container .search-result :is(.verse-arabic,.verse-translation) { text-align:center; }
+.search-result .verse-translation { color:var(--lib-text); }
+#search-result-navigation button,
+.verse-connections summary,
+.verse-connections a {
+  color:var(--lib-gold);
+  cursor:pointer;
+  font:inherit;
+  text-decoration:none;
+  text-underline-offset:.2em;
+}
+#search-result-navigation button {
+  min-height:44px;
+  border:1px solid var(--lib-line);
+  border-radius:6px;
+  padding:.45rem .7rem;
+  background:var(--lib-soft);
+  font-size:.85rem;
+}
+.verse-connections {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:start;
+  margin-top:.6rem;
+  color:var(--lib-muted);
+  font-size:.86rem;
+  line-height:1.65;
+}
+.verse-connections details { min-width:0; grid-area:1 / 1 / 2 / -1; }
+.verse-connections > span { align-self:center; }
+.verse-connections summary { width:fit-content; max-width:calc(100% - 10em); min-height:42px; padding-block:.6rem; }
+.verse-connections .verse-research-link { grid-area:1 / 2; display:inline-flex; align-items:center; min-height:42px; }
+.verse-connections :is(a,summary):hover, #search-result-navigation button:hover { text-decoration:underline; }
+.verse-connections :focus-visible, #search-result-navigation :focus-visible {
+  outline:2px solid var(--lib-gold);
+  outline-offset:3px;
+}
+.verse-connection-list { display:flex; flex-wrap:wrap; gap:.35rem; margin:.35rem 0 .7rem; }
+.verse-connection-list strong { flex-basis:100%; color:var(--lib-text); font-weight:500; }
+.verse-connection-list :is(a,span) {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:44px;
+  min-height:40px;
+  padding:0 .6rem;
+  background:var(--lib-surface);
+  border:1px solid var(--lib-line);
+  border-radius:6px;
+  font-variant-numeric:tabular-nums;
+}
+.verse-connection-list a:hover { background:var(--lib-soft); border-color:var(--lib-gold); }
+/* A verse-specific shortcut is already present beside each result. */
+body:has(.library-search-page .verse-research-link) .local-research-shortcut { display:none; }
+@media(max-width:1240px) {
+  /* The floating back-to-top control stays on the right in both languages. */
+  .verse-connection-list { padding-right:2.75rem; }
+}
+@media(max-width:420px) {
+  .verse-connections { display:flex; flex-direction:column; align-items:center; }
+  .verse-connections details { width:100%; }
+  .verse-connections summary { margin-inline:auto; max-width:100%; }
+  .verse-connections .verse-research-link { order:-1; }
+}
+
+/* Leave room for the verse on small displays, even with all sections present. */
+.library-search-page.has-query :is(.search-intro,.library-eyebrow) { display:none; }
+.library-search-page.has-query > h1 { margin:0 0 .6rem; font-size:1.65rem; }
+.library-search-page.has-query :is(.search-guidance,#search-status,.search-filters) { margin-block:.65rem; }
+.library-search-page.has-query .search-result-group { margin-block:1rem; }
+#search-result-navigation a { margin:0; }
+@media(max-width:600px) {
+  .library-search-page.has-query > h1 { font-size:1.35rem; }
+  .library-search-page .search-filters { grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:.5rem; }
+  .library-search-page .search-filters label { display:grid; grid-template-columns:minmax(0,1fr); gap:.15rem; }
+  .library-search-page .search-filters select { padding-inline:.25rem; }
+  #search-result-navigation:not(:empty) {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:.3rem;
+    margin-block:.6rem;
+  }
+  #search-result-navigation :is(a,button) { justify-content:center; padding:.3rem; }
+  #search-result-navigation button:last-child:nth-child(odd) { grid-column:1 / -1; }
+  .search-result-group .search-result { padding-block:.65rem; }
+}

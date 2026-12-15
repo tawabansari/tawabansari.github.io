@@ -6,7 +6,11 @@ After building, run `pnpm run preview:pdf` and open `http://127.0.0.1:4003` to r
 
 ## Search relevance and recovery
 
-Search now shows verse matches first (literal matches ahead of clearly labeled root/concept connections), then roots matched through a recognized root name or word form. Remaining studies, ta’wil, and incidental root mentions share a relevance-ranked group. Dedicated concept aliases and exact titles lead that group. Result counts link directly to each group.
+Search shows verse matches first, with literal matches ahead of clearly labeled root and concept matches. It groups the remaining results by their first appearance in the existing ranking and preserves relevance within each section. Section counts jump to each group. Readers can choose a section before or after entering a query. Independent studies include articles and studies also listed in Books and Articles. Each work appears only once in the combined results.
+
+Arabic words open the reader’s own word notes. The displayed verse fragment carries the word boundaries and notes, so the ranking catalog stays small. Root studies open in the reading panel. Closing it returns to the same query, section and scroll position.
+
+The Verse connections filter restricts matching verses to those with recorded incoming or outgoing citations. Expand a verse to inspect both directions, preview a linked verse or open the full research page for the selected verse. The search build reads the published verse research snapshot and keeps only verse numbers for each direction. Search counts refer to matching verses. Each citation pair counts once per direction regardless of the number of supporting passages or languages.
 
 Global search uses the existing study catalog aliases and paired concept names. Verse expansion uses existing word-level root/concept annotations, not inferred theological relationships. `_data/search-root-aliases.json` adds reviewed spellings to the existing morphology registry; ordinary English/Persian root glosses do not automatically earn root priority. Authored verse text and translations are unchanged.
 
@@ -14,7 +18,7 @@ The “All studies” filter includes both articles and terminology. Old `type=A
 
 The build emits versioned, language-specific search catalogs tied to the generated Pagefind entry. A dedicated worker detects failed index downloads even when Pagefind catches them internally. Searches check for a new deployment and retry a failed load once with a fresh worker. Persistent failures show a retry control rather than an apparently successful partial result. Catalog metadata permits ranking without downloading every matching long study.
 
-`scripts/check-search-ranking.mjs` checks the real generated index in separate English/Persian processes, including Naskh/2:106, spelling aliases, root priority, filters, verse references, and excerpts. `scripts/check-search-recovery.mjs` covers deployment changes and failed downloads. Both run in `pnpm run check`.
+`scripts/check-search-ranking.mjs` checks the generated index in separate English and Persian processes, including ranking, spelling aliases, filters, word boxes, both basmala translations and every recorded verse connection. `scripts/check-search-recovery.mjs` covers deployment changes and failed downloads. Both run in `pnpm run check`. Run `node scripts/check-search-browser.mjs` against a built preview to test desktop and phone layouts. Set `FORQAN_TEST_PORT` if the port differs from 4000 and `CHROME_PATH` to use an installed Chrome.
 
 Local branch: `codex/article-collections`. No commits, push, or deployment are required to preview.
 

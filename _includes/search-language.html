@@ -1,0 +1,27 @@
+{% comment %}Search has one URL for both languages. Select the shared layout before the header and display controls initialize.{% endcomment %}
+<template id="search-fa-layout">
+  {% include library-header.html lang="fa" %}
+  {% include library-footer.html lang="fa" %}
+</template>
+<script>
+  (function () {
+    const params = new URLSearchParams(location.search);
+    const fa = params.has('lang') ? params.get('lang') === 'fa' : /[\u0600-\u06ff]/.test(params.get('q') || '');
+    if (!fa) return;
+    document.documentElement.lang = 'fa';
+    document.body.classList.replace('lang-en', 'lang-fa');
+    const layout = document.getElementById('search-fa-layout').content;
+    for (const selector of ['.library-header', '.site-footer']) {
+      document.querySelector(selector).replaceWith(layout.querySelector(selector));
+    }
+    document.querySelector('.skip-link').textContent = 'رفتن به محتوا';
+    document.querySelector('.back-to-top').setAttribute('aria-label', 'بازگشت به بالا');
+    const path = document.querySelector('.forqan-pathway');
+    path.lang = 'fa';
+    path.dir = 'rtl';
+    path.setAttribute('aria-label', 'مسیر صفحه');
+    path.querySelector('a').textContent = 'فرقان';
+    path.querySelector('a').href = '/fa/';
+    path.querySelector('.forqan-pathway-current').textContent = 'جستجو در فرقان';
+  })();
+</script>

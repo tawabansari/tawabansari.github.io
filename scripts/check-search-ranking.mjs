@@ -4,7 +4,7 @@ import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
 import {normalize,selectPassage,highlightedParts} from '../assets/js/search-utils.mjs';
-import {rankResults,parseReference,referenceResults,arabicResults} from '../assets/js/search-ranking.mjs';
+import {rankResults,parseReference,referenceResults,arabicResults,resultGroups} from '../assets/js/search-ranking.mjs';
 
 const site = path.resolve(process.argv[2] || '_site'), lang = process.argv[3];
 if (!lang) {
@@ -18,6 +18,27 @@ if (!lang) {
   const read = async file => JSON.parse(await fs.readFile(path.join(site,file),'utf8'));
   const version = await read('assets/data/search-version.json');
   const catalog = await read(version.catalogs[lang]);
+  const graph = await read('research/verse-links/index.json');
+  const verses = catalog.records.filter(r=>r.kind==='Quran');
+  const refs = new Set(verses.map(r=>r.chapter+':'+r.verseNumber));
+  const connected = new Set();
+  for (const verse of verses) {
+    const ref = verse.chapter+':'+verse.verseNumber;
+    assert.equal(verse.url,graph.nodes[ref].urls[lang]);
+    for (const dir of ['incoming','outgoing']) {
+      const links = verse[dir] || [];
+      assert.equal(links.length,new Set(links).size,'No duplicate links at '+ref);
+      assert(links.every(id=>refs.has(id) && id!==ref));
+      assert.deepEqual(links.map(id=>dir==='incoming'?id+'>'+ref:ref+'>'+id),graph[dir][ref] || []);
+      if (links.length) connected.add(verse.id);
+    }
+  }
+  const imran = parseReference('۳:۱۰۳',catalog.surahs);
+  const [selected] = referenceResults(imran,catalog,'Connections');
+  assert(selected.incoming.includes('2:27'));
+  assert(referenceResults(imran,catalog,'Roots').some(r=>r.root==='a-l-h'));
+  const unlinked = verses.find(r=>!connected.has(r.id));
+  if (unlinked) assert.deepEqual(referenceResults(parseReference(unlinked.chapter+':'+unlinked.verseNumber,catalog.surahs),catalog,'Connections'),[]);
   assert(catalog.records.some(r=>r.kind==='Quran' && r.chapter===28 && r.verseNumber===45),'Translation-only regression fixture exists');
   const arabic = arabicResults(catalog,'ولی');
   assert(arabic.some(r=>r.chapter===2 && r.verseNumber===107),'Arabic wali verse found');
@@ -46,6 +67,28 @@ if (!lang) {
   };
   const engine = await import(pathToFileURL(path.join(site,'pagefind/pagefind.js')));
   await engine.options({basePath:'http://localhost/pagefind/',baseUrl:'/',noWorker:true});
+  const docs = new Map((await engine.search(null)).results.map(r=>[r.id,r]));
+  const opening = referenceResults(parseReference('1:1',catalog.surahs),catalog)[0];
+  assert.equal((await docs.get(opening.id).data()).meta.translation,lang==='fa'
+    ? 'به نام آن معبود یگانه؛ فرارحمن، با رحمت فراگیر؛ فرارحیم، با رحمت ویژه.'
+    : 'In the name of The God, the Entirely Merciful, the Especially Merciful.');
+  for (const ref of ['1:1','2:29','3:103']) {
+    const record=referenceResults(parseReference(ref,catalog.surahs),catalog)[0];
+    const {meta}=await docs.get(record.id).data();
+    const boxes=JSON.parse(meta.boxes);
+    assert(boxes.length);
+    let cursor=0;
+    for (const [start,end,box] of boxes) {
+      assert(start>=cursor && end>start && end<=meta.arabic.length);
+      assert(!normalize(meta.arabic.slice(cursor,start)),'Only non-word signs outside word boxes');
+      if (box['learn-more']?.endsWith('/roots/a-l-h/')) {
+        assert(box['root-meaning'] && box.context);
+        assert.equal(box['learn-more'],'/quran-terminology/'+lang+'/roots/a-l-h/');
+      }
+      cursor=end;
+    }
+    assert(!normalize(meta.arabic.slice(cursor)));
+  }
   const search = async (query,section='') => {
     const found = await engine.search(normalize(query));
     const hits = found.results.map(({id,score,words})=>({id,score,words}));
@@ -97,6 +140,17 @@ if (!lang) {
   const principleAlias=(await search(lang==='fa'?'راست گفتن':'speaking truth','Principles')).ranked;
   assert(principleAlias.some(r=>r.url===`/${lang}/principles/truthfulness/`));
   const ordered=(await search(lang==='fa'?'عدالت':'justice')).ranked;
+  const groups=resultGroups(ordered,'');
+  assert.equal([...groups.keys()][0],'Quran');
+  assert.equal([...groups.values()].flat().length,ordered.length);
+  for (const [kind,rows] of groups) assert.deepEqual(rows,ordered.filter(r=>r.kind===kind));
+  const connections=(await search('fasting','Connections')).ranked;
+  assert(connections.length);
+  if(lang==='en') assert((await search('fasting')).ranked[0].roots.includes('sad-w-m'));
+  assert.deepEqual(connections.map(r=>r.id),(await search('fasting','Quran')).ranked.filter(r=>connected.has(r.id)).map(r=>r.id));
+  const independent=(await search('salah','Independent')).ranked;
+  assert(independent.some(r=>r.url.endsWith('/salat-in-the-quran/')));
+  assert(independent.every(r=>r.kind==='Articles'||r.independent));
   const firstPrinciple=ordered.findIndex(r=>r.kind==='Principles');
   assert(firstPrinciple>=0);
   assert(ordered.slice(0,firstPrinciple).every(r=>r.kind==='Quran'));

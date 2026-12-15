@@ -2,9 +2,23 @@ import {normalize} from './search-utils.mjs';
 
 export function matchesSection(record, section) {
   // A study may belong to several collections. Its primary label is unchanged.
+  if (section === 'Independent') return record.kind === 'Articles' || !!record.independent;
+  if (section === 'Connections') return record.kind === 'Quran' && !!(record.incoming?.length || record.outgoing?.length);
   return !section || (section === 'Studies' || section === 'Articles'
     ? ['Articles', 'Terminology'].includes(record.kind)
     : record.kind === section);
+}
+
+export function resultGroups(records, section) {
+  // Keep the existing ranking, including direct verse results before inferred
+  // root matches. The first hit in each section determines its position.
+  const groups = new Map();
+  for (const record of records) {
+    const key = ['Independent','Connections'].includes(section) ? section : record.kind;
+    if (!groups.has(key)) groups.set(key,[]);
+    groups.get(key).push(record);
+  }
+  return groups;
 }
 
 export function queryContext(query, catalog) {
@@ -50,7 +64,9 @@ export function rankResults(hits, catalog, query, section = '') {
     const title = normalize(record.title);
     const titleMatch = title === context.key ? 3
       : (` ${title} `).includes(` ${context.key} `) ? 2 : 0;
-    record.priority = record.bucket === 'Quran' ? (record.reason ? 0 : 1)
+    // Within direct verse matches, prefer a corroborating annotation. English
+    // stemming alone can otherwise put "hold fast" first for "fasting".
+    record.priority = record.bucket === 'Quran' ? (record.reason ? 0 : record.roots?.some(root=>context.roots.has(root)) ? 2 : 1)
       : record.kind === 'Principles' ? (title === context.key ? 4 : context.studyUrls.has(record.url) ? 3 : titleMatch)
       : context.studyUrls.has(record.url) ? 4 : titleMatch;
     record.score = record.hit?.score || 0;
@@ -81,11 +97,21 @@ export function parseReference(value, surahs) {
   return {chapter,start,end,valid: Boolean(max && start >= 1 && end >= start && end <= max)};
 }
 
-export function referenceResults(reference, catalog) {
+export function referenceResults(reference, catalog, section = '') {
   if (!reference.valid) return [];
-  return catalog.records.filter(r => r.kind === 'Quran' && r.chapter === reference.chapter
+  const verses = catalog.records.filter(r => r.kind === 'Quran' && r.chapter === reference.chapter
     && r.verseNumber >= reference.start && r.verseNumber <= reference.end)
     .sort((a,b) => a.verseNumber - b.verseNumber).map(r => ({...r,bucket:'Quran',reason:''}));
+  if (!section || section === 'Quran' || section === 'Arabic') return verses;
+  if (section === 'Reflection') {
+    const byVerse = new Map(catalog.records.filter(r=>r.kind==='Reflection').map(r=>[r.url.replace('?in=reflection',''),r]));
+    return verses.map(r=>byVerse.get(r.url)).filter(Boolean);
+  }
+  if (section === 'Roots') {
+    const roots = new Set(verses.flatMap(r=>r.roots));
+    return catalog.records.filter(r=>r.kind==='Roots' && roots.has(r.root)).sort((a,b)=>a.url.localeCompare(b.url));
+  }
+  return verses.filter(r=>matchesSection(r,section));
 }
 
 // Arabic scope never expands through translations, concepts, or root metadata.

@@ -10,6 +10,13 @@ assert.equal(isReadingReference(reference,'https://forqan.co/en/articles/quranic
 assert.equal(isReadingReference(reference,'https://forqan.co/en/articles/'),false);
 assert.equal(isReadingReference({...reference,closest:()=>null},base),false);
 assert.equal(isReadingReference({...reference,closest:()=>({})},base),false);
+const searchPage='https://forqan.co/search/?q=3%3A103&lang=fa&type=Connections';
+const searchRoot={href:'/quran-terminology/fa/roots/a-l-h/',closest:s=>s.includes('.root-popover')?{}:null};
+for(const desktop of [false,true]){
+ assert.equal(isReadingReference(searchRoot,searchPage,desktop),true);
+ assert.equal(isReadingReference({...searchRoot,href:'/research/verse-links/?lang=fa#3:103'},searchPage,desktop),false);
+ assert.equal(isReadingReference(reference,searchPage,desktop),false,'Normal verse headings still navigate directly');
+}
 // Introduction and standalone verse references are added only on desktop.
 const verseReference={...reference,href:'/quran-reflection/fa/002-al-baqarah/285/'};
 for(const source of ['/fa/introduction/','/quran-reflection/fa/002-al-baqarah/062/','/fa/articles/quranic-marriage/','/quran-terminology/fa/roots/a-m-n/']){

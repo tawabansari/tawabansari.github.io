@@ -19,7 +19,9 @@ export function studyURL(value, base, desktop = desktopReading()) {
 }
 export function isReadingReference(link, base, desktop = desktopReading()) {
   const principleTarget = /^\/(en|fa)\/principles\/[^/]+\/?$/.test(new URL(link.href,base).pathname);
-  if((!studyURL(base,base,desktop) && !principleTarget) || !studyURL(link.href,base,desktop))return false;
+  const fromSearch = new URL(base).pathname === '/search/' &&
+    link.closest('#search-results [data-kind="Roots"],#search-results .verse-connections,.root-popover');
+  if((!studyURL(base,base,desktop) && !principleTarget && !fromSearch) || !studyURL(link.href,base,desktop))return false;
   if(!link.closest('#main-content,.root-popover'))return false;
   return !link.closest('nav,header,footer,.breadcrumbs,.forqan-pathway-shell,.study-context,.mirror-link,.language-mirror-link,.language-switcher,[data-language],[hreflang],[data-panel-open]');
 }
@@ -153,8 +155,10 @@ function init(){
     if(url.pathname===location.pathname && url.search===location.search && !isSamePageVerseReference(link,location.href))return;
     event.preventDefault();event.stopImmediatePropagation();
     if(dialog.open){visit({url:url.href,title:link.textContent.trim()});originItem=stack[cursor];returnButton.disabled=true;return;}
-    focusOrigin=link;scrollPosition=window.scrollY;oldOverflow=document.body.style.overflow;
-    stack=[{url:url.href,title:link.textContent.trim()}];cursor=0;originItem=host?stack[0]:null;historyId=Date.now();history.pushState({...history.state,studyPanel:historyId},'',location.href);
+    const sourceWord = link.closest('.root-popover') && document.querySelector('#search-results .word-link[aria-expanded="true"]');
+    focusOrigin=sourceWord || link;scrollPosition=window.scrollY;oldOverflow=document.body.style.overflow;
+    if(sourceWord)link.closest('.root-popover').querySelector('.root-popover-close').click();
+    stack=[{url:url.href,title:sourceWord ? sourceWord.dataset.word || sourceWord.textContent : link.textContent.trim()}];cursor=0;originItem=host?stack[0]:null;historyId=Date.now();history.pushState({...history.state,studyPanel:historyId},'',location.href);
     place();if(!inline)close.focus();load(stack[0]);
   },true);
 }
