@@ -18,6 +18,14 @@
     [
       6,
       52
+    ],
+    [
+      2,
+      134
+    ],
+    [
+      3,
+      110
     ]
   ],
   "primary": [
@@ -28,12 +36,12 @@
   "fa": {
     "title": "اصل عدم تبعیض و برتری‌جویی نسبی",
     "aliases": "",
-    "description": "قرآن معیار برتری نزد خداوند را تقوا معرفی می‌کند، نه ثروت، قومیت و نسب."
+    "description": "قرآن معیار برتری نزد خداوند را تقوا معرفی می‌کند، نه ثروت، قومیت و نسب. فضیلت نیکوکاران یک امت نیز به نسل‌های بعد به ارث نمی‌رسد."
   },
   "en": {
     "title": "The Principle of Rejecting discrimination and inherited superiority",
     "aliases": "",
-    "description": "The Quran identifies taqwa as the criterion of honor before The God, rather than wealth, ethnicity or ancestry."
+    "description": "The Quran identifies taqwa as the criterion of honor before The God, rather than wealth, ethnicity or ancestry. Later generations do not inherit the virtues of those who did good before them."
   },
   "reading_order": 29
 }
