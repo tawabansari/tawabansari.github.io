@@ -1,6 +1,6 @@
 import {normalize,suggest,excerpt,selectPassage,highlightedParts} from './search-utils.mjs';
-import {rankResults,parseReference,referenceResults,arabicResults,matchesSection,resultGroups} from './search-ranking.mjs?v=3';
-import {renderArabic,renderConnections,verseId} from './search-verse.mjs';
+import {rankResults,parseReference,referenceResults,matchesSection,resultGroups} from './search-ranking.mjs?v=4';
+import {renderArabic,renderConnections,verseId} from './search-verse.mjs?v=4';
 import {SearchClient} from './search-client.mjs';
 
 const form = document.getElementById('archive-search-form');
@@ -28,8 +28,8 @@ if (form) {
   page.querySelector('.search-language-label').textContent = text('Language','زبان');
   page.querySelector('.search-section-label').textContent = text('Section','بخش');
   const options = {
-    '':['All','همه'], Quran:['Verses and translations','آیات و ترجمه‌ها'],
-    Arabic:['Arabic verse text only','تنها متن عربی آیات'],
+    '':['All','همه'], Quran:['Verses & translations','آیات و ترجمه‌ها'],
+    Arabic:['Arabic verse text','متن عربی آیات'], Translation:['Verse translations','ترجمهٔ آیات'],
     Principles:['Quranic principles','اصول قرآنی'], Roots:['Root studies','مطالعات ریشه‌ای'],
     Studies:['All studies','همهٔ مطالعات'], Terminology:['Qur’an Terminology','مفاهیم قرآنی'],
     Reflection:['Ta’wil and reflection','تأویل و تأمل'],
@@ -37,6 +37,7 @@ if (form) {
     Connections:['Verse connections','پیوندهای آیات'], Guide:['Guides','راهنماها']
   };
   for (const option of type.options) option.textContent = text(...options[option.value]);
+  page.querySelectorAll('.search-source [lang]').forEach(span=>{span.hidden=span.lang!==lang;});
   const guidance = page.querySelector(fa ? '.search-guidance[lang="fa"]' : '.search-guidance:not([lang])');
   page.querySelectorAll('.search-guidance').forEach(p => {p.hidden = p !== guidance;});
   const originalHint = guidance.textContent;
@@ -59,6 +60,33 @@ if (form) {
       if (part.match) {const mark = document.createElement('mark');mark.textContent = part.text;element.append(mark);}
       else element.append(document.createTextNode(part.text));
     }
+  }
+  function verseText(record,data) {
+    const markWord=(element,value,index)=>{
+      const primary=record.primary?.includes(index);
+      if (!primary && !record.related?.includes(index)) {element.append(value);return;}
+      const mark=document.createElement('mark');
+      if (!primary && record.primary.length) mark.className='related-word';
+      mark.textContent=value;
+      element.append(mark);
+    };
+    const arabic=renderArabic(data,markWord);
+    const translation=document.createElement('p');
+    translation.className='verse-translation';
+    translation.lang=lang;
+    // Aligned phrases are reviewed against the exact translation in the build.
+    // A reader's contextual gloss alone is not a word-to-translation alignment.
+    let cursor=0;
+    const value=data.translation || '';
+    const literal=record.translationMatch || '';
+    for (const [index,start,end] of record.aligned || []) {
+      if (!record.primary?.includes(index) && !record.related?.includes(index)) continue;
+      appendHighlighted(translation,value.slice(cursor,start),literal,true);
+      markWord(translation,value.slice(start,end),index);
+      cursor=end;
+    }
+    appendHighlighted(translation,value.slice(cursor),literal,true);
+    return [arabic,translation];
   }
   function card(record,fragment,raw,verses,expanded = false) {
     const data = fragment.meta;
@@ -83,18 +111,16 @@ if (form) {
     const heading = document.createElement('h3'), link = document.createElement('a');
     link.href = url.pathname+url.search+url.hash;link.textContent = record.title;heading.append(link);article.append(heading);
     if (record.kind === 'Quran') {
-      const arabic = renderArabic(data,(element,value)=>appendHighlighted(element,value,displayQuery,type.value === 'Arabic'));
-      const translation = document.createElement('p');translation.className = 'verse-translation';translation.lang = lang;appendHighlighted(translation,data.translation,type.value === 'Arabic' ? '' : displayQuery);
-      article.append(arabic,translation);
+      article.append(...verseText(record,data));
     } else if (chosen.text) {
       const p = document.createElement('p');
       appendHighlighted(p,excerpt(chosen.text,displayQuery,280),displayQuery);
       article.append(p);
     }
-    if (record.reason) {
+    if (record.reason && !(record.kind==='Quran' && record.reason==='root')) {
       const note = document.createElement('small');note.className = 'result-section';
       note.textContent = record.reason === 'root'
-        ? text(record.kind === 'Quran' ? 'Matched an annotated root in the verse' : 'Matched the root or one of its word forms',record.kind === 'Quran' ? 'تطبیق با ریشهٔ نشانه‌گذاری‌شده در آیه' : 'تطبیق با ریشه یا یکی از صورت‌های واژه')
+        ? text('Matched the root or one of its word forms','تطبیق با ریشه یا یکی از صورت‌های واژه')
         : text(record.kind === 'Quran' ? 'Linked to this concept in the verse annotations' : 'Matched a concept name or alternative term',record.kind === 'Quran' ? 'پیوند با این مفهوم در نشانه‌گذاری آیه' : 'تطبیق با نام مفهوم یا نام دیگر آن');
       article.append(note);
     }
@@ -108,6 +134,87 @@ if (form) {
     const retry = document.createElement('button');retry.type = 'button';retry.className = 'library-more';retry.textContent = text('Retry search','تلاش دوباره');
     retry.addEventListener('click',run);results.append(retry);
   }
+  const tierLabels = [
+    text('The word itself','خود واژه'), text('Related verbs','فعل‌های نزدیک'),
+    text('Closely related forms','مشتق‌های نزدیک'), text('Other words from this root','سایر هم‌ریشه‌ها'),
+    text('Translation only','فقط در ترجمه'), text('Concept links','پیوندهای مفهومی')
+  ];
+  function verseFilters(section,items,select) {
+    if (items[0].tier===undefined) return;
+    const groups=[
+      ['word',tierLabels[0],items.filter(r=>r.tier===0)],
+      ['related',text('Same root','سایر هم‌ریشه‌ها'),items.filter(r=>r.tier>=1 && r.tier<=3)],
+      ['translation',tierLabels[4],items.filter(r=>r.tier===4)],
+      ['concept',tierLabels[5],items.filter(r=>r.tier===5)]
+    ].filter(([, , rows])=>rows.length);
+    if (groups.length<2) return;
+    const bar=document.createElement('div');
+    bar.className='verse-filters';
+    bar.setAttribute('role','group');
+    bar.setAttribute('aria-label',text('Filter verse matches','پالایش نتایج آیات'));
+    groups.unshift(['all',text('All','همه'),items]);
+    for (const [name,label,rows] of groups) {
+      const button=document.createElement('button');
+      button.type='button';
+      button.dataset.filter=name;
+      button.textContent=name==='all' ? label : label+' '+rows.length.toLocaleString(lang);
+      button.setAttribute('aria-pressed',String(name==='all'));
+      button.addEventListener('click',()=>{
+        if (button.getAttribute('aria-pressed')==='true') return;
+        for (const child of bar.children) child.setAttribute('aria-pressed',String(child===button));
+        select(rows);
+      });
+      bar.append(button);
+    }
+    section.append(bar);
+  }
+  function resultList(section,items,initial,cached,raw,verses,expanded,token) {
+    const list=document.createElement('div');
+    const more=document.createElement('button');
+    more.type='button';
+    more.className='library-more';
+    more.textContent=text('More results in this section','نتیجه‌های بیشتر در این بخش');
+    let visible=items, cursor=0, revision=0;
+    async function show(count) {
+      const current=++revision;
+      more.disabled=true;
+      list.setAttribute('aria-busy','true');
+      try {
+        const next=visible.slice(cursor,cursor+count);
+        const missing=next.filter(r=>!cached.has(r.id));
+        if (missing.length) {
+          const records=await client.records(missing.map(r=>r.id));
+          if (token!==generation || current!==revision) return;
+          for (const record of records) cached.set(record.id,record);
+        }
+        for (const record of next) {
+          const tier=record.tier;
+          if (tier!==undefined && tier!==visible[cursor-1]?.tier &&
+              (cursor>0 || (tier>=1 && tier<=3) || tier===5 || (tier===4 && type.value!=='Translation'))) {
+            const label=document.createElement('p');
+            label.className='verse-match-group';
+            label.textContent=tierLabels[tier];
+            list.append(label);
+          }
+          list.append(card(record,cached.get(record.id),raw,verses,expanded));
+          cursor++;
+        }
+        more.hidden=cursor>=visible.length;
+      } catch {
+        if (token===generation && current===revision) {client.reset();failure(token);}
+      } finally {
+        if (current===revision) {more.disabled=false;list.removeAttribute('aria-busy');}
+      }
+    }
+    more.addEventListener('click',()=>show(10));
+    verseFilters(section,items,rows=>{
+      visible=rows;cursor=0;
+      list.replaceChildren();
+      show(initial);
+    });
+    section.append(list,more);
+    show(initial);
+  }
   async function render(records,raw,token) {
     const groups = resultGroups(records,type.value);
     const verses = new Map(client.catalog.records.filter(r=>r.kind==='Quran').map(r=>[verseId(r),r]));
@@ -119,31 +226,17 @@ if (form) {
     const cached = new Map(fragments.map(r=>[r.id,r]));
     for (const [bucket,items] of groups) {
       const section = document.createElement('section');section.className = 'search-result-group';section.id = 'results-'+bucket;
-      const heading = document.createElement('h2');heading.textContent = labels[bucket]+' ('+items.length.toLocaleString(lang)+')';
-      const list = document.createElement('div');section.append(heading,list);
+      const category = ['Arabic','Translation'].includes(type.value) ? type.value : bucket;
+      const heading = document.createElement('h2');heading.textContent = labels[category]+' ('+items.length.toLocaleString(lang)+')';
+      section.append(heading);
       if (groups.size > 1) {
         const nav = document.createElement('a');nav.href = '#'+section.id;
         nav.textContent = (navLabels[bucket] || labels[bucket])+' · '+items.length.toLocaleString(lang);
         nav.title = labels[bucket];jump.append(nav);
       }
-      let cursor = Math.min(initial,items.length);
       const expanded = type.value === 'Connections' && records.length === 1;
-      for (const record of items.slice(0,cursor)) list.append(card(record,cached.get(record.id),raw,verses,expanded));
-      const more = document.createElement('button');more.type = 'button';more.className = 'library-more';more.textContent = text('More results in this section','نتیجه‌های بیشتر در این بخش');more.hidden = cursor >= items.length;
-      more.addEventListener('click',async()=>{
-        more.disabled = true;
-        try {
-          const next = items.slice(cursor,cursor+10);
-          const loaded = await client.records(next.map(r=>r.id));
-          if (token !== generation) return;
-          next.forEach((r,i)=>list.append(card(r,loaded[i],raw,verses)));
-          cursor += next.length;more.hidden = cursor >= items.length;
-        } catch {
-          if (token === generation) {client.reset();failure(token);}
-        }
-        finally {more.disabled = false;}
-      });
-      section.append(more);results.append(section);
+      resultList(section,items,initial,cached,raw,verses,expanded,token);
+      results.append(section);
     }
     // A connected verse is a subset of the same matches, never a duplicate hit.
     const connected = records.filter(r=>matchesSection(r,'Connections')).length;
@@ -202,8 +295,8 @@ if (form) {
       const exact = /^\s*".+"\s*$/.test(raw);
       const hits = await client.search(type.value === 'Arabic' ? null : exact ? '"'+normalize(raw)+'"' : normalize(raw));
       if (token !== generation) return;
-      const reference = ['', 'Arabic', 'Quran', 'Roots', 'Reflection', 'Connections'].includes(type.value) && parseReference(raw,client.catalog.surahs);
-      const records = reference ? referenceResults(reference,client.catalog,type.value) : type.value === 'Arabic' ? arabicResults(client.catalog,raw) : rankResults(hits,client.catalog,raw,type.value);
+      const reference = ['', 'Arabic', 'Translation', 'Quran', 'Roots', 'Reflection', 'Connections'].includes(type.value) && parseReference(raw,client.catalog.surahs);
+      const records = reference ? referenceResults(reference,client.catalog,type.value) : rankResults(hits,client.catalog,raw,type.value);
       if (type.value) filterButton('',text('All sections','همهٔ بخش‌ها'));
       if (reference) {
         status.textContent = !reference.valid ? text('That verse reference is not valid.','این شمارهٔ آیه معتبر نیست.')

@@ -27,12 +27,26 @@
   "fa": {
     "title": "اصل آزادی عقیده و ایمان",
     "aliases": "آزادی ایمان",
-    "description": "انسان در پذیرش یا رد ایمان صاحب انتخاب است و اختلاف عقیده به‌تنهایی مجوز تجاوز به حقوق او نیست."
+    "description": "انسان در پذیرش یا رد ایمان صاحب انتخاب است و اختلاف عقیده به‌تنهایی مجوز تجاوز به حقوق او نیست. آزادی انسان در انتخاب عقیده و کردار، مسئولیت او را در برابر خداوند از میان نمی‌برد. همان‌گونه که مسئولیت او در برابر خداوند به دیگران صلاحیت تحمیل عقیده بر او را نمی‌بخشد.",
+    "related_research": [
+      {
+        "title": "خداوند چگونه امر و نهی می‌کند؟",
+        "url": "/fa/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#divine-command-and-choice"
+      }
+    ],
+    "legacy_description_id": "search-passage-e4576be952d51354"
   },
   "en": {
     "title": "The Principle of Freedom of belief",
     "aliases": "Freedom of conscience",
-    "description": "People have a choice in accepting or rejecting faith. Difference of belief alone does not justify violating their rights."
+    "description": "People have a choice in accepting or rejecting faith. Difference of belief alone does not justify violating their rights. Freedom to choose our beliefs and actions leaves us accountable to God. That accountability gives others no authority to impose their beliefs on us.",
+    "related_research": [
+      {
+        "title": "How does God command and forbid?",
+        "url": "/en/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#divine-command-and-choice"
+      }
+    ],
+    "legacy_description_id": "search-passage-115b27f45c765b08"
   },
   "reading_order": 27
 }

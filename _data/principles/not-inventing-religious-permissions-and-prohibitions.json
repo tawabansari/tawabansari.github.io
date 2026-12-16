@@ -53,12 +53,26 @@
   "fa": {
     "title": "اصل ممنوعیت ساختن حلال و حرام بدون اذن الهی",
     "aliases": "",
-    "description": "سلیقه، پسند فرهنگی یا برداشت شخصی، به‌خودی‌خود مجوز اعلام حرمت یا حلیت دینی نیست."
+    "description": "سلیقه، پسند فرهنگی یا برداشت شخصی، به‌خودی‌خود مجوز اعلام حرمت یا حلیت دینی نیست. میان مقرراتی که انسان‌ها برای تنظیم زندگی مشترک خود وضع می‌کنند و حلال و حرامی که به خداوند نسبت می‌دهند تفاوت وجود دارد. حتی اتفاق نظر تمام مردم نیز به‌خودی‌خود دلیلی بر تحریم الهی یک رفتار نیست.",
+    "related_research": [
+      {
+        "title": "تأمل آل‌عمران ۳:۱۰۴",
+        "url": "/quran-reflection/fa/003-al-imran/#ayah-104"
+      }
+    ],
+    "legacy_description_id": "search-passage-19101ea3315a264f"
   },
   "en": {
     "title": "The Principle of Not inventing religious permissions and prohibitions",
     "aliases": "",
-    "description": "Personal preference, cultural approval and individual interpretation do not by themselves authorize declaring something religiously lawful or unlawful."
+    "description": "Personal preference, cultural approval and individual interpretation do not by themselves authorize declaring something religiously lawful or unlawful. Rules people adopt to organize their common life differ from permissions and prohibitions attributed to God. Even unanimous agreement cannot by itself establish that God has forbidden an act.",
+    "related_research": [
+      {
+        "title": "Reflection on Al-Imran 3:104",
+        "url": "/quran-reflection/en/003-al-imran/#ayah-104"
+      }
+    ],
+    "legacy_description_id": "search-passage-45b8ee604985b4f8"
   },
   "reading_order": 12
 }

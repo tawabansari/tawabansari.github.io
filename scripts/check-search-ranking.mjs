@@ -20,6 +20,21 @@ if (!lang) {
   const catalog = await read(version.catalogs[lang]);
   const graph = await read('research/verse-links/index.json');
   const verses = catalog.records.filter(r=>r.kind==='Quran');
+  const forms=catalog.lexicon.forms;
+  const notice=await fs.readFile(path.join(site,'assets/data/morphology-notice.txt'),'utf8');
+  assert(notice.includes('Copyright (C) 2011 Kais Dukes') && notice.includes('GNU General Public License'));
+  let unclassified=0;
+  for (const verse of verses) {
+    const tokens=verse.arabicSearch.split(' ');
+    assert.equal(verse.buttonAt?.length ?? verse.wordForms.length,tokens.length,'Position map for '+verse.url);
+    for (const id of verse.wordForms) {
+      if (!id) continue;
+      const [root,,role]=forms[id];
+      assert(verse.roots.includes(root),'Root belongs to the reader in '+verse.url);
+      if (!role) unclassified++;
+    }
+  }
+  if (unclassified) console.warn(lang,unclassified,'word positions use the reader root without a verified pattern.');
   const refs = new Set(verses.map(r=>r.chapter+':'+r.verseNumber));
   const connected = new Set();
   for (const verse of verses) {
@@ -95,6 +110,61 @@ if (!lang) {
     assert(hits.every(hit=>catalog.records.some(r=>r.id===hit.id)),'Every result maps to lightweight catalog metadata');
     return {found,ranked:rankResults(hits,catalog,query,section)};
   };
+  const refOf=r=>r.chapter+':'+r.verseNumber;
+  const islam=rankResults([],catalog,'اسلام','Arabic');
+  const islamRefs=['3:19','3:85','5:3','6:125','9:74','39:22','49:17','61:7'];
+  assert.deepEqual(islam.filter(r=>r.tier===0).map(refOf),islamRefs);
+  assert.equal(islam.length,127);
+  assert.deepEqual(new Set(islam.map(refOf)),new Set(verses.filter(r=>r.roots.includes('s-l-m')).map(refOf)));
+  assert.deepEqual([...new Set(islam.map(r=>r.tier))],[0,1,2,3]);
+  assert(islam.every((r,i)=>!i || r.tier>=islam[i-1].tier));
+  for (const record of islam) {
+    const indices=[...record.primary,...record.related];
+    const expected=record.wordForms.flatMap((id,i)=>catalog.lexicon.forms[id]?.[0]==='s-l-m'?[i]:[]);
+    assert.deepEqual(indices.sort((a,b)=>a-b),expected,'Highlight each matching word in '+refOf(record));
+    if (!record.tier) assert(record.aligned?.some(([i])=>record.primary.includes(i)),refOf(record)+' translation alignment');
+    if (record.tier===1 || record.tier===2) {
+      assert(record.related.some(i=>{
+        const [,form,role]=catalog.lexicon.forms[record.wordForms[i]];
+        return form==='IV' && (record.tier===1 ? role==='verb' : role==='participle');
+      }));
+    }
+  }
+  const hujurat=islam.find(r=>refOf(r)==='49:17');
+  assert.deepEqual(hujurat.primary,[8]);
+  assert.deepEqual(hujurat.related,[3]);
+  assert.equal(hujurat.aligned.length,2);
+  for (const query of ['إِسْلَام','إِسلٰم','Islam']) {
+    assert.deepEqual(rankResults([],catalog,query,'Arabic').map(refOf),islam.map(refOf));
+  }
+  assert.equal(refOf(rankResults([],catalog,'إِسلٰمِهِم','Arabic')[0]),'9:74','Exact surface form first');
+  for (const [query,root] of [['ایمان','a-m-n'],['إيمان','a-m-n'],['أيمان','y-m-n'],['Iman','a-m-n'],
+       ['مشرک','sh-r-k'],['Mushrik','sh-r-k'],['کافر','k-f-r'],['Kafir','k-f-r'],['یوم','y-w-m']]) {
+    const family=rankResults([],catalog,query,'Arabic');
+    assert(family[0]?.primary.length,query+' has a primary form');
+    assert.deepEqual(new Set(family.map(refOf)),new Set(verses.filter(r=>r.roots.includes(root)).map(refOf)),query+' root coverage');
+  }
+  for (const gloss of ['fasting','روزه','infidel','polytheist']) {
+    assert.equal(rankResults([],catalog,gloss,'Arabic').length,0,'No translation assumptions for '+gloss);
+  }
+  const phrase=rankResults([],catalog,'"إلى حين"','Arabic').find(r=>refOf(r)==='2:36');
+  assert.deepEqual(phrase?.primary,[16,17],'Two tokens share the earlier button in 2:36');
+  const query=lang==='fa'?'اسلام':'Islam';
+  const combined=(await search(query,'Quran')).ranked;
+  assert.deepEqual(combined.map(refOf),islam.map(refOf),'Translation matches do not duplicate Arabic hits');
+  assert.deepEqual((await search(query,'Connections')).ranked.map(refOf),islam.filter(r=>connected.has(r.id)).map(refOf));
+  const translated=(await search(query,'Translation')).ranked;
+  assert.deepEqual(translated.map(refOf),lang==='fa'?['5:3','9:74','61:7']:['61:7']);
+  assert(translated.every(r=>r.tier===4 && !r.primary.length && !r.related.length));
+  if (lang==='fa') {
+    const mixed=(await search('ولی','Quran')).ranked;
+    assert.equal(mixed.find(r=>refOf(r)==='28:45')?.tier,4,'Persian-only ولی appears after the Arabic family');
+    assert(mixed.every((r,i)=>!i || r.tier>=mixed[i-1].tier));
+    assert(!rankResults([],catalog,'ولی','Arabic').some(r=>refOf(r)==='28:45'));
+  }
+  assert.deepEqual(referenceResults(imran,catalog,'Translation').map(refOf),['3:103']);
+  assert.equal((await search(lang==='fa'?'اسلام':'Islam')).ranked[0].kind,'Quran');
+  console.log('Passed',lang,'Arabic form ordering, 8 primary and 119 related verses, translation isolation and word positions.');
   for (const query of ['naskh','abrogation','abrogated',...(lang==='fa'?['نسخ','منسوخ']:[])]) {
     const {ranked} = await search(query);
     const verse = ranked.find(r=>r.kind==='Quran' && r.chapter===2 && r.verseNumber===106);

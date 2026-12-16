@@ -17,8 +17,9 @@ permalink: /search/
     <label><span class="search-section-label">Section / بخش</span>
       <select id="search-type" name="type" form="archive-search-form">
         <option value="">All / همه</option>
-        <option value="Quran">Verses / آیات</option>
-        <option value="Arabic">Arabic verse text only / تنها متن عربی آیات</option>
+        <option value="Quran">Verses and translations / آیات و ترجمه‌ها</option>
+        <option value="Arabic">Arabic verse text / متن عربی آیات</option>
+        <option value="Translation">Verse translations / ترجمهٔ آیات</option>
         <option value="Roots">Root studies / مطالعات ریشه‌ای</option>
         <option value="Principles">Quranic principles / اصول قرآنی</option>
         <option value="Terminology">Qur’an terminology / مفاهیم قرآنی</option>
@@ -35,6 +36,10 @@ permalink: /search/
   <p id="search-status" role="status" aria-live="polite">Search published pages in the archive.</p>
   <nav id="search-result-navigation" aria-label="Search result sections / بخش‌های نتیجه‌های جستجو"></nav>
   <div id="search-results"></div>
+  <p class="search-source" data-pagefind-ignore>
+    <span lang="en">Word forms from <a href="https://corpus.quran.com/">Quranic Arabic Corpus</a> · <a href="/assets/data/morphology-notice.txt">Credits and license</a></span>
+    <span lang="fa" dir="rtl" hidden>تحلیل صرفی از <a href="https://corpus.quran.com/">پیکرهٔ عربی قرآن</a> · <a href="/assets/data/morphology-notice.txt">منبع و مجوز</a></span>
+  </p>
   <noscript>Search needs JavaScript. You can still browse <a href="/quran-reflection/en/surahs/">Qur’an</a>, <a href="/quran-terminology/en/roots/">Roots</a>, and <a href="/en/articles/">Articles</a>.</noscript>
 </section>
-<script type="module" src="/assets/js/library-search.js?v=3"></script>
+<script type="module" src="/assets/js/library-search.js?v=4"></script>

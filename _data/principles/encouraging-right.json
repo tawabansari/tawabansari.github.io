@@ -23,6 +23,42 @@
     [
       49,
       12
+    ],
+    [
+      2,
+      44
+    ],
+    [
+      3,
+      21
+    ],
+    [
+      11,
+      88
+    ],
+    [
+      16,
+      125
+    ],
+    [
+      31,
+      17
+    ],
+    [
+      5,
+      63
+    ],
+    [
+      5,
+      79
+    ],
+    [
+      7,
+      164
+    ],
+    [
+      7,
+      165
     ]
   ],
   "primary": [
@@ -35,12 +71,28 @@
   "fa": {
     "title": "اصل امر به معروف",
     "aliases": "",
-    "description": "افراد جامعه باید به خیر و اصلاح دعوت کنند و در برابر بدی بی‌تفاوت نباشند؛ اما این مسئولیت مجوز اکراه عقیدتی، تجسس یا تجاوز به حقوق دیگران نیست."
+    "description": "انسان مؤمن در برابر نیکی‌های جامعه مسئول است. باید مردم را با آگاهی، حکمت و اندرز نیکو به خیر فراخواند و به رعایت حق، عدالت و رفتار شایسته فرمان دهد. این مسئولیت زنان و مردان را در بر می‌گیرد و در انحصار طبقه یا نهاد معینی قرار ندارد. کسی که دیگران را به معروف فرمان می‌دهد، خود نیز باید به آن پایبند باشد و آماده پذیرفتن حق از زبان دیگران باشد.",
+    "related_research": [
+      {
+        "title": "امر و نهی در زبان قرآن",
+        "url": "/fa/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#command-and-prohibition"
+      }
+    ],
+    "legacy_description_id": "search-passage-104104d4003af2d6"
   },
   "en": {
     "title": "The Principle of Encouraging right",
     "aliases": "",
-    "description": "People should invite goodness and reform rather than remain indifferent to wrongdoing. This responsibility does not authorize religious coercion, spying or violations of others’ rights."
+    "description": "Believers have a responsibility to foster good in society. They must call people to good with understanding, wisdom and gracious counsel, and command respect for truth, justice and right conduct. Women and men share this duty. No class or institution holds a monopoly on it. Those who command what is right must live by it themselves and be ready to accept the truth from others.",
+    "related_research": [
+      {
+        "title": "Command and prohibition in the language of the Qur’an",
+        "url": "/en/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#command-and-prohibition"
+      }
+    ],
+    "legacy_description_id": "search-passage-ddc77120d2d2fee9"
   },
-  "reading_order": 102
+  "reading_order": 102,
+  "editorial_reviewed": true,
+  "legacy_reference_count": 4
 }

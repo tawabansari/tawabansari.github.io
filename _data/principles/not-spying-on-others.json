@@ -20,12 +20,26 @@
   "fa": {
     "title": "اصل تجسس نکردن در امور دیگران",
     "aliases": "",
-    "description": "انسان نباید برای یافتن عیب‌ها، اسرار و امور خصوصی دیگران، زندگی آنان را پنهانی جستجو کند."
+    "description": "انسان نباید برای یافتن عیب‌ها، اسرار و امور خصوصی دیگران، زندگی آنان را پنهانی جستجو کند. نمی‌توان به بهانه کشف یک منکر احتمالی، خود مرتکب منکر تجسس شد. مسئولیت نهی از منکر، حرمت زندگی خصوصی انسان‌ها را از میان نمی‌برد.",
+    "related_research": [
+      {
+        "title": "آیا شیوه نهی از منکر نیز باید معروف باشد؟",
+        "url": "/fa/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#method-of-prevention"
+      }
+    ],
+    "legacy_description_id": "search-passage-74799dd44dd0cf61"
   },
   "en": {
     "title": "The Principle of Not spying on others",
     "aliases": "",
-    "description": "The Quran explicitly prohibits spying. People should not secretly probe others’ lives for faults, secrets and private affairs."
+    "description": "The Quran explicitly prohibits spying. People should not secretly probe others’ lives for faults, secrets and private affairs. We cannot justify spying on people on the pretext of uncovering a suspected wrong. The duty to forbid wrong leaves the right to privacy intact.",
+    "related_research": [
+      {
+        "title": "Must the means of forbidding wrong also be right?",
+        "url": "/en/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#method-of-prevention"
+      }
+    ],
+    "legacy_description_id": "search-passage-d15faea6ac8b2a00"
   },
   "reading_order": 74
 }

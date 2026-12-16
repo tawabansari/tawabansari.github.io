@@ -115,8 +115,51 @@ try {
       await query.press('Enter');
       await page.locator('#results-Independent a[href*="salat-in-the-quran"]').first().waitFor();
       assert.equal(await page.locator('.search-result:not([data-kind="Articles"],[data-kind="Terminology"])').count(),0);
+      await scope.selectOption('Quran');
+      await query.fill(lang==='fa'?'اسلام':'Islam');
+      await query.press('Enter');
+      const verseGroup=page.locator('#results-Quran');
+      const filter=name=>verseGroup.locator('[data-filter="'+name+'"]');
+      await filter('word').waitFor();
+      assert.ok((await filter('word').innerText()).includes((8).toLocaleString(lang)));
+      assert.ok((await filter('related').innerText()).includes((119).toLocaleString(lang)));
+      assert.ok((await card.locator('h3 a').getAttribute('href')).endsWith('#ayah-019'));
+      const marked=card.locator('.word-link[data-learn-more$="/roots/s-l-m/"] mark');
+      await marked.waitFor();
+      assert.equal(await card.locator('.verse-translation mark').innerText(),lang==='fa'?'تسلیم شدن':'submission');
+      assert.equal(await page.locator('.search-source [lang]:visible').getAttribute('lang'),lang);
+      await fits(page);
+      if (process.env.FORQAN_SCREENSHOTS) {
+        await page.evaluate(()=>{window.scrollTo({top:0,behavior:'instant'});return document.fonts.ready;});
+        await page.screenshot({path:process.env.FORQAN_SCREENSHOTS+'/islam-'+lang+'-'+width+'.png'});
+      }
+      if (mobile) await marked.tap(); else await marked.click();
+      await popup.locator('.root-popover-link[href$="/roots/s-l-m/"]').waitFor();
+      await page.keyboard.press('Escape');
+      await filter('word').click();
+      await verseGroup.locator('.library-more').click();
+      await verseGroup.locator('.search-result').nth(7).waitFor();
+      assert.equal(await verseGroup.locator('.search-result').count(),8);
+      const hujurat=verseGroup.locator('article:has(a[href*="049-al-hujurat"])');
+      assert.equal(await hujurat.locator('.word-link mark').count(),2);
+      assert.equal(await hujurat.locator('.verse-translation mark').count(),2);
+      await filter('related').click();
+      await verseGroup.locator('.search-result[data-match="root"]').first().waitFor();
+      assert.equal(await verseGroup.locator('.search-result[data-match="text"]').count(),0);
+      await fits(page);
+      await filter('all').click();
+      await marked.waitFor();
+      await scope.selectOption('Translation');
+      await verseGroup.locator('.verse-translation mark').first().waitFor();
+      assert.equal(await verseGroup.locator('.word-link mark,.verse-filters').count(),0);
+      assert.equal(await verseGroup.locator('.search-result').count(),lang==='fa'?3:1);
+      await fits(page);
+      await scope.selectOption('Arabic');
+      await marked.waitFor();
+      assert.equal(await verseGroup.locator('.verse-filters button').count(),3);
+      await fits(page);
       await context.close();
-      console.log('Passed',lang,width,'word boxes, panel, filters and 3:103 incoming/outgoing',refs.map(r=>r.length));
+      console.log('Passed',lang,width,'word boxes, Arabic forms, translations, filters and 3:103 incoming/outgoing',refs.map(r=>r.length));
     }
   }
   assert.deepEqual(errors,[]);

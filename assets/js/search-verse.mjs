@@ -7,7 +7,7 @@ export function renderArabic(data, appendText) {
   line.dir = 'rtl';
   const arabic = data.arabic || '';
   let cursor = 0;
-  for (const [start,end,box] of JSON.parse(data.boxes || '[]')) {
+  for (const [index,[start,end,box]] of JSON.parse(data.boxes || '[]').entries()) {
     if (start > cursor) appendText(line,arabic.slice(cursor,start));
     const word = document.createElement('button');
     word.type = 'button';
@@ -19,7 +19,7 @@ export function renderArabic(data, appendText) {
       }
       word.setAttribute('data-'+field,value);
     }
-    appendText(word,arabic.slice(start,end));
+    appendText(word,arabic.slice(start,end),index);
     line.append(word);
     cursor = end;
   }

@@ -1,6 +1,8 @@
+import {wordKey,specificKey} from './search-word.mjs';
 import {normalize} from './search-utils.mjs';
 
 export function matchesSection(record, section) {
+  if (section === 'Arabic' || section === 'Translation') return record.kind === 'Quran';
   // A study may belong to several collections. Its primary label is unchanged.
   if (section === 'Independent') return record.kind === 'Articles' || !!record.independent;
   if (section === 'Connections') return record.kind === 'Quran' && !!(record.incoming?.length || record.outgoing?.length);
@@ -25,57 +27,126 @@ export function queryContext(query, catalog) {
   const key = normalize(query), quoted = /^\s*".+"\s*$/.test(query);
   const studies = quoted ? [] : catalog.records.filter(r => r.aliases?.includes(key));
   const studyUrls = new Set(studies.map(r => r.url));
-  const roots = new Set(quoted ? [] : catalog.rootWords[key] || []);
   const explicitRoot = !quoted && catalog.rootForms.includes(key);
-  return {key, quoted, studies, studyUrls, roots, explicitRoot};
+  const arabic = wordKey(query);
+  const {keys,forms} = catalog.lexicon;
+  const precise=specificKey(query.trim());
+  const term=precise && Object.hasOwn(keys,precise) ? precise : arabic;
+  const ids = !quoted && !explicitRoot && Object.hasOwn(keys,term) ? keys[term] : [];
+  const roots = new Set(ids.map(id=>forms[id][0]));
+  if (!quoted && !roots.size && Object.hasOwn(catalog.rootWords,key)) {
+    for (const root of catalog.rootWords[key]) roots.add(root);
+  }
+  // Each lemma belongs to a reader root. Compare verb forms within that
+  // root only. A shared pattern is evidence of proximity, not synonymy.
+  const tiers = new Map(ids.map(id=>[id,0]));
+  if (roots.size) forms.forEach((form,id)=>{
+    if (!form || tiers.has(id) || !roots.has(form[0])) return;
+    const [root,pattern,role] = form;
+    const formNumber=pattern || (role==='participle' ? 'I' : '');
+    const near = formNumber && ids.some(i=>forms[i][0]===root && (forms[i][1] || 'I')===formNumber);
+    tiers.set(id,near ? (role==='verb' ? 1 : 2) : 3);
+  });
+  return {key, quoted, studies, studyUrls, roots, explicitRoot, arabic, tiers, hasLemma:ids.length>0};
 }
 
-// Sorting is deliberately independent of rendering and Pagefind's lazy fragments.
-// Only verified root/word forms receive the second band, never incidental mentions.
+// Keep multiword matches within one field, with strict boundaries in Arabic.
+function literalPositions(value,key,quoted) {
+  if (!key || !value || !value.includes(key.split(' ',1)[0])) return [];
+  const words=value.split(' '), terms=key.split(' ');
+  const matches=[];
+  if (quoted && terms.length>1) {
+    for (let i=0;i<=words.length-terms.length;i++) {
+      if (terms.every((term,j)=>words[i+j]===term)) terms.forEach((_,j)=>matches.push(i+j));
+    }
+  } else if (terms.every(term=>words.includes(term))) {
+    words.forEach((word,i)=>{if (terms.includes(word)) matches.push(i);});
+  }
+  return matches;
+}
+
+function translationTerms(value,{key,quoted}) {
+  if (!key || !value) return '';
+  if (quoted) return (' '+value+' ').includes(' '+key+' ') ? key : '';
+  const words=value.split(' '), matches=new Set();
+  for (const term of key.split(' ')) {
+    // Keep the complete matched word (e.g. اسلامشان) for highlighting.
+    const prefix=/^[\p{Script=Arabic}]{3,}$/u.test(term);
+    const found=words.filter(word=>word===term || (prefix && word.startsWith(term)));
+    if (!found.length) return '';
+    for (const word of found) matches.add(word);
+  }
+  return [...matches].join(' ');
+}
+
+function verseMatch(record,hit,context,section) {
+  const {arabic,quoted,explicitRoot,hasLemma,roots,studyUrls,tiers}=context;
+  const translationMatch=section!=='Arabic' && hit ? translationTerms(record.translationSearch,context) : '';
+  const primary=[], related=[];
+  let tier=Infinity, literal=false;
+  if (section!=='Translation') {
+    // A translated search alias such as "fasting" is useful in combined
+    // search, but does not count as a word in the Arabic text.
+    const allowRoot=section!=='Arabic' || explicitRoot || hasLemma;
+    if (allowRoot && roots.size && record.roots.some(root=>roots.has(root))) {
+      record.wordForms.forEach((id,i)=>{
+        const level=tiers.get(id);
+        if (level===undefined) return;
+        (level===0 ? primary : related).push(i);
+        tier=Math.min(tier,level);
+      });
+    }
+    if (!explicitRoot && /\p{Script=Arabic}/u.test(arabic)) {
+      for (const position of literalPositions(record.arabicSearch,arabic,quoted)) {
+        const i=record.buttonAt?.[position] ?? position;
+        if ((!hasLemma || !record.wordForms[i]) && !primary.includes(i)) primary.push(i);
+        if (primary.includes(i)) literal=true;
+      }
+      if (primary.length) tier=0;
+    }
+    if (section!=='Arabic' && !hasLemma && !quoted && tier===Infinity && studyUrls.size
+        && record.concepts?.some(url=>studyUrls.has(url))) tier=5;
+  }
+  if (translationMatch && tier>4) tier=4;
+  if (tier===Infinity) return null;
+  const reason=tier===5 ? 'concept' : tier>=1 && tier<=3 ? 'root' : '';
+  return {...record,hit,reason,tier,primary,related,literal,translationMatch,bucket:'Quran'};
+}
+
 export function rankResults(hits, catalog, query, section = '') {
   const context = queryContext(query, catalog);
-  const byId = new Map(catalog.records.map(r => [r.id, r]));
-  const candidates = new Map();
+  const matched = new Map();
   for (const hit of hits) {
-    if (context.explicitRoot) continue; // Never search separated root letters as ordinary words.
-    if (!hit.words?.length) continue; // Metadata-only engine hits are not matching passages.
-    const record = byId.get(hit.id);
-    if (record && matchesSection(record, section)) candidates.set(hit.id, {...record, hit, reason: ''});
+    if ((!context.explicitRoot || section==='Translation') && hit.words?.length) matched.set(hit.id,hit);
   }
+  const candidates = [];
   for (const record of catalog.records) {
     if (!matchesSection(record, section)) continue;
+    const hit=matched.get(record.id);
+    if (record.kind === 'Quran') {
+      const verse=verseMatch(record,hit,context,section);
+      if (verse) candidates.push(verse);
+      continue;
+    }
     let reason = '';
     if (context.studyUrls.has(record.url)) reason = 'concept';
     if (context.explicitRoot && record.annotatedRoots?.some(root=>context.roots.has(root))) reason = 'concept';
     if (record.kind === 'Roots' && context.roots.has(record.root)) reason = 'root';
-    if (record.kind === 'Quran') {
-      if (record.roots?.some(root => context.roots.has(root))) reason = 'root';
-      if (record.concepts?.some(url => context.studyUrls.has(url))) reason = 'concept';
-    }
-    if (reason) {
-      const existing = candidates.get(record.id);
-      candidates.set(record.id, {...record, ...existing, reason: existing?.hit && record.kind === 'Quran' ? '' : reason});
-    }
-  }
-  for (const record of candidates.values()) {
-    record.bucket = record.kind === 'Quran' ? 'Quran'
-      : record.kind === 'Principles' ? 'Principles'
+    if (!hit && !reason) continue;
+    const bucket = record.kind === 'Principles' ? 'Principles'
       : record.kind === 'Roots' && context.roots.has(record.root) ? 'MatchedRoots' : 'Relevant';
     const title = normalize(record.title);
     const titleMatch = title === context.key ? 3
-      : (` ${title} `).includes(` ${context.key} `) ? 2 : 0;
-    // Within direct verse matches, prefer a corroborating annotation. English
-    // stemming alone can otherwise put "hold fast" first for "fasting".
-    record.priority = record.bucket === 'Quran' ? (record.reason ? 0 : record.roots?.some(root=>context.roots.has(root)) ? 2 : 1)
+      : (' '+title+' ').includes(' '+context.key+' ') ? 2 : 0;
+    const priority = record.kind === 'Guide' ? -1
       : record.kind === 'Principles' ? (title === context.key ? 4 : context.studyUrls.has(record.url) ? 3 : titleMatch)
       : context.studyUrls.has(record.url) ? 4 : titleMatch;
-    record.score = record.hit?.score || 0;
-    // Directory titles should not outrank the dedicated studies they link to.
-    if (record.kind === 'Guide') record.priority = -1;
+    candidates.push({...record,hit,reason,bucket,priority,score:hit?.score || 0});
   }
   const bands = {Quran: 0, Principles: 1, MatchedRoots: 2, Relevant: 3};
-  return [...candidates.values()].sort((a,b) => bands[a.bucket] - bands[b.bucket]
-    || b.priority - a.priority || b.score - a.score || a.url.localeCompare(b.url));
+  return candidates.sort((a,b) => bands[a.bucket] - bands[b.bucket]
+    || (a.bucket==='Quran' ? a.tier-b.tier || b.literal-a.literal || a.chapter-b.chapter || a.verseNumber-b.verseNumber
+      : b.priority - a.priority || b.score - a.score || a.url.localeCompare(b.url)));
 }
 
 export function parseReference(value, surahs) {
@@ -102,7 +173,7 @@ export function referenceResults(reference, catalog, section = '') {
   const verses = catalog.records.filter(r => r.kind === 'Quran' && r.chapter === reference.chapter
     && r.verseNumber >= reference.start && r.verseNumber <= reference.end)
     .sort((a,b) => a.verseNumber - b.verseNumber).map(r => ({...r,bucket:'Quran',reason:''}));
-  if (!section || section === 'Quran' || section === 'Arabic') return verses;
+  if (!section || ['Quran','Arabic','Translation'].includes(section)) return verses;
   if (section === 'Reflection') {
     const byVerse = new Map(catalog.records.filter(r=>r.kind==='Reflection').map(r=>[r.url.replace('?in=reflection',''),r]));
     return verses.map(r=>byVerse.get(r.url)).filter(Boolean);
@@ -114,15 +185,10 @@ export function referenceResults(reference, catalog, section = '') {
   return verses.filter(r=>matchesSection(r,section));
 }
 
-// Arabic scope never expands through translations, concepts, or root metadata.
+// Literal, unexpanded search for individual Arabic words and quoted passages.
 export function arabicResults(catalog, query) {
-  const key = normalize(query);
-  if (!key) return [];
-  const phrase = /^\s*".+"\s*$/.test(query);
-  const terms = key.split(' ');
-  return catalog.records.filter(r => r.kind === 'Quran' && r.arabicSearch &&
-    (phrase ? (` ${r.arabicSearch} `).includes(` ${key} `)
-      : terms.every(term => r.arabicSearch.split(' ').includes(term))))
-    .sort((a,b) => a.chapter-b.chapter || a.verseNumber-b.verseNumber)
-    .map(r => ({...r,bucket:'Quran',reason:''}));
+  const key=wordKey(query), quoted=/^\s*".+"\s*$/.test(query);
+  return catalog.records.filter(r=>r.kind==='Quran' && literalPositions(r.arabicSearch,key,quoted).length)
+    .sort((a,b)=>a.chapter-b.chapter || a.verseNumber-b.verseNumber)
+    .map(r=>({...r,bucket:'Quran',reason:''}));
 }

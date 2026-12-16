@@ -1,0 +1,14 @@
+{
+  "اسلام": ["Islam", "Eslam", "Islaam"],
+  "مسلم": ["Muslim", "Muslims", "Moslem"],
+  "مشرک": ["Mushrik", "Mushriks", "Mushrikun", "Mushrikeen"],
+  "کافر": ["Kafir", "Kafirs", "Kaafir", "Kafirun", "Kafireen"],
+  "إيمان": ["ایمان", "Iman"],
+  "مؤمن": ["Mumin", "Momen"],
+  "صلاة": ["Salat", "Salah", "صلوة", "صلات"],
+  "آية": ["آیه", "Ayah"],
+  "زکاة": ["Zakat", "Zakah", "زکات"],
+  "صیام": ["Siyam"],
+  "صوم": ["Sawm", "Saum"],
+  "کتاب": ["Kitab", "Ketaab"]
+}

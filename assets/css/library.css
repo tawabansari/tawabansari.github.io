@@ -265,3 +265,29 @@ body:has(.library-search-page .verse-research-link) .local-research-shortcut { d
   #search-result-navigation button:last-child:nth-child(odd) { grid-column:1 / -1; }
   .search-result-group .search-result { padding-block:.65rem; }
 }
+
+/* Only show refinements that split the current verse matches. */
+.verse-filters { display:flex; flex-wrap:wrap; gap:.25rem; align-items:center; margin-top:.35rem; }
+.verse-filters button {
+  background:transparent;
+  color:var(--lib-gold);
+  border:1px solid transparent;
+  border-radius:1.5rem;
+  font:inherit;
+  font-size:.88rem;
+  padding:.3rem .8rem;
+  min-width:44px;
+  min-height:44px;
+  cursor:pointer;
+}
+.verse-filters button[aria-pressed="true"] { background:var(--lib-soft); border-color:var(--lib-line); color:var(--lib-text); font-weight:600; }
+.verse-filters button:hover { border-color:var(--lib-gold); }
+.verse-filters button:focus-visible { outline:2px solid var(--lib-gold); outline-offset:2px; }
+body .container .verse-match-group { color:var(--lib-gold); font-weight:600; margin:1rem 0 0; font-size:.95rem; }
+.search-result :is(.verse-arabic,.verse-translation) mark.related-word { background:rgba(185,144,65,.11); }
+body .container .search-source { font-size:.8rem; color:var(--lib-muted); margin-block:1.5rem; }
+.search-source a:any-link { color:var(--lib-gold); }
+@media(max-width:480px) {
+  .verse-filters { gap:.1rem; }
+  .verse-filters button { font-size:.8rem; padding-inline:.4rem; }
+}

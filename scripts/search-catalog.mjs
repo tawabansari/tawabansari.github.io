@@ -3,6 +3,7 @@ import path from 'node:path';
 import {gunzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {normalize} from '../assets/js/search-utils.mjs';
+import {morphology} from './verse-morphology.mjs';
 
 const repo = path.resolve(import.meta.dirname,'..');
 async function assignedJSON(file) {
@@ -66,6 +67,7 @@ export async function writeCatalog(site, records) {
   }
   const recordByURL = new Map(records.map(r=>[r.url,r]));
   const catalogs = {en:{records:[]},fa:{records:[]}};
+  const words = await morphology(site);
   // Pagefind's pinned fragment format gives us lightweight IDs for ranking;
   // only the displayed results need to download their full text on the phone.
   for (const file of await fs.readdir(path.join(site,'pagefind/fragment'))) {
@@ -82,11 +84,12 @@ export async function writeCatalog(site, records) {
     if (study?.collections.includes('reflections')) item.independent = true;
     if (record.kind === 'Roots') item.root = record.url.split('/').filter(Boolean).pop();
     if (record.kind === 'Quran') {
-      item.arabicSearch = normalize(record.arabic);
+      item.translationSearch = normalize(record.translation);
       item.roots = record.roots;
       item.concepts = [...new Set(record.words.map(w=>w.concept).filter(url=>studyByURL.has(url)))];
       item.chapter = Number(record.url.match(/\/(\d{3})-/)?.[1]);
       item.verseNumber = Number(record.url.match(/#ayah-0*(\d+)$/)?.[1]);
+      words.annotate(item,record);
       const ref = item.chapter+':'+item.verseNumber;
       if (research.nodes[ref]?.urls[record.lang] !== record.url) throw Error('Verse research mismatch: '+record.url);
       if (research.incoming[ref]) item.incoming = research.incoming[ref].map(id=>edges.get(id).source);
@@ -101,12 +104,13 @@ export async function writeCatalog(site, records) {
   for (const page of pages) if (allItems.has(page.url) && originalAliases.has(page.translation)) {
     allItems.get(page.url).aliases = [...new Set([...originalAliases.get(page.url),...originalAliases.get(page.translation)])];
   }
+  const lexicon = words.finish();
   for (const catalog of Object.values(catalogs)) {
     catalog.records.sort((a,b)=>a.id.localeCompare(b.id));
-    Object.assign(catalog,{rootWords,rootForms:[...rootForms],surahs,entry});
+    Object.assign(catalog,{rootWords,rootForms:[...rootForms],surahs,entry,lexicon});
   }
   const hash = createHash('sha256').update(JSON.stringify(catalogs));
-  for (const script of ['search-worker.js','search-fetch.mjs','search-client.mjs','search-ranking.mjs']) {
+  for (const script of ['search-worker.js','search-fetch.mjs','search-client.mjs','search-ranking.mjs','search-word.mjs']) {
     hash.update(await fs.readFile(path.join(repo,'assets/js',script)));
   }
   const version = hash.digest('hex').slice(0,20);

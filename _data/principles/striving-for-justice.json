@@ -15,6 +15,10 @@
     [
       42,
       41
+    ],
+    [
+      3,
+      21
     ]
   ],
   "primary": [
@@ -25,12 +29,27 @@
   "fa": {
     "title": "اصل کوشش و مبارزه برای حق",
     "aliases": "",
-    "description": "انسان باید در برابر ظلم و محروم کردن دیگران از حقوقشان بایستد و برای حق کوشش کند."
+    "description": "انسان باید در برابر ظلم و محروم کردن دیگران از حقوقشان بایستد و برای حق کوشش کند. در [آل‌عمران ۳:۲۱](/quran-reflection/fa/003-al-imran/#ayah-021) از کسانی سخن رفته است که مردم را به عدالت فرمان می‌دهند و خود به دست ستمکاران کشته می‌شوند. فرمان دادن به عدالت در انحصار صاحبان قدرت نیست. چه بسا خود صاحبان قدرت بیش از دیگران نیازمند شنیدن این فرمان باشند.",
+    "related_research": [
+      {
+        "title": "منکر را در کجا جستجو می‌کنیم؟",
+        "url": "/fa/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#public-wrongdoing"
+      }
+    ],
+    "legacy_description_id": "search-passage-46cab738dfc1220b"
   },
   "en": {
     "title": "The Principle of Striving for justice",
     "aliases": "",
-    "description": "People should stand against oppression and deprivation of others’ rights and strive for what is right."
+    "description": "People should stand against oppression and deprivation of others’ rights and strive for what is right. In [Al-Imran 3:21](/quran-reflection/en/003-al-imran/#ayah-021) those who command justice are themselves killed by wrongdoers. Anyone can call for justice. Those in power may be the very people who most need to hear that call.",
+    "related_research": [
+      {
+        "title": "Where do we look for wrongdoing?",
+        "url": "/en/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#public-wrongdoing"
+      }
+    ],
+    "legacy_description_id": "search-passage-7942917739a9de7a"
   },
-  "reading_order": 98
+  "reading_order": 98,
+  "legacy_reference_count": 2
 }

@@ -23,6 +23,42 @@
     [
       49,
       12
+    ],
+    [
+      2,
+      44
+    ],
+    [
+      3,
+      21
+    ],
+    [
+      11,
+      88
+    ],
+    [
+      16,
+      125
+    ],
+    [
+      31,
+      17
+    ],
+    [
+      5,
+      63
+    ],
+    [
+      5,
+      79
+    ],
+    [
+      7,
+      164
+    ],
+    [
+      7,
+      165
     ]
   ],
   "primary": [
@@ -35,12 +71,28 @@
   "fa": {
     "title": "اصل نهی از منکر",
     "aliases": "",
-    "description": "افراد جامعه باید به خیر و اصلاح دعوت کنند و در برابر بدی بی‌تفاوت نباشند؛ اما این مسئولیت مجوز اکراه عقیدتی، تجسس یا تجاوز به حقوق دیگران نیست."
+    "description": "انسان نباید در برابر ستم، فساد، تجاوز و پایمال شدن حقوق دیگران بی‌تفاوت بماند. باید در حدود دانش، توانایی و صلاحیت خویش، برای بازداشتن از بدی و اصلاح آن بکوشد. در این راه، خود نیز مکلف به رعایت عدالت و پرهیز از تجسس، تهمت، تحقیر، اکراه و تجاوز است. صاحبان قدرت و کسانی که خود به نام دین امر و نهی می‌کنند نیز از این مسئولیت متقابل مستثنا نیستند.",
+    "related_research": [
+      {
+        "title": "آیا شیوه نهی از منکر نیز باید معروف باشد؟",
+        "url": "/fa/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#method-of-prevention"
+      }
+    ],
+    "legacy_description_id": "search-passage-104104d4003af2d6"
   },
   "en": {
     "title": "The Principle of Discouraging wrong",
     "aliases": "",
-    "description": "People should invite goodness and reform rather than remain indifferent to wrongdoing. This responsibility does not authorize religious coercion, spying or violations of others’ rights."
+    "description": "We must not remain indifferent to injustice, corruption, aggression or violations of people’s rights. We must work to prevent and remedy wrong within the limits of our knowledge, ability and authority. We must do so justly, avoiding spying, slander, humiliation, coercion and aggression. Those in power and those who issue commands and prohibitions in the name of religion share this mutual responsibility.",
+    "related_research": [
+      {
+        "title": "Must the means of forbidding wrong also be right?",
+        "url": "/en/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#method-of-prevention"
+      }
+    ],
+    "legacy_description_id": "search-passage-ddc77120d2d2fee9"
   },
-  "reading_order": 102
+  "reading_order": 102,
+  "editorial_reviewed": true,
+  "legacy_reference_count": 4
 }

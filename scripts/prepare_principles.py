@@ -44,14 +44,18 @@ def prepare(site):
                 verses.append('<div class="principle-verse">'+verse+'</div>')
             verse=''.join(verses)
             refs=[]; rendered_refs={}
-            for ref in record['refs']:
+            # Newly appended citations must not shift legacy numbered search
+            # anchors for the related principles that follow the citations.
+            legacy_count = record.get('legacy_reference_count', len(record['refs']))
+            for position, ref in enumerate(record['refs']):
                 if ref in evidence:continue
                 c,_,exists=citation(ref,lang)
                 if not exists:unavailable.append((record['id'],lang,ref))
                 note=next((note[lang] for note in record.get('reference_notes',[]) if note['ref']==ref),None)
                 if note:c+=' — '+html.escape(note)
                 rendered_refs[tuple(ref)]=c
-                refs.append('<li>'+c+'</li>')
+                anchor = f' id="supporting-verse-{ref[0]}-{ref[1]}"' if position >= legacy_count else ''
+                refs.append('<li'+anchor+'>'+c+'</li>')
             other=('<span>'+('آیات مشابه دیگر: ' if lang=='fa' else 'Other similar verses: ')+'</span><ul class="principle-citations">'+''.join(refs)+'</ul>') if refs else ''
             if record.get('reference_groups'):
                 other='<span>'+('آیات مشابه دیگر: ' if lang=='fa' else 'Other similar verses: ')+'</span>'

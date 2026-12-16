@@ -33,12 +33,26 @@
   "fa": {
     "title": "اصل وفای به عهد، پیمان و وعده",
     "aliases": "وفای به عهد",
-    "description": "وفای به عهد از بنیادهای اخلاق قرآنی است. انسان باید به قراردادها، پیمان‌ها و وعده‌های معتبر خود پایبند باشد؛ زیرا اعتماد میان مردم بر صداقت و انجام تعهدات استوار است."
+    "description": "وفای به عهد از بنیادهای اخلاق قرآنی است. انسان باید به قراردادها، پیمان‌ها و وعده‌های معتبر خود پایبند باشد؛ زیرا اعتماد میان مردم بر صداقت و انجام تعهدات استوار است. پیمان‌های معتبر می‌توانند برای افراد و جامعه‌ها مسئولیت‌های مشترک و صلاحیت‌های اجرایی پدید آورند. اما توافق مردم برای نسبت دادن یک حکم به خداوند کفایت نمی‌کند و نمی‌تواند ستم بر دیگران را عادلانه سازد.",
+    "related_research": [
+      {
+        "title": "تأمل آل‌عمران ۳:۱۰۴",
+        "url": "/quran-reflection/fa/003-al-imran/#ayah-104"
+      }
+    ],
+    "legacy_description_id": "search-passage-8b5641fb9a224e66"
   },
   "en": {
     "title": "The Principle of Keeping covenants, agreements and promises",
     "aliases": "Fulfilling promises",
-    "description": "Honoring valid agreements and promises is fundamental to Quranic ethics. Trust rests on honesty and fulfilling commitments, for which people are accountable."
+    "description": "Honoring valid agreements and promises is fundamental to Quranic ethics. Trust rests on honesty and fulfilling commitments, for which people are accountable. Valid agreements can create shared obligations and confer authority to enforce rules. Agreement alone cannot establish that a ruling comes from God or make injustice toward others just.",
+    "related_research": [
+      {
+        "title": "Reflection on Al-Imran 3:104",
+        "url": "/quran-reflection/en/003-al-imran/#ayah-104"
+      }
+    ],
+    "legacy_description_id": "search-passage-07eb38f9f3d36b82"
   },
   "reading_order": 62
 }

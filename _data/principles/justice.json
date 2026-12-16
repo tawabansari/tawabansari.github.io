@@ -27,12 +27,26 @@
   "fa": {
     "title": "اصل عدالت",
     "aliases": "عدل، قسط",
-    "description": "عدالت باید حتی به زیان خود انسان یا نزدیکان او رعایت شود."
+    "description": "عدالت باید حتی به زیان خود انسان یا نزدیکان او رعایت شود. کسی که دیگران را به عدالت فرمان می‌دهد، باید آن را حتی به زیان گروهی که به آن وابسته است نیز بپذیرد.",
+    "related_research": [
+      {
+        "title": "منکر را در کجا جستجو می‌کنیم؟",
+        "url": "/fa/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#public-wrongdoing"
+      }
+    ],
+    "legacy_description_id": "search-passage-cd27611a2c6b0a73"
   },
   "en": {
     "title": "The Principle of Justice",
     "aliases": "Equity",
-    "description": "Justice must be upheld even against oneself or one’s relatives."
+    "description": "Justice must be upheld even against oneself or one’s relatives. Those who command justice must also accept it when it goes against their own group.",
+    "related_research": [
+      {
+        "title": "Where do we look for wrongdoing?",
+        "url": "/en/quran-terminology/maruf-munkar-and-fahsha-in-the-quran/#public-wrongdoing"
+      }
+    ],
+    "legacy_description_id": "search-passage-4a199a9a64c9b594"
   },
   "reading_order": 23
 }

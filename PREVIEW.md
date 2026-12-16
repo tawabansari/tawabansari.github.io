@@ -6,13 +6,23 @@ After building, run `pnpm run preview:pdf` and open `http://127.0.0.1:4003` to r
 
 ## Search relevance and recovery
 
-Search shows verse matches first, with literal matches ahead of clearly labeled root and concept matches. It groups the remaining results by their first appearance in the existing ranking and preserves relevance within each section. Section counts jump to each group. Readers can choose a section before or after entering a query. Independent studies include articles and studies also listed in Books and Articles. Each work appears only once in the combined results.
+Search shows verses first. The combined search and the Arabic scope rank the requested Arabic word first, including attached forms. Within that group the exact spelling comes first. Related verbs and other forms from the same derivational pattern follow, then the rest of the annotated root family. The combined scope also includes translation-only hits and applicable concept links. Each verse appears once at its strongest match. The translation scope searches the selected translation alone. Quotation marks request literal words without expansion. The compact filters inside a result group appear only if there is a choice of match types.
+
+Search groups the remaining results by their first appearance in the existing ranking and preserves relevance within each section. Section counts jump to each group. Readers can choose a section before or after entering a query. Independent studies include articles and studies also listed in Books and Articles. Each work appears only once in the combined results.
 
 Arabic words open the reader’s own word notes. The displayed verse fragment carries the word boundaries and notes, so the ranking catalog stays small. Root studies open in the reading panel. Closing it returns to the same query, section and scroll position.
 
 The Verse connections filter restricts matching verses to those with recorded incoming or outgoing citations. Expand a verse to inspect both directions, preview a linked verse or open the full research page for the selected verse. The search build reads the published verse research snapshot and keeps only verse numbers for each direction. Search counts refer to matching verses. Each citation pair counts once per direction regardless of the number of supporting passages or languages.
 
 Global search uses the existing study catalog aliases and paired concept names. Verse expansion uses existing word-level root/concept annotations, not inferred theological relationships. `_data/search-root-aliases.json` adds reviewed spellings to the existing morphology registry; ordinary English/Persian root glosses do not automatically earn root priority. Authored verse text and translations are unchanged.
+
+### Arabic forms and translation highlights
+
+The build uses the [Quranic Arabic Corpus](https://corpus.quran.com/download/) morphology release 0.4 by Kais Dukes. The unchanged source is compressed at `scripts/data/quranic-corpus-morphology-0.4.txt.gz`. The builder verifies the decompressed SHA-256 digest and publishes its copyright and license notice at `/assets/data/morphology-notice.txt`. The search page links to the corpus and notice. No request to an external service is needed to build or use the search.
+
+`scripts/verse-morphology.mjs` matches chapter, verse, position and spelling against the reader. The reader supplies the root. The corpus supplies a lemma grouping, derivational pattern and part of speech for ranking. An unmatched spelling retains the reader word and root without an assumed pattern. `_data/search-word-forms.json` holds reviewed query spellings and transliterations. Ambiguous unvocalized spellings can match more than one form. The ordering indicates morphological proximity and makes no claim about synonymy.
+
+A translation highlight requires a literal match or a reviewed correspondence in `_data/search-word-alignments.json`. Each entry gives the exact Arabic button text and the exact phrases in each language. The build omits a correspondence when the button or phrase is missing or ambiguous. No passage or word-box text is rewritten. To review changes, use `/search/?q=اسلام&lang=fa&type=Quran` and `/search/?q=Islam&lang=en&type=Arabic`, then switch to the translation scope. In 49:17 both forms are highlighted and the verse appears just once.
 
 The “All studies” filter includes both articles and terminology. Old `type=Articles` links remain compatible. Numeric, named, and ranged verse references are supported, and quoted queries request an exact phrase without alias expansion. Excerpts follow the engine’s actual word matches, including English word families.
 
@@ -81,7 +91,7 @@ Review the homepage, both language versions of the article hub and Terminology, 
 
 Phone headers use a deliberate two-row layout: Home and section navigation, followed by reading controls, Search, language, and menu. Search controls can shrink and wrap within the viewport; input and select text has a 16px minimum to avoid focus zoom on mobile.
 
-Search now indexes Arabic verse text and its translation separately from ta’wil. Default order is verse text, roots, terminology, articles, then ta’wil. Exact article titles stay in their category. Verse results show the actual Arabic and translation; ta’wil results open the corresponding reflection. Explicit root forms (such as `ص ل و`) can match existing word annotations. Coverage is limited to published passages and available annotations, not the entire Qur’an or a semantic concept search.
+Search indexes Arabic verse text and its translation separately from ta’wil. Verse results appear before principles, root studies, and other content. Exact article titles stay in their category. Verse results show the actual Arabic and translation; ta’wil results open the corresponding reflection. Explicit root forms (such as `ص ل و`) can match existing word annotations. Coverage is limited to published passages and available annotations, not the entire Qur’an or a semantic concept search.
 
 Search groups handle loading failures independently and provide retry controls. The earlier phone loading error could not be diagnosed from the screenshot alone; physical-device verification is still needed.
 
