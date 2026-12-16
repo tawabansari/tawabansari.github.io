@@ -46,7 +46,7 @@ if(panel){
  new MutationObserver(updateContext).observe(body,{attributes:true,attributeFilter:['class']});updateContext();apply();
 }
 
-// A single desktop tooltip also supports keyboard navigation and dynamic verse links.
+// One tooltip for the header and the reader, including controls moved at the desktop breakpoint.
 const header=document.querySelector('.library-header');
 if(header){
  const fa=document.documentElement.lang==='fa', desktop=matchMedia('(min-width:801px) and (hover:hover) and (pointer:fine)');
@@ -55,10 +55,62 @@ if(header){
  header.querySelectorAll('.library-primary > a').forEach((el,i)=>{if(descriptions[i])el.dataset.purpose=descriptions[i][fa?0:1];});
  const descriptionsBySelector={'.forqan-home-link':['بازگشت به صفحهٔ اصلی فرقان','Return to the Forqan homepage'],'.library-search-link':['جستجوی آیه، واژه، ریشه یا موضوع در فرقان','Search Forqan for a verse, word, root or topic'],'.language-switcher a':['تغییر زبان نمایش سایت','Change the website language'],'.sibling-site-link':['ورود به تبصره برای گفت‌وگو و ثبت دیدگاه','Visit Tabsira for discussions and comments'],'#site-menu-toggle':['تنظیمات نمایش','Display settings']};
  for(const [selector,text]of Object.entries(descriptionsBySelector))header.querySelectorAll(selector).forEach(el=>el.dataset.purpose=text[fa?0:1]);
- let active,timer,oldDescription;
- function hide(){clearTimeout(timer);tip.hidden=true;if(active){if(oldDescription===null)active.removeAttribute('aria-describedby');else active.setAttribute('aria-describedby',oldDescription);}active=null;}
- function show(el){if(!desktop.matches||!el)return;hide();let text=el.dataset.purpose||el.getAttribute('aria-label');if(el.classList.contains('verse-picker-trigger'))text=fa?'رفتن به سوره و آیهٔ دلخواه':'Go to a surah and verse';if(el.id==='theme-toggle-btn')text=document.body.classList.contains('dark-theme')?(fa?'فعال‌کردن نمای روشن':'Switch to light theme'):(fa?'فعال‌کردن نمای تاریک':'Switch to dark theme');if(!text)return;active=el;oldDescription=el.getAttribute('aria-describedby');timer=setTimeout(()=>{tip.textContent=text;tip.dir=fa?'rtl':'ltr';tip.hidden=false;el.setAttribute('aria-describedby',[oldDescription,tip.id].filter(Boolean).join(' '));const r=el.getBoundingClientRect();tip.style.top=`${r.bottom+9}px`;tip.style.left=`${Math.max(8,Math.min(innerWidth-tip.offsetWidth-8,r.left+r.width/2-tip.offsetWidth/2))}px`;},250);}
- header.addEventListener('pointerover',e=>{const el=e.target.closest('a,button');if(el!==active)show(el);});
- header.addEventListener('pointerout',e=>{if(active&&!active.contains(e.relatedTarget))hide();});
- header.addEventListener('focusin',e=>show(e.target.closest('a,button')));header.addEventListener('focusout',hide);header.addEventListener('click',hide);window.addEventListener('scroll',hide,{passive:true});document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();});desktop.addEventListener('change',hide);
+ const controls = [
+  '.library-header :is(a,button)', '.reader-mode-toolbar > button', '.reader-mode-help > summary',
+  '.verse-discussion-tools :is(a,button)', '.pdf-verse-actions :is(a,button)',
+  '.quran-nav-trigger', '.local-research-shortcut', '.back-to-top'
+ ].join(',');
+ function purpose(el) {
+  if(el.classList.contains('verse-picker-trigger'))return fa?'رفتن به سوره و آیهٔ دلخواه':'Go to a surah and verse';
+  if(el.id==='theme-toggle-btn')return document.body.classList.contains('dark-theme')?(fa?'فعال‌کردن نمای روشن':'Switch to light theme'):(fa?'فعال‌کردن نمای تاریک':'Switch to dark theme');
+  if(el.classList.contains('language-mirror-link'))return fa?'خواندن تأویل این آیه به انگلیسی':'Read this verse’s reflection in Persian';
+  if(el.classList.contains('local-research-shortcut'))return fa?'بررسی پیوندهای ثبت‌شده میان آیات':'Explore recorded connections between verses';
+  if(el.classList.contains('back-to-top'))return fa?'بازگشت به بالای صفحه':'Back to top';
+  return el.dataset.purpose || el.getAttribute('aria-label') || el.title;
+ }
+ let active,timer,oldDescription,oldTitle;
+ function hide(){
+  clearTimeout(timer);
+  tip.hidden=true;
+  if(!active)return;
+  if(oldDescription===null)active.removeAttribute('aria-describedby');
+  else active.setAttribute('aria-describedby',oldDescription);
+  if(oldTitle && !active.title)active.title=oldTitle;
+  active=null;
+ }
+ function show(el){
+  if(!desktop.matches || !el || el===active)return;
+  hide();
+  const text=purpose(el);
+  if(!text)return;
+  active=el;
+  oldDescription=el.getAttribute('aria-describedby');
+  oldTitle=el.title;
+  // Suppress the browser's second, delayed tooltip while ours is active.
+  if(oldTitle)el.removeAttribute('title');
+  timer=setTimeout(()=>{
+   const r=el.getBoundingClientRect();
+   if(!el.matches(':hover,:focus') || !r.width || r.bottom<=0 || r.top>=innerHeight){hide();return;}
+   tip.textContent=text;
+   tip.dir=fa?'rtl':'ltr';
+   tip.style.left='8px';
+   tip.hidden=false;
+   // Keep the reading modes' full descriptions and avoid repeating accessible names.
+   if(!oldDescription && el.getAttribute('aria-label')!==text)el.setAttribute('aria-describedby',tip.id);
+   const top=r.bottom+9+tip.offsetHeight<=innerHeight-8 ? r.bottom+9 : r.top-tip.offsetHeight-9;
+   tip.style.top=Math.max(8,top)+'px';
+   tip.style.left=Math.max(8,Math.min(document.documentElement.clientWidth-tip.offsetWidth-8,r.left+r.width/2-tip.offsetWidth/2))+'px';
+  },250);
+ }
+ document.addEventListener('pointerover',e=>{if(desktop.matches && e.pointerType!=='touch')show(e.target.closest(controls));});
+ document.addEventListener('pointerout',e=>{if(active && active.contains(e.target) && !active.contains(e.relatedTarget))hide();});
+ document.addEventListener('focusin',e=>{if(desktop.matches)show(e.target.closest(controls));});
+ document.addEventListener('focusout',e=>{if(active===e.target)hide();});
+ document.addEventListener('click',hide,true);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')hide();});
+ // Scrolling a newly focused control into view can finish after focusin.
+ window.addEventListener('scroll',()=>{if(!tip.hidden)hide();},{passive:true});
+ window.addEventListener('resize',hide);
+ window.addEventListener('blur',hide);
+ desktop.addEventListener('change',hide);
 }

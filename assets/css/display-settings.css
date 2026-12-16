@@ -27,4 +27,5 @@ html body.quran-reading-mode[data-display-translation="false"] #main-content :is
  .display-width{display:none}
  body .library-header .display-settings{position:fixed;top:calc(var(--library-header-height,130px) + .5rem);inset-inline-end:.5rem;width:calc(100vw - 1rem);max-height:calc(100dvh - var(--library-header-height,130px) - 1rem);padding:.8rem}
 }
-.header-purpose-tooltip{position:fixed;z-index:10000;max-width:min(19rem,calc(100vw - 16px));padding:.55rem .75rem;border:1px solid var(--lib-line);border-radius:7px;background:var(--lib-surface);color:var(--lib-text);box-shadow:0 4px 15px #0002;font-size:.85rem;line-height:1.65;pointer-events:none}
+.header-purpose-tooltip{position:fixed;box-sizing:border-box;overflow-wrap:anywhere;z-index:10000;max-width:min(19rem,calc(100vw - 16px));padding:.55rem .75rem;border:1px solid var(--lib-line);border-radius:7px;background:var(--lib-surface);color:var(--lib-text);box-shadow:0 4px 15px #0002;font-size:.85rem;line-height:1.65;pointer-events:none}
+@media print{.header-purpose-tooltip{display:none}}

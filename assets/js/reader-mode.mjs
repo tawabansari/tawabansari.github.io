@@ -113,7 +113,11 @@ function init() {
     const panels = [...verse.querySelectorAll(':scope > details[data-type]')];
     const reflection = panels.find(panel => panel.dataset.type === 'reflection');
     const sectionCopy = reflection?.querySelector('.copy-section-text');
-    installVerseCopy(actions.querySelector('.copy-ayah-text'), sectionCopy, fa);
+    const copy = actions.querySelector('.copy-ayah-text');
+    if (copy) copy.dataset.purpose = sectionCopy
+      ? (fa ? 'کاپی آیه و ترجمه با تأویل یا بدون آن' : 'Copy the verse and translation with or without the reflection')
+      : (fa ? 'کاپی آیه و ترجمه' : 'Copy the verse and translation');
+    installVerseCopy(copy, sectionCopy, fa);
     sectionCopy?.remove();
     for (const panel of panels) {
       const summary = panel.querySelector('summary');
@@ -124,7 +128,12 @@ function init() {
       const toggle = document.createElement('button'); toggle.type='button'; toggle.className='verse-panel-toggle';
       toggle.setAttribute('aria-controls',panel.id);
       if (isReflection) toggle.classList.add('reflection-primary-toggle');
-      const refresh = () => { toggle.textContent = title + (panel.open ? ' −' : ' +'); toggle.setAttribute('aria-expanded',String(panel.open)); };
+      const refresh = () => {
+        toggle.textContent = title + (panel.open ? ' −' : ' +');
+        toggle.setAttribute('aria-expanded',String(panel.open));
+        const action = panel.open ? (fa ? 'بستن' : 'Hide') : (fa ? 'نمایش' : 'Show');
+        toggle.dataset.purpose = action + ' ' + title;
+      };
       toggle.addEventListener('click',()=>{panel.open=!panel.open;refresh();});
       panel.addEventListener('toggle',refresh); refresh(); group.append(toggle);
       summary.querySelectorAll('.language-mirror-link').forEach(control=>group.append(control));

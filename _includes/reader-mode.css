@@ -20,7 +20,7 @@ body .ayah-toolbar .pdf-verse-actions { direction:ltr; }
   body .ayah-toolbar .pdf-download-button svg { display:none; }
   .reader-mode-toolbar button { min-height:44px; }
 }
-.reader-mode-toolbar button[aria-pressed="true"] { border-color:var(--lib-gold,#9a793c); background:var(--lib-soft,rgba(154,121,60,.14)); font-weight:700; }
+body.surah-reader-page .reader-mode-toolbar button[aria-pressed="true"] { border-color:var(--lib-gold,#9a793c); background:var(--lib-soft,rgba(154,121,60,.14)); font-weight:700; }
 body.dark-theme .reader-mode-toolbar { background:var(--lib-bg,#0f172a); }
 body .container .tabsira-reflection-link { display:inline-flex; align-items:center; justify-content:center; min-width:2.5rem; min-height:2rem; border:1px solid var(--lib-line,#bbb); border-radius:999px; font:inherit; font-size:1.1rem!important; text-decoration:none; color:inherit; background:var(--lib-soft,transparent); }
 .reader-mode-toolbar button:focus-visible,.tabsira-reflection-link:focus-visible { outline:2px solid var(--lib-gold,#9a793c); outline-offset:3px; }
@@ -56,6 +56,16 @@ body.quran-reading-mode .verse-discussion-tools{display:none!important}
 body .container .verse-print-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--lib-line,#bbb);border-radius:999px;background:var(--lib-soft,transparent);color:inherit;width:2.5rem;height:2rem;cursor:pointer}
 .verse-print-button svg{width:1rem;height:1rem}
 .verse-panel-toggle:focus-visible,.verse-print-button:focus-visible{outline:2px solid var(--lib-gold);outline-offset:3px}
+body .container :is(.verse-discussion-tools,.pdf-verse-actions) :is(button,a):focus-visible {
+  outline:2px solid var(--lib-gold);
+  outline-offset:2px;
+}
+@media (hover:hover) and (pointer:fine) {
+  body .container .ayah-block :is(.verse-discussion-tools,.pdf-verse-actions) :is(button,a):hover {
+    border-color:var(--lib-gold);
+    background-color:var(--lib-soft);
+  }
+}
 @media print{.verse-discussion-tools{display:none!important}}
 
 /* Emphasize the invitation to reflect without enlarging the controls. */
