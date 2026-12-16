@@ -31,6 +31,26 @@
     [
       5,
       47
+    ],
+    [
+      42,
+      10
+    ],
+    [
+      4,
+      59
+    ],
+    [
+      4,
+      105
+    ],
+    [
+      4,
+      83
+    ],
+    [
+      3,
+      105
     ]
   ],
   "primary": [
@@ -41,12 +61,14 @@
   "fa": {
     "title": "اصل مرجعیت وحی در حکم دینی",
     "aliases": "",
-    "description": "در امور دینی، معیار نهایی آن چیزی است که خداوند مقرر کرده است، نه اختیار مستقل رهبران و نهادهای مذهبی برای قانون‌گذاری به نام او."
+    "description": "در امور دینی، معیار نهایی آن چیزی است که خداوند مقرر کرده است، نه اختیار مستقل رهبران و نهادهای مذهبی برای قانون‌گذاری به نام او.\n\nدر شوری [۴۲:۱۰](/quran-reflection/fa/042-ash-shura/#ayah-010)، داوری در اختلافات به خداوند بازگردانده شده است. در نساء [۴:۵۹](/quran-reflection/fa/004-an-nisa/#ayah-059) نیز مؤمنان مأمورند موضوع نزاع را به خداوند و رسول بازگردانند. خود رسول در نساء [۴:۱۰۵](/quran-reflection/fa/004-an-nisa/#ayah-105) مکلف است بر اساس آنچه خداوند به او نشان داده است، میان مردم داوری کند.\n{: #study-105-1}\n\nصاحبان دانش و مسئولیت می‌توانند در تشخیص موضوع، بررسی شواهد و اجرای عدالت سهم داشته باشند، اما صلاحیت آنان برای رسیدگی به امور مردم، حق مستقلی برای تشریع دین پدید نمی‌آورد. این تفاوت را در تأویل نساء [۴:۸۳](/quran-reflection/fa/004-an-nisa/#ayah-083) و آل‌عمران [۳:۱۰۵](/quran-reflection/fa/003-al-imran/#ayah-105) بررسی کرده‌ایم.\n{: #study-105-2}"
   },
   "en": {
     "title": "The Principle of Revelation as the authority for religious judgment",
     "aliases": "",
-    "description": "The final criterion in religious rulings is what The God has ordained, rather than an independent power of religious leaders or institutions to legislate in His name."
+    "description": "The final criterion in religious rulings is what The God has ordained, rather than an independent power of religious leaders or institutions to legislate in His name.\n\nAsh-Shura [42:10](/quran-reflection/en/042-ash-shura/#ayah-010) entrusts judgment in disputes to God. An-Nisa [4:59](/quran-reflection/en/004-an-nisa/#ayah-059) directs believers to refer disputes to God and the Messenger. In An-Nisa [4:105](/quran-reflection/en/004-an-nisa/#ayah-105), the Messenger himself must judge between people according to what God has shown him.\n{: #study-105-1}\n\nThose with knowledge and responsibility can establish facts, assess evidence, and help administer justice. Their authority to deal with people’s affairs gives them no independent right to legislate in religion. We examine this distinction in our reflections on An-Nisa [4:83](/quran-reflection/en/004-an-nisa/#ayah-083) and Al-Imran [3:105](/quran-reflection/en/003-al-imran/#ayah-105).\n{: #study-105-2}"
   },
-  "reading_order": 10
+  "reading_order": 10,
+  "legacy_reference_count": 6,
+  "editorial_reviewed": true
 }

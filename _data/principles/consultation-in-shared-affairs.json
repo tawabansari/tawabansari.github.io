@@ -14,6 +14,18 @@
     [
       3,
       159
+    ],
+    [
+      4,
+      58
+    ],
+    [
+      4,
+      83
+    ],
+    [
+      3,
+      105
     ]
   ],
   "primary": [
@@ -24,12 +36,14 @@
   "fa": {
     "title": "اصل شورا و مشارکت در امور مشترک",
     "aliases": "مشورت",
-    "description": "تصمیم‌های مربوط به زندگی جمعی باید با مشورت و مسئولیت‌پذیری همراه باشند."
+    "description": "تصمیم‌های مربوط به زندگی جمعی باید با مشورت و مسئولیت‌پذیری همراه باشند.\n\nدر اداره امور مشترک، بهره‌گیری از دانش صاحبان صلاحیت و مشارکت مردم یکدیگر را تکمیل می‌کنند. هنگامی که جامعه‌ای درباره انتخاب زعیم، تعیین حدود اختیارات او، آموزش، بهداشت یا چگونگی مصرف دارایی‌های عمومی تصمیم می‌گیرد، به دانش و تجربه کارشناسان نیاز دارد. اما برخورداری از تخصص به‌تنهایی به کسی حق تصمیم‌گیری نامحدود درباره زندگی دیگران را نمی‌بخشد.\n{: #study-105-1}\n\nمیان اصول الهی، تشخیص کارشناسان و تصمیم‌های معتبر مدنی باید تفاوت گذاشت. هیچ تصمیم جمعی یا کارشناسی به‌خودی‌خود مجوز تغییر احکام روشن خداوند یا پایمال ساختن حقوق انسان‌ها نیست. این تمایز را در [بخش چهاردهم پژوهش ربوبیت](/fa/quran-terminology/lordship-in-the-quran/#study-section-58dfbf12762753a5) بررسی کرده‌ایم.\n{: #study-105-2}"
   },
   "en": {
     "title": "The Principle of Consultation in shared affairs",
     "aliases": "Shura",
-    "description": "Decisions affecting collective life should involve consultation and responsibility."
+    "description": "Decisions affecting collective life should involve consultation and responsibility.\n\nPublic participation and expertise complement each other. When a community decides how to choose a leader, define the limits of that office, organize education or health care, or spend public funds, it needs the knowledge and experience of specialists. Expertise alone gives no one unlimited power to decide how others live.\n{: #study-105-1}\n\nDivine principles, expert assessments, and valid civic decisions each have a distinct role. Neither a collective decision nor an expert opinion can by itself authorize changing God’s clear rulings or violating human rights. See [section fourteen of our study of lordship](/en/quran-terminology/lordship-in-the-quran/#study-section-f9e949a230604b96).\n{: #study-105-2}"
   },
-  "reading_order": 61
+  "reading_order": 61,
+  "legacy_reference_count": 2,
+  "editorial_reviewed": true
 }

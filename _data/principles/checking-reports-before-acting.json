@@ -15,6 +15,18 @@
     [
       4,
       83
+    ],
+    [
+      17,
+      36
+    ],
+    [
+      24,
+      15
+    ],
+    [
+      49,
+      7
     ]
   ],
   "primary": [
@@ -25,12 +37,54 @@
   "fa": {
     "title": "اصل بررسی خبر پیش از اقدام",
     "aliases": "",
-    "description": "خبر باید پیش از داوری و اقدام بر اساس آن بررسی شود."
+    "description": "انسان در برابر خبری که می‌پذیرد، منتشر می‌کند یا بر اساس آن اقدام می‌کند، مسئولیت دارد. در حجرات [۴۹:۶](/quran-reflection/fa/049-al-hujurat/#ayah-006)، خداوند مؤمنان را به بررسی خبری که فاسقی برایشان می‌آورد فرا می‌خواند، مبادا از روی ناآگاهی به مردمی آسیب برسانند و سپس از کردار خویش پشیمان شوند.\n\nدر نساء [۴:۸۳](/quran-reflection/fa/004-an-nisa/#ayah-083)، خداوند از کسانی سخن می‌گوید که هرگاه خبری درباره امنیت یا ترس دریافت می‌کنند، آن را منتشر می‌سازند. در برابر این رفتار، از ارجاع موضوع به رسول و صاحبان امر و بررسی آن به دست کسانی یاد می‌کند که توان استنباط حقیقت آن را دارند.\n{: #study-105-1}\n\nخبری که با تمایلات ما سازگار است نیز به اندازه خبری که برخلاف انتظار ماست، نیازمند بررسی است. چه بسا انسان درباره مخالفانش شایعه‌ای را با شنیدن از یک نفر بپذیرد، اما درباره دوستان و پیشوایانش برای پذیرفتن همان خبر، دلایل فراوان بخواهد.\n{: #study-105-2}\n\nدر نور [۲۴:۱۵](/quran-reflection/fa/024-an-nur/#ayah-015)، خداوند مردمی را مورد بازخواست قرار می‌دهد که سخنی را بدون علم به حقیقت آن، از زبان یکدیگر می‌گرفتند و بر زبان می‌آوردند. آنان این کار را سبک می‌شمردند، در حالی که نزد خداوند بزرگ بود.\n{: #study-105-3}\n\nامروز ممکن است انسانی در چند لحظه، خبری را به هزاران نفر برساند. اینکه خود او سازنده خبر نبوده است، مسئولیتش را در بازنشر نسنجیده آن از میان نمی‌برد.\n{: #study-105-4}\n\nبررسی خبر مستلزم توجه به منشأ آن، شواهد موجود، صلاحیت کسانی که درباره آن اظهار نظر می‌کنند و پیامدهای احتمالی انتشار آن است. مراجعه به کارشناس نیز هنگامی به شناخت حقیقت کمک می‌کند که انسان آماده شنیدن نتیجه‌ای برخلاف خواسته‌های خویش باشد.\n{: #study-105-5}",
+    "legacy_description_id": "search-passage-93a6136c0fb360dd"
   },
   "en": {
     "title": "The Principle of Checking reports before acting",
     "aliases": "",
-    "description": "Reports should be examined before judgments and actions are based on them."
+    "description": "We bear responsibility for the reports we accept, circulate, or act upon. In Al-Hujurat [49:6](/quran-reflection/en/049-al-hujurat/#ayah-006), God calls on believers to verify news brought by a transgressor, lest they harm people out of ignorance and then regret what they have done.\n\nAn-Nisa [4:83](/quran-reflection/en/004-an-nisa/#ayah-083) describes people who spread any news of safety or fear as soon as they receive it. God directs attention to referring the matter to the Messenger and those entrusted with affairs so that people equipped to investigate it can ascertain the truth.\n{: #study-105-1}\n\nNews that suits our inclinations needs as much scrutiny as news that runs counter to our expectations. We may accept a rumor about an opponent on one person’s word, yet demand extensive evidence before believing the same report about our friends or leaders.\n{: #study-105-2}\n\nIn An-Nur [24:15](/quran-reflection/en/024-an-nur/#ayah-015), God calls people to account for passing a report from tongue to tongue without knowing whether it was true. They considered it a small matter, though in God’s sight it was grave.\n{: #study-105-3}\n\nToday we can send a report to thousands of people in seconds. Even if we did not originate it, we remain responsible for circulating it without checking.\n{: #study-105-4}\n\nTo check a report, consider its source, the available evidence, the qualifications of those commenting on it, and the likely consequences of publication. Consulting an expert helps us discover the truth only if we are willing to hear an answer we would rather not hear.\n{: #study-105-5}",
+    "legacy_description_id": "search-passage-aed15743a2b0a738"
   },
-  "reading_order": 43
+  "reading_order": 43,
+  "reference_notes": [
+    {
+      "ref": [
+        4,
+        83
+      ],
+      "fa": "بررسی خبر و ارجاع آن به صاحبان صلاحیت.",
+      "en": "Investigating reports and referring them to qualified people.",
+      "legacy_ids": {
+        "fa": "search-passage-40f65aa258fa3ac8",
+        "en": "search-passage-1e348373d8592aa2"
+      }
+    },
+    {
+      "ref": [
+        17,
+        36
+      ],
+      "fa": "پرهیز از پیروی آنچه انسان به آن علم ندارد.",
+      "en": "Avoiding reliance on what one does not know."
+    },
+    {
+      "ref": [
+        24,
+        15
+      ],
+      "fa": "مسئولیت انتقال سخن بدون علم.",
+      "en": "Responsibility for repeating a claim without knowledge."
+    },
+    {
+      "ref": [
+        49,
+        7
+      ],
+      "fa": "حضور رسول و پیامد پیروی از خواسته‌های نسنجیده مردم.",
+      "en": "The Messenger’s presence and the consequences of following people’s ill-considered wishes."
+    }
+  ],
+  "legacy_reference_count": 2,
+  "editorial_reviewed": true
 }

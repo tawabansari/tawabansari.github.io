@@ -19,6 +19,10 @@
     [
       12,
       55
+    ],
+    [
+      4,
+      83
     ]
   ],
   "primary": [
@@ -29,12 +33,14 @@
   "fa": {
     "title": "اصل امانت و شایستگی در رهبری",
     "aliases": "",
-    "description": "مسئولیت عمومی نباید تنها بر پایه نسب، ثروت و وفاداری گروهی واگذار شود."
+    "description": "مسئولیت عمومی نباید تنها بر پایه نسب، ثروت و وفاداری گروهی واگذار شود.\n\nشایستگی هر انسان را باید در ارتباط با مسئولیتی سنجید که به او سپرده می‌شود. در یوسف [۱۲:۵۵](/quran-reflection/fa/012-yusuf/#ayah-055)، یوسف برای پذیرش مسئولیت خزانه‌های سرزمین مصر از توان پاسداری و دانش خویش سخن می‌گوید. در نساء [۴:۸۳](/quran-reflection/fa/004-an-nisa/#ayah-083) نیز توان بررسی و استنباط موضوع در ارتباط با رجوع به صاحبان امر مطرح شده است.\n{: #study-105-1}\n\nبرخورداری از دانش در یک رشته، شایستگی انسان را در تمام رشته‌ها اثبات نمی‌کند. همچنان، دستیابی به قدرت سیاسی به‌خودی‌خود گواه امانت، دانش و شایستگی شخص برای اداره امور مردم نیست.\n{: #study-105-2}"
   },
   "en": {
     "title": "The Principle of Trust and competence in leadership",
     "aliases": "",
-    "description": "Public responsibility should not be assigned merely on grounds of ancestry, wealth or partisan loyalty."
+    "description": "Public responsibility should not be assigned merely on grounds of ancestry, wealth or partisan loyalty.\n\nCompetence must be judged in relation to the responsibility entrusted to a person. In Yusuf [12:55](/quran-reflection/en/012-yusuf/#ayah-055), Joseph cites his ability to safeguard the storehouses of Egypt and his knowledge. An-Nisa [4:83](/quran-reflection/en/004-an-nisa/#ayah-083) connects referral to those entrusted with affairs with the ability to investigate a matter and draw sound conclusions.\n{: #study-105-1}\n\nKnowledge in one field does not establish competence in every field. Likewise, attaining political power does not by itself demonstrate the integrity, knowledge, or ability needed to manage public affairs.\n{: #study-105-2}"
   },
-  "reading_order": 37
+  "reading_order": 37,
+  "legacy_reference_count": 3,
+  "editorial_reviewed": true
 }
