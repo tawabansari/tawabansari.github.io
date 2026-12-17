@@ -54,6 +54,12 @@ Apply the same definition and link to diacritic/spelling variants and attached f
 
 This rule concerns the root-box metadata, not verse translations or Arabic text. Change the shared definition only if the user explicitly requests it; then keep all occurrences consistent in the affected language.
 
+## Check reflection status before editing an existing verse
+
+When an incomplete root box is encountered, check both language units and any included reflection files first. If neither language has a reflection, the user authorizes completing missing root summaries and contextual meanings in both languages without another request. Verify each meaning against the verse and the relevant study. Preserve existing valid content, canonical shared boxes, Arabic, translations, provisional status and references. Do not generate a reflection. Report uncertainty instead of guessing.
+
+If either language already has a reflection, consult the user and obtain explicit direction before changing that verse in either language, including word boxes and technical corrections. Report issues with their location and leave them unchanged meanwhile. This takes precedence over automatic fixes and link-only root enrichment below. The standing instruction for reciprocal references authorizes only the separate return entries, not edits to existing verse content.
+
 ## Preserve word boxes in verses with existing reflections during root installation
 
 When installing or updating a root study, preserve the existing word-box text and metadata in verses that already have a ta'wil/reflection, in both Persian and English. Check the verse for existing reflection content (including `data-type="reflection"` and any included reflection files) before preparing edits. Do not replace the root label, brief root meaning, verse-specific meaning, transliteration, or notes with content from the root study. Do not remove existing notices or fill missing text fields in these protected boxes as part of root installation.
