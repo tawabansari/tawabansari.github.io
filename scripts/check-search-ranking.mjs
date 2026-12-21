@@ -157,6 +157,12 @@ if (!lang) {
   assert.deepEqual(translated.map(refOf),lang==='fa'?['5:3','9:74','61:7']:['61:7']);
   assert(translated.every(r=>r.tier===4 && !r.primary.length && !r.related.length));
   if (lang==='fa') {
+    // Equivalent spellings must keep the same displayed order even if Pagefind
+    // supplies the hits in a different order. Hold each hit's score constant.
+    const {found,ranked}=await search('کافر');
+    assert(ranked.length>1,'Expected multiple results for کافر');
+    const reordered=rankResults(found.results.toReversed(),catalog,'كافر');
+    assert.deepEqual(reordered.map(r=>r.id),ranked.map(r=>r.id),'Stable ranking for Persian and Arabic kaf');
     const mixed=(await search('ولی','Quran')).ranked;
     assert.equal(mixed.find(r=>refOf(r)==='28:45')?.tier,4,'Persian-only ولی appears after the Arabic family');
     assert(mixed.every((r,i)=>!i || r.tier>=mixed[i-1].tier));

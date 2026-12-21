@@ -46,11 +46,14 @@ await engine.destroy();
 
 language='fa';
 await engine.options({basePath:'http://localhost/pagefind/',noWorker:true});
+// Pagefind can return the same hits in a different order. Compare every ID,
+// including duplicates. The ranking checks cover the order readers see.
+const matchedIds=results=>results.map(r=>r.id).sort();
 for(const [a,b] of [['ایمان','ايمان'],['کافر','كافر'],['می\u200cشود','می شود']]){
  assert.equal(normalize(a),normalize(b));
  const left=await engine.search(normalize(a)),right=await engine.search(normalize(b));
  assert(left.results.length>0,`No normalized matches for ${a}`);
- assert.deepEqual(left.results.map(r=>r.id),right.results.map(r=>r.id));
+ assert.deepEqual(matchedIds(left.results),matchedIds(right.results),`Different matches for ${a} and ${b}`);
  console.log(`Equivalent search: ${a} / ${b} (${left.results.length} results)`);
 }
 assert.equal(normalize('۲:۱۵'),normalize('٢:١٥'));
