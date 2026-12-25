@@ -19,6 +19,10 @@
     [
       3,
       187
+    ],
+    [
+      3,
+      115
     ]
   ],
   "primary": [
@@ -29,12 +33,12 @@
   "fa": {
     "title": "اصل کتمان نکردن حقیقت",
     "aliases": "",
-    "description": "انسان نباید حقیقتی را که بیان آن برای حفظ حق لازم است، آگاهانه پنهان سازد."
+    "description": "انسان نباید حقیقتی را که بیان آن برای حفظ حق لازم است، آگاهانه پنهان سازد. برای نمونه، اگر وعدهٔ خدا به مؤمنان نیکوکار اهل کتاب را در [آل‌عمران ۳:۱۱۵](/quran-reflection/fa/003-al-imran/#ayah-115) بشناسیم، اما آن را از مردم پنهان کنیم تا نجات را ویژهٔ جماعت خود نشان دهیم، حقیقت را کتمان کرده‌ایم."
   },
   "en": {
     "title": "The Principle of Not concealing truth",
     "aliases": "",
-    "description": "People should not knowingly conceal truth whose disclosure is necessary to preserve rights."
+    "description": "People should not knowingly conceal truth whose disclosure is necessary to preserve rights. For example, we conceal the truth if we know what God promises in [Al-Imran 3:115](/quran-reflection/en/003-al-imran/#ayah-115) to believers among the People of the Book who do good, yet hide that promise from others to make salvation appear exclusive to our own community."
   },
   "reading_order": 39
 }

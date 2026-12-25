@@ -19,6 +19,10 @@
     [
       64,
       16
+    ],
+    [
+      3,
+      115
     ]
   ],
   "primary": [
@@ -29,12 +33,12 @@
   "fa": {
     "title": "اصل تقوا",
     "aliases": "خودنگهداری",
-    "description": "تقوا با مراقبت و نگهداری خود از تجاوز به حدود الهی ارتباط دارد."
+    "description": "تقوا با مراقبت و نگهداری خود از تجاوز به حدود الهی ارتباط دارد. در [آل‌عمران ۳:۱۱۵](/quran-reflection/fa/003-al-imran/#ayah-115)، خداوند پس از وعدهٔ پاداش به مؤمنان نیکوکار اهل کتاب، یادآور می‌شود که به پرهیزگاران داناست."
   },
   "en": {
     "title": "The Principle of Taqwa",
     "aliases": "God-consciousness",
-    "description": "Taqwa concerns watchfulness and guarding oneself against transgressing divine limits."
+    "description": "Taqwa concerns watchfulness and guarding oneself against transgressing divine limits. In [Al-Imran 3:115](/quran-reflection/en/003-al-imran/#ayah-115), after promising to reward believers among the People of the Book for the good they do, God reminds us that He knows those who are mindful of Him."
   },
   "reading_order": 45
 }

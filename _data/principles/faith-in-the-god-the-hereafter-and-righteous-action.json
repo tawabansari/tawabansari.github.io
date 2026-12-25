@@ -24,6 +24,10 @@
     [
       3,
       114
+    ],
+    [
+      3,
+      115
     ]
   ],
   "primary": [
@@ -74,6 +78,14 @@
       ],
       "fa": "ایمان به خدا و روز آخر، امر به معروف، نهی از منکر و شتاب در کارهای نیک.",
       "en": "Faith in The God and the Last Day, enjoining what is right, forbidding what is wrong, and hastening to good deeds."
+    },
+    {
+      "ref": [
+        3,
+        115
+      ],
+      "fa": "هر کار خیری که این مؤمنان اهل کتاب انجام دهند نزد خدا پاداش دارد. این وعده سرانجام همان ایمانی را روشن می‌کند که در کردار آنان دیده شد.",
+      "en": "God rewards these believers among the People of the Book for every good deed. This promise shows the outcome of the faith they put into practice."
     }
   ],
   "editorial_reviewed": true

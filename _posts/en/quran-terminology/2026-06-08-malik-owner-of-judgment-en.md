@@ -96,6 +96,8 @@ excerpt: "A Qur’anic reflection on Malik, Owner of Judgment, and why final jud
 
 <p>No human being trapped inside time can grasp such a vast field.</p>
 
+<p>We know from <a href="/quran-reflection/en/003-al-imran/#ayah-115">Al-Imran 3:115</a> that God will reward the good done by believers among the People of the Book. The same verse reminds us that God knows who is mindful of Him. How can we judge how mindful of God a person is or what their ultimate fate will be from their religious affiliation alone?</p>
+
 <p>Now imagine that a perfect human appeared among us: a judge who knows everything, makes no mistake, is free from bias, and distinguishes between the action and the person.</p>
 
 <p>Could such a being give complete judgment?</p>
