@@ -60,6 +60,7 @@ excerpt: "Why this study identifies al-Mubin with the clarifying Qur’an, disti
 <div class="shared-verse-placeholder" data-quran-verses="64:12" id="quote-04"></div>
 <p>The recurrence deserves attention. In all three passages, the command to obey is followed by a statement about conveying the message. The argument does not depend on tearing one short phrase away from its setting. It follows the repeated relationship between obedience and the Messenger’s entrusted task.</p>
 <p>To obey the Messenger in his role as Messenger is, on this account, to respond to the revelation he brings. Anyone extending that obedience to disputed historical reports must explain the further step. Repeating the command to obey cannot, by itself, establish that every later attribution carries the authority of the message itself.</p>
+<p>Surah An-Nur speaks both of conveying the message clearly and of the Messenger’s role as judge. In <a href="/quran-reflection/en/003-al-imran/#ayah-132">our reflection on Al-Imran 3:132</a> we compare the call to the Book for judgment with the call to God and His Messenger.</p>
 </section>
 
 <section id="messengers">
